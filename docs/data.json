@@ -1,7 +1,655 @@
 {
-  "updated_at": "2026-11-29T12:16:24.168593+00:00",
+  "updated_at": "2026-11-29T20:44:43.682844+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "18ce7717d88425ad",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T20:05:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "cwibc.co.id",
+      "type": "news",
+      "quote": "Michael Dell Says 90 Percent of Trump Accounts Remain Unclaimed -",
+      "company": "Dell",
+      "ticker": "DELL",
+      "price": 316.96,
+      "change": 6.7,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lV25BYW1NMG5zVWZpLTVlVlVLREw0Rm04X1BKY0xzS0duMXJ6Zk9QRlBSV0xfYzhrd2RFTnFmUG5DSldrRFI4aFdoLV9IeE5HekdSMjNvT1JRVTFGanJlNG5GQjd0djllOThXVw?oc=5",
+      "image": null,
+      "headline": "Michael Dell Says 90 Percent of Trump Accounts Remain Unclaimed - cwibc.co.id",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 493.79
+        },
+        {
+          "d": "10-29",
+          "c": 475.51
+        },
+        {
+          "d": "10-30",
+          "c": 424.3
+        },
+        {
+          "d": "11-02",
+          "c": 392.78
+        },
+        {
+          "d": "11-03",
+          "c": 408.4
+        },
+        {
+          "d": "11-04",
+          "c": 372.36
+        },
+        {
+          "d": "11-05",
+          "c": 316.91
+        },
+        {
+          "d": "11-06",
+          "c": 328.53
+        },
+        {
+          "d": "11-09",
+          "c": 346.31
+        },
+        {
+          "d": "11-10",
+          "c": 334.38
+        },
+        {
+          "d": "11-11",
+          "c": 373.68
+        },
+        {
+          "d": "11-12",
+          "c": 371.17
+        },
+        {
+          "d": "11-13",
+          "c": 344.53
+        },
+        {
+          "d": "11-16",
+          "c": 320.55
+        },
+        {
+          "d": "11-17",
+          "c": 322.79
+        },
+        {
+          "d": "11-18",
+          "c": 313.11
+        },
+        {
+          "d": "11-19",
+          "c": 312.54
+        },
+        {
+          "d": "11-20",
+          "c": 278.02
+        },
+        {
+          "d": "11-23",
+          "c": 334.91
+        },
+        {
+          "d": "11-24",
+          "c": 295.28
+        },
+        {
+          "d": "11-25",
+          "c": 297.06
+        },
+        {
+          "d": "11-27",
+          "c": 316.96
+        }
+      ]
+    },
+    {
+      "id": "e55fc4308a4e22ae",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T17:09:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "Business Insider",
+      "type": "news",
+      "quote": "Michael Dell says over 90% of the Trump Accounts he funded are still",
+      "company": "Dell",
+      "ticker": "DELL",
+      "price": 316.96,
+      "change": 6.7,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFRLNGQ3aEF4RzFBMmhibW15QTFCcmM3dzhub1ZtcDcxWXRfa3c3bnhoSWFfb3JjSlRqcnBFZ0xIQVpSUlZTRkpuRnJOTFh0NHl2OWZDNnA0cXR6bFJMcWtiYzZLTkRfdUppS3ZObTlHNnZBbzgxNGZOQ0hrZXBNV1E3dw?oc=5",
+      "image": null,
+      "headline": "Michael Dell says over 90% of the Trump Accounts he funded are still unclaimed - Business Insider",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 493.79
+        },
+        {
+          "d": "10-29",
+          "c": 475.51
+        },
+        {
+          "d": "10-30",
+          "c": 424.3
+        },
+        {
+          "d": "11-02",
+          "c": 392.78
+        },
+        {
+          "d": "11-03",
+          "c": 408.4
+        },
+        {
+          "d": "11-04",
+          "c": 372.36
+        },
+        {
+          "d": "11-05",
+          "c": 316.91
+        },
+        {
+          "d": "11-06",
+          "c": 328.53
+        },
+        {
+          "d": "11-09",
+          "c": 346.31
+        },
+        {
+          "d": "11-10",
+          "c": 334.38
+        },
+        {
+          "d": "11-11",
+          "c": 373.68
+        },
+        {
+          "d": "11-12",
+          "c": 371.17
+        },
+        {
+          "d": "11-13",
+          "c": 344.53
+        },
+        {
+          "d": "11-16",
+          "c": 320.55
+        },
+        {
+          "d": "11-17",
+          "c": 322.79
+        },
+        {
+          "d": "11-18",
+          "c": 313.11
+        },
+        {
+          "d": "11-19",
+          "c": 312.54
+        },
+        {
+          "d": "11-20",
+          "c": 278.02
+        },
+        {
+          "d": "11-23",
+          "c": 334.91
+        },
+        {
+          "d": "11-24",
+          "c": 295.28
+        },
+        {
+          "d": "11-25",
+          "c": 297.06
+        },
+        {
+          "d": "11-27",
+          "c": 316.96
+        }
+      ]
+    },
+    {
+      "id": "cb63cae9027434a2",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T16:22:20+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "type": "news",
+      "quote": "House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News - Breaking News,",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 150.49,
+      "change": 0.8,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5",
+      "image": null,
+      "headline": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate - ABC News - Breaking News, Latest News and Videos",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 215.38
+        },
+        {
+          "d": "10-29",
+          "c": 213.66
+        },
+        {
+          "d": "10-30",
+          "c": 204.64
+        },
+        {
+          "d": "11-02",
+          "c": 202.06
+        },
+        {
+          "d": "11-03",
+          "c": 206.69
+        },
+        {
+          "d": "11-04",
+          "c": 200.13
+        },
+        {
+          "d": "11-05",
+          "c": 181.6
+        },
+        {
+          "d": "11-06",
+          "c": 186.64
+        },
+        {
+          "d": "11-09",
+          "c": 178.67
+        },
+        {
+          "d": "11-10",
+          "c": 168.89
+        },
+        {
+          "d": "11-11",
+          "c": 173.73
+        },
+        {
+          "d": "11-12",
+          "c": 166.19
+        },
+        {
+          "d": "11-13",
+          "c": 162.85
+        },
+        {
+          "d": "11-16",
+          "c": 156.14
+        },
+        {
+          "d": "11-17",
+          "c": 155.46
+        },
+        {
+          "d": "11-18",
+          "c": 150.96
+        },
+        {
+          "d": "11-19",
+          "c": 145.98
+        },
+        {
+          "d": "11-20",
+          "c": 125.53
+        },
+        {
+          "d": "11-23",
+          "c": 165.05
+        },
+        {
+          "d": "11-24",
+          "c": 155.38
+        },
+        {
+          "d": "11-25",
+          "c": 149.3
+        },
+        {
+          "d": "11-27",
+          "c": 150.49
+        }
+      ]
+    },
+    {
+      "id": "c91c966cdbf9340a",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T15:17:42+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "Demokratis.co.id",
+      "type": "news",
+      "quote": "Michael Dell Says 90% of Trump Accounts Remain Unclaimed -",
+      "company": "Dell",
+      "ticker": "DELL",
+      "price": 316.96,
+      "change": 6.7,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DZDhpMGtwNGgtMDVkN0hHWlZCMzVSZWZqWDdad2FUVWxKXzR3ZXJ0QU1zRXgyQUZqNll6Um9mTkVzOVh2X25kNXExMElNRTV1SXlqZDhDdm9ycWpaVG5UUk5fUVQzajF1?oc=5",
+      "image": null,
+      "headline": "Michael Dell Says 90% of Trump Accounts Remain Unclaimed - Demokratis.co.id",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 493.79
+        },
+        {
+          "d": "10-29",
+          "c": 475.51
+        },
+        {
+          "d": "10-30",
+          "c": 424.3
+        },
+        {
+          "d": "11-02",
+          "c": 392.78
+        },
+        {
+          "d": "11-03",
+          "c": 408.4
+        },
+        {
+          "d": "11-04",
+          "c": 372.36
+        },
+        {
+          "d": "11-05",
+          "c": 316.91
+        },
+        {
+          "d": "11-06",
+          "c": 328.53
+        },
+        {
+          "d": "11-09",
+          "c": 346.31
+        },
+        {
+          "d": "11-10",
+          "c": 334.38
+        },
+        {
+          "d": "11-11",
+          "c": 373.68
+        },
+        {
+          "d": "11-12",
+          "c": 371.17
+        },
+        {
+          "d": "11-13",
+          "c": 344.53
+        },
+        {
+          "d": "11-16",
+          "c": 320.55
+        },
+        {
+          "d": "11-17",
+          "c": 322.79
+        },
+        {
+          "d": "11-18",
+          "c": 313.11
+        },
+        {
+          "d": "11-19",
+          "c": 312.54
+        },
+        {
+          "d": "11-20",
+          "c": 278.02
+        },
+        {
+          "d": "11-23",
+          "c": 334.91
+        },
+        {
+          "d": "11-24",
+          "c": 295.28
+        },
+        {
+          "d": "11-25",
+          "c": 297.06
+        },
+        {
+          "d": "11-27",
+          "c": 316.96
+        }
+      ]
+    },
+    {
+      "id": "e3b6a4badbabffcf",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T13:35:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "Raw Story",
+      "type": "news",
+      "quote": "'Fully lost his touch': Fox Business reporter delivers brutal 'impotency' verdict on",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 58.87,
+      "change": 1.52,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcDFJLWRnRmRJQXFrRVFhOTFxYVZYUnBKa2ZHcmtraVA2RlplRWJpOHl2SHhMdDJ5aGM1Zm1xZVJDWmt4Ymx0c2tnYklvNmo2bFJ1ddIBZ0FVX3lxTE9HeUFjQ3VuTXFnSkZadzJ0V0Y4NHR6YzY0ZkhMSGNYN0t0a1o2UzZVTXJ4OFg0anhiUVZFZXFvLVh5WFZ1TEhHaVRiU2hhYTRvYi02dnFaMWc3N2lqM1F0dGtvQWs5ZlE?oc=5",
+      "image": null,
+      "headline": "'Fully lost his touch': Fox Business reporter delivers brutal 'impotency' verdict on Trump - Raw Story",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 56.35
+        },
+        {
+          "d": "10-29",
+          "c": 57.25
+        },
+        {
+          "d": "10-30",
+          "c": 56.2
+        },
+        {
+          "d": "11-02",
+          "c": 55.96
+        },
+        {
+          "d": "11-03",
+          "c": 59.63
+        },
+        {
+          "d": "11-04",
+          "c": 61.62
+        },
+        {
+          "d": "11-05",
+          "c": 59.99
+        },
+        {
+          "d": "11-06",
+          "c": 59.5
+        },
+        {
+          "d": "11-09",
+          "c": 60.51
+        },
+        {
+          "d": "11-10",
+          "c": 60.25
+        },
+        {
+          "d": "11-11",
+          "c": 60.63
+        },
+        {
+          "d": "11-12",
+          "c": 58.71
+        },
+        {
+          "d": "11-13",
+          "c": 61.11
+        },
+        {
+          "d": "11-16",
+          "c": 60.75
+        },
+        {
+          "d": "11-17",
+          "c": 59.71
+        },
+        {
+          "d": "11-18",
+          "c": 58.68
+        },
+        {
+          "d": "11-19",
+          "c": 56.98
+        },
+        {
+          "d": "11-20",
+          "c": 56.14
+        },
+        {
+          "d": "11-23",
+          "c": 57.33
+        },
+        {
+          "d": "11-24",
+          "c": 58.48
+        },
+        {
+          "d": "11-25",
+          "c": 57.99
+        },
+        {
+          "d": "11-27",
+          "c": 58.87
+        }
+      ]
+    },
+    {
+      "id": "a9c9acc42f7999da",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T13:06:18+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "chat: Is a new era of bipartisanship dawning in Congress? Nvidia's CEO Jensen Huang faces tough questions from lawmakers",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 150.49,
+      "change": 0.8,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
+      "image": null,
+      "headline": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 215.38
+        },
+        {
+          "d": "10-29",
+          "c": 213.66
+        },
+        {
+          "d": "10-30",
+          "c": 204.64
+        },
+        {
+          "d": "11-02",
+          "c": 202.06
+        },
+        {
+          "d": "11-03",
+          "c": 206.69
+        },
+        {
+          "d": "11-04",
+          "c": 200.13
+        },
+        {
+          "d": "11-05",
+          "c": 181.6
+        },
+        {
+          "d": "11-06",
+          "c": 186.64
+        },
+        {
+          "d": "11-09",
+          "c": 178.67
+        },
+        {
+          "d": "11-10",
+          "c": 168.89
+        },
+        {
+          "d": "11-11",
+          "c": 173.73
+        },
+        {
+          "d": "11-12",
+          "c": 166.19
+        },
+        {
+          "d": "11-13",
+          "c": 162.85
+        },
+        {
+          "d": "11-16",
+          "c": 156.14
+        },
+        {
+          "d": "11-17",
+          "c": 155.46
+        },
+        {
+          "d": "11-18",
+          "c": 150.96
+        },
+        {
+          "d": "11-19",
+          "c": 145.98
+        },
+        {
+          "d": "11-20",
+          "c": 125.53
+        },
+        {
+          "d": "11-23",
+          "c": 165.05
+        },
+        {
+          "d": "11-24",
+          "c": 155.38
+        },
+        {
+          "d": "11-25",
+          "c": 149.3
+        },
+        {
+          "d": "11-27",
+          "c": 150.49
+        }
+      ]
+    },
     {
       "id": "45e1a48d5f003319",
       "date": "Sun, 29 Nov 2026",
@@ -3455,6 +4103,114 @@
         {
           "d": "11-25",
           "c": 71.7
+        }
+      ]
+    },
+    {
+      "id": "0b52c7dc6845f193",
+      "date": "Thu, 26 Nov 2026",
+      "ts": "2026-11-26T20:23:24+00:00",
+      "date_display": "Nov 26, 2026",
+      "source": "Yahoo",
+      "type": "news",
+      "quote": "Natalie Harp Pulled Into Donald Trump\u2019s Truth Social Legal Fight \u2014 Report - Yahoo Natalie Harp Pulled Into",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 3.96,
+      "change": 8.49,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdDl5RFgwc2V0Z0VxSFVtZ3hvc2lOaGoyMkFtd242WjZONjBKSTBSdGhZb1BJMjZ5NXltVlV1WUhVNE9VZDlsX250U1pUUnF3Ung4eWd3OXpOSDNSMzJpNVBmUXVTM19aYnVDbnljclVGTlZDZlp6S1p5WDE2NWpzYVg4enpfbTlyTDQwOUZYOVprLUVtbWk0?oc=5",
+      "image": null,
+      "headline": "Natalie Harp Pulled Into Donald Trump\u2019s Truth Social Legal Fight \u2014 Report - Yahoo",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 5.97
+        },
+        {
+          "d": "10-29",
+          "c": 5.78
+        },
+        {
+          "d": "10-30",
+          "c": 5.59
+        },
+        {
+          "d": "11-02",
+          "c": 5.66
+        },
+        {
+          "d": "11-03",
+          "c": 5.95
+        },
+        {
+          "d": "11-04",
+          "c": 4.49
+        },
+        {
+          "d": "11-05",
+          "c": 4.02
+        },
+        {
+          "d": "11-06",
+          "c": 3.99
+        },
+        {
+          "d": "11-09",
+          "c": 4.06
+        },
+        {
+          "d": "11-10",
+          "c": 4.28
+        },
+        {
+          "d": "11-11",
+          "c": 5.19
+        },
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
         }
       ]
     },
@@ -40532,754 +41288,6 @@
         {
           "d": "11-16",
           "c": 4.01
-        }
-      ]
-    },
-    {
-      "id": "2b32e06b4521ae5b",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T16:48:00+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "The Guardian",
-      "type": "news",
-      "quote": "Trump backs calls for reinstatement of Jensen Huang as Nvidia CEO - The Guardian Trump backs calls for reinstatement of",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.14,
-      "change": -4.12,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVBNamYyM3YycFJ1Sm52dGVvRVJLLWd4RUJyM3NPbjhacVFMY09NSXBsTUZlTVJiWHA4dmxEN29UOWJOSzhhb3JHTC1kT3F6aXRTd0MtaTA2WGxVajNkb1FqRndfYmVLMVBjRFlBU1ZGWTNUcUNDOWRYam82RHcxazAxeWMwZGRnWHFDN1hELW95THBLaTYyWE44a0gtY21GMmFxdW9jT2hIWmVCZ1NyRGhsMDFrd2M?oc=5",
-      "image": null,
-      "headline": "Trump backs calls for reinstatement of Jensen Huang as Nvidia CEO - The Guardian",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        }
-      ]
-    },
-    {
-      "id": "e23c379fe89c6d4f",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T16:47:43+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "Reuters",
-      "type": "news",
-      "quote": "Trump Media faces possible $1 billion debt repayment as stock nears",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.01,
-      "change": -13.58,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMElzZFpVRVdZdFB2WFY3NjVyRVUzeHhWcDE5WGZoR3BjRXhkbUZJMkhYdF9Cb2t6X3YyVEltQ1VwZ3JfbHdtbTRLX1dQWVdqTmFuYk1IaFczNUJVelljOG83NjlRZXFsaGJtUE45YlF6VFJEVjZtNTBlcDRRN3hJRi1Ycy1EM2tteDF0SGhSeGNJRlduVlNCRmtETzFnSlFCVjdTVmlhTHVZVThCdnUteUNycW1RdVdmaHpCUWJIRmNGb2pGaGZrSG1qQQ?oc=5",
-      "image": null,
-      "headline": "Trump Media faces possible $1 billion debt repayment as stock nears record lows - Reuters",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 6.99
-        },
-        {
-          "d": "10-19",
-          "c": 6.43
-        },
-        {
-          "d": "10-20",
-          "c": 6.47
-        },
-        {
-          "d": "10-21",
-          "c": 6.66
-        },
-        {
-          "d": "10-22",
-          "c": 6.61
-        },
-        {
-          "d": "10-23",
-          "c": 6.4
-        },
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.01
-        }
-      ]
-    },
-    {
-      "id": "45eb4050edbd6c9d",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T15:56:00+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "CBS News",
-      "type": "news",
-      "quote": "Trump says he \"would not mind\" if Nvidia reinstated Jensen Huang - CBS News Trump says he \"would",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.62,
-      "change": -4.44,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HM0dQU29zb3AycnFqRlpIbTNsTmFaRWNDVWs5NzNsWVYySEhYRXBGSm1OSm9Lamt5UE1oZnZjZG84SXpkdDdvUXJPWGNDV1hVSGxhbTM2cUxRWUJIQVFZN0VqLURQQQ?oc=5",
-      "image": null,
-      "headline": "Trump says he \"would not mind\" if Nvidia reinstated Jensen Huang - CBS News",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 214.13
-        },
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 155.62
-        }
-      ]
-    },
-    {
-      "id": "6a1d822002f2a150",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T15:48:06+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "This is Money",
-      "type": "news",
-      "quote": "Trump backs return of Nvidia boss despite affairs but shares sink - This is Money Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.14,
-      "change": -4.12,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVXFZN2dvZFZwLVhOVEJzU2txbVQ2dnVqaUxWQ2ppQ0JwX20wWjJjNkN3RnpOanZBRDNrZU00SHZQWUk2Z21pQy1HY2Qtbm5oXzU3T2xlaUcyZXBJcG1haTNDTlpVamQ5VFBqdmpYbGpuWFhCOUotanJRbW5LRjVBcGVrMlRNamJqZnY0VUpGb3dXeEtGWkEwRnlOZzZUVzlNeHBYSDBYeDBSM0w0ZXJSLVB6UlFQaDBhMW52VW1pVmVpSXR4V09BeWlQOUVya0ttUFVoTUJsSmJrbjk0MzlSRWJEYlpJcjg4TmNSb0RoeFZGcHNp?oc=5",
-      "image": null,
-      "headline": "Trump backs return of Nvidia boss despite affairs but shares sink - This is Money",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        }
-      ]
-    },
-    {
-      "id": "af8c41a185784033",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T15:47:25+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "Forbes",
-      "type": "news",
-      "quote": "Trump Supports Reinstating Jensen Huang As Nvidia CEO\u2014As Comeback Push Grows - Forbes Trump Supports",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.62,
-      "change": -4.44,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUZSWEJEVndGcnAtNUNmNHRveHFlM1FESEFta3ljOUVuRWdMbFotMGtyeTJmcGIwOU9YS0JLQVBMMHN2ZE0wR0pfY19lcF9ieURvR3FDeV9rcS1lRng4cERuMmxmcDNoaG9pcmlrRk52VjJPQlhGdjZmTFRfSTcweVhubEIzMmk4M0dfUjF1MjRxNUg1dXo4NDMwNjZRWnhfenBGS1Nvc01xV0NiN1YzQm80QXFXNzh5OHd0UjVLOA?oc=5",
-      "image": null,
-      "headline": "Trump Supports Reinstating Jensen Huang As Nvidia CEO\u2014As Comeback Push Grows - Forbes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 214.13
-        },
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 155.62
-        }
-      ]
-    },
-    {
-      "id": "072a119b7ea09099",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T15:41:04+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "BNN Bloomberg",
-      "type": "news",
-      "quote": "Trump says he would not mind Huang being reinstated as Nvidia CEO - BNN Bloomberg Trump says he would not mind Huang",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.62,
-      "change": -4.44,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2Z2emw4U3NzV1ZyZE1zVmFyeHQ1Z2F2MWFUZ1g2LTFPRFpFNFkyWU5fMDVqeXI5VHdLYjhuWTVhTEp2V0hOdGtvNXUySE01c3d3QURWaUdHaEJUMjE5SlF3TklJeUNScEZNTzVTVVFEWDJQVmxiZ1RVeVlxeV9taklpcmlhVnFXeWhYZWRjbnQ4c2dJaWxfRFZiZ1JaT1Z6QzY3ZkZXOXhBd2JKOW56X1ZDX0xDMWFVUFkwUDB4Y3NQWkd5ZFE?oc=5",
-      "image": null,
-      "headline": "Trump says he would not mind Huang being reinstated as Nvidia CEO - BNN Bloomberg",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 214.13
-        },
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 155.62
-        }
-      ]
-    },
-    {
-      "id": "d67bcbdebdff6a46",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T15:15:53+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "The Times",
-      "type": "news",
-      "quote": "Trump says he \u2018wouldn\u2019t mind\u2019 if Jensen Huang returned as Nvidia boss - The Times Trump says he \u2018wouldn\u2019t mind\u2019 if Jensen",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.62,
-      "change": -4.44,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUctaV9IX0daR1VIeGM5YnVaRm5UY3p4NkE1WjN5WFl4bEI2cGc3d0VieTBiclU1MXlwUF9yRllldmoxd0lJcHJMTk1qUkpvYXdhUE5NanQ4bUdqcEVCTDdLWHZDVWVnSFVSRjhEVG9qY0g1WTNYT1ZDOEt5LUJYVGZzOEFJTmVyOU5GdS05aTMzMGx4TTViSERxeDdfcGQxMGJnN0FNN0lfQkk5a2pTM1N2N3lDTUU?oc=5",
-      "image": null,
-      "headline": "Trump says he \u2018wouldn\u2019t mind\u2019 if Jensen Huang returned as Nvidia boss - The Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 214.13
-        },
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 155.62
         }
       ]
     }
