@@ -1,7 +1,547 @@
 {
-  "updated_at": "2026-11-29T20:44:43.682844+00:00",
+  "updated_at": "2026-11-30T02:18:06.643339+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "7b941ae9e61be368",
+      "date": "Mon, 30 Nov 2026",
+      "ts": "2026-11-30T01:20:00+00:00",
+      "date_display": "Nov 30, 2026",
+      "source": "ANI News",
+      "type": "news",
+      "quote": "Jensen, it wouldn't be the same company\": Trump praises Nvidia CEO Huang, rules out China getting Blackwell chips - ANI",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 150.49,
+      "change": 0.8,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbUNscFluMkI3eGN4dzIySnd3R3Rua0VXSF9ZTDZDek5BUXktQkY5d200OWRmMWRmbVF1SXEyQ2V3aGVjMFZhaTBtcXVUbEJpeUtDNVB6YlZwbXNfSzJZTm01UUp2R0FiWDRKeFJhN0FIcV9ScjJ6cm91U2NKM0twd2xDYlRKeldwQWt2eGVwSDdwcUlqWVFuMm5tWkxXZDJjdldKdFBEUEZib2ZseGdvbEgwaUo0RHl5TDRvd1hiQWhrMUoxeENiN0lTcnlqRm9WSTV4Z3NobU1ZSzk1bF9kRkUyZTU0cWh3QXI2c1pvUFdZYlBhMGxQZjZHcw?oc=5",
+      "image": null,
+      "headline": "\"Without Jensen, it wouldn't be the same company\": Trump praises Nvidia CEO Huang, rules out China getting Blackwell chips - ANI News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 215.38
+        },
+        {
+          "d": "10-29",
+          "c": 213.66
+        },
+        {
+          "d": "10-30",
+          "c": 204.64
+        },
+        {
+          "d": "11-02",
+          "c": 202.06
+        },
+        {
+          "d": "11-03",
+          "c": 206.69
+        },
+        {
+          "d": "11-04",
+          "c": 200.13
+        },
+        {
+          "d": "11-05",
+          "c": 181.6
+        },
+        {
+          "d": "11-06",
+          "c": 186.64
+        },
+        {
+          "d": "11-09",
+          "c": 178.67
+        },
+        {
+          "d": "11-10",
+          "c": 168.89
+        },
+        {
+          "d": "11-11",
+          "c": 173.73
+        },
+        {
+          "d": "11-12",
+          "c": 166.19
+        },
+        {
+          "d": "11-13",
+          "c": 162.85
+        },
+        {
+          "d": "11-16",
+          "c": 156.14
+        },
+        {
+          "d": "11-17",
+          "c": 155.46
+        },
+        {
+          "d": "11-18",
+          "c": 150.96
+        },
+        {
+          "d": "11-19",
+          "c": 145.98
+        },
+        {
+          "d": "11-20",
+          "c": 125.53
+        },
+        {
+          "d": "11-23",
+          "c": 165.05
+        },
+        {
+          "d": "11-24",
+          "c": 155.38
+        },
+        {
+          "d": "11-25",
+          "c": 149.3
+        },
+        {
+          "d": "11-27",
+          "c": 150.49
+        }
+      ]
+    },
+    {
+      "id": "844f80dbe1c67cce",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T22:55:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "BigGo Finance",
+      "type": "news",
+      "quote": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 150.49,
+      "change": 0.8,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUjhoVkQzSDBCVlJTQzl5bm40ZkFKa0RDb2ZJcl8tN2Y3Z2JqbzVyNU5pdld0YXlLMFRlWXBFS1FrNlZqM2Y3bUE3ZWFsc0JiamFPdVJFWEJYZElUUWpET1gycWIyckdQeHdMbW9LUUFfZlhJSUE?oc=5",
+      "image": null,
+      "headline": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete' - BigGo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 215.38
+        },
+        {
+          "d": "10-29",
+          "c": 213.66
+        },
+        {
+          "d": "10-30",
+          "c": 204.64
+        },
+        {
+          "d": "11-02",
+          "c": 202.06
+        },
+        {
+          "d": "11-03",
+          "c": 206.69
+        },
+        {
+          "d": "11-04",
+          "c": 200.13
+        },
+        {
+          "d": "11-05",
+          "c": 181.6
+        },
+        {
+          "d": "11-06",
+          "c": 186.64
+        },
+        {
+          "d": "11-09",
+          "c": 178.67
+        },
+        {
+          "d": "11-10",
+          "c": 168.89
+        },
+        {
+          "d": "11-11",
+          "c": 173.73
+        },
+        {
+          "d": "11-12",
+          "c": 166.19
+        },
+        {
+          "d": "11-13",
+          "c": 162.85
+        },
+        {
+          "d": "11-16",
+          "c": 156.14
+        },
+        {
+          "d": "11-17",
+          "c": 155.46
+        },
+        {
+          "d": "11-18",
+          "c": 150.96
+        },
+        {
+          "d": "11-19",
+          "c": 145.98
+        },
+        {
+          "d": "11-20",
+          "c": 125.53
+        },
+        {
+          "d": "11-23",
+          "c": 165.05
+        },
+        {
+          "d": "11-24",
+          "c": 155.38
+        },
+        {
+          "d": "11-25",
+          "c": 149.3
+        },
+        {
+          "d": "11-27",
+          "c": 150.49
+        }
+      ]
+    },
+    {
+      "id": "840b415948275353",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T21:40:21+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C. Kevin Hasset's remarks come as Jensen",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 150.49,
+      "change": 0.8,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-02-25T220601Z_1934162954_RC29TJAV1II6_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "headline": "Top Trump economic adviser downplays security risk of Huang affair as Nvidia CEO heads to D.C.",
+      "channel": "Speech",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 215.38
+        },
+        {
+          "d": "10-29",
+          "c": 213.66
+        },
+        {
+          "d": "10-30",
+          "c": 204.64
+        },
+        {
+          "d": "11-02",
+          "c": 202.06
+        },
+        {
+          "d": "11-03",
+          "c": 206.69
+        },
+        {
+          "d": "11-04",
+          "c": 200.13
+        },
+        {
+          "d": "11-05",
+          "c": 181.6
+        },
+        {
+          "d": "11-06",
+          "c": 186.64
+        },
+        {
+          "d": "11-09",
+          "c": 178.67
+        },
+        {
+          "d": "11-10",
+          "c": 168.89
+        },
+        {
+          "d": "11-11",
+          "c": 173.73
+        },
+        {
+          "d": "11-12",
+          "c": 166.19
+        },
+        {
+          "d": "11-13",
+          "c": 162.85
+        },
+        {
+          "d": "11-16",
+          "c": 156.14
+        },
+        {
+          "d": "11-17",
+          "c": 155.46
+        },
+        {
+          "d": "11-18",
+          "c": 150.96
+        },
+        {
+          "d": "11-19",
+          "c": 145.98
+        },
+        {
+          "d": "11-20",
+          "c": 125.53
+        },
+        {
+          "d": "11-23",
+          "c": 165.05
+        },
+        {
+          "d": "11-24",
+          "c": 155.38
+        },
+        {
+          "d": "11-25",
+          "c": 149.3
+        },
+        {
+          "d": "11-27",
+          "c": 150.49
+        }
+      ]
+    },
+    {
+      "id": "063fe64c7b69772a",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T21:25:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "Fox Business",
+      "type": "news",
+      "quote": "of 25M Trump Accounts sit unclaimed: 'We can do better' - Fox Business Michael Dell urges parents to act as 90% of 25M",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 58.87,
+      "change": 1.52,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVJLN1M3cERNdlJWRlFzd3JYRDFpYy1VUVNDc0JVTDlMb0lrZlZWZjdQVzlGRnQyOVMxYTFjVHpMaFNmTHcyQWxNSDZZUjBjc01jZlNPVm9BYV9ibHhqUVAzWUFrMTR1VXdQdVl1Q1F5d2JjcTZCVWpCdG4teVg1U3otd0dhM3I2WHJBVTdNSkNNSGhsSmI1Q3RqUUlZN3EyMG1iOC1scmNGZDZ0UVhVYlgxRjExd0Zoc1FhMtIBwgFBVV95cUxPVVlRcFRMclZkbURnUzBJMHNiSV9zUEtUanZyczF5cnc5T0tvR3RXMS0tWXNTcHBIZXN6YU9BUDVLYzlGRW9OQ09yc21lbHhOblhkN1duNEJaMGtHbmhsRDV3MXdBZFdVdExiSHNLVHQ0anpGUXZzTDJ0WmZlR1gyenVocHhIYzBHWkZsMUE1X2VDWV9fVHM3WUMtNXQxZWp5TWxfdWNWcjNaMFZiVkYwUl84Mzd1S2pObkhIVkhDM3Mtdw?oc=5",
+      "image": null,
+      "headline": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit unclaimed: 'We can do better' - Fox Business",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 56.35
+        },
+        {
+          "d": "10-29",
+          "c": 57.25
+        },
+        {
+          "d": "10-30",
+          "c": 56.2
+        },
+        {
+          "d": "11-02",
+          "c": 55.96
+        },
+        {
+          "d": "11-03",
+          "c": 59.63
+        },
+        {
+          "d": "11-04",
+          "c": 61.62
+        },
+        {
+          "d": "11-05",
+          "c": 59.99
+        },
+        {
+          "d": "11-06",
+          "c": 59.5
+        },
+        {
+          "d": "11-09",
+          "c": 60.51
+        },
+        {
+          "d": "11-10",
+          "c": 60.25
+        },
+        {
+          "d": "11-11",
+          "c": 60.63
+        },
+        {
+          "d": "11-12",
+          "c": 58.71
+        },
+        {
+          "d": "11-13",
+          "c": 61.11
+        },
+        {
+          "d": "11-16",
+          "c": 60.75
+        },
+        {
+          "d": "11-17",
+          "c": 59.71
+        },
+        {
+          "d": "11-18",
+          "c": 58.68
+        },
+        {
+          "d": "11-19",
+          "c": 56.98
+        },
+        {
+          "d": "11-20",
+          "c": 56.14
+        },
+        {
+          "d": "11-23",
+          "c": 57.33
+        },
+        {
+          "d": "11-24",
+          "c": 58.48
+        },
+        {
+          "d": "11-25",
+          "c": 57.99
+        },
+        {
+          "d": "11-27",
+          "c": 58.87
+        }
+      ]
+    },
+    {
+      "id": "510d8677118a6876",
+      "date": "Sun, 29 Nov 2026",
+      "ts": "2026-11-29T21:25:00+00:00",
+      "date_display": "Nov 29, 2026",
+      "source": "Fox Business",
+      "type": "news",
+      "quote": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit",
+      "company": "Dell",
+      "ticker": "DELL",
+      "price": 316.96,
+      "change": 6.7,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRVJLN1M3cERNdlJWRlFzd3JYRDFpYy1VUVNDc0JVTDlMb0lrZlZWZjdQVzlGRnQyOVMxYTFjVHpMaFNmTHcyQWxNSDZZUjBjc01jZlNPVm9BYV9ibHhqUVAzWUFrMTR1VXdQdVl1Q1F5d2JjcTZCVWpCdG4teVg1U3otd0dhM3I2WHJBVTdNSkNNSGhsSmI1Q3RqUUlZN3EyMG1iOC1scmNGZDZ0UVhVYlgxRjExd0Zoc1FhMtIBwgFBVV95cUxPVVlRcFRMclZkbURnUzBJMHNiSV9zUEtUanZyczF5cnc5T0tvR3RXMS0tWXNTcHBIZXN6YU9BUDVLYzlGRW9OQ09yc21lbHhOblhkN1duNEJaMGtHbmhsRDV3MXdBZFdVdExiSHNLVHQ0anpGUXZzTDJ0WmZlR1gyenVocHhIYzBHWkZsMUE1X2VDWV9fVHM3WUMtNXQxZWp5TWxfdWNWcjNaMFZiVkYwUl84Mzd1S2pObkhIVkhDM3Mtdw?oc=5",
+      "image": null,
+      "headline": "Michael Dell urges parents to act as 90% of 25M Trump Accounts sit unclaimed: 'We can do better' - Fox Business",
+      "channel": "News",
+      "series": [
+        {
+          "d": "10-28",
+          "c": 493.79
+        },
+        {
+          "d": "10-29",
+          "c": 475.51
+        },
+        {
+          "d": "10-30",
+          "c": 424.3
+        },
+        {
+          "d": "11-02",
+          "c": 392.78
+        },
+        {
+          "d": "11-03",
+          "c": 408.4
+        },
+        {
+          "d": "11-04",
+          "c": 372.36
+        },
+        {
+          "d": "11-05",
+          "c": 316.91
+        },
+        {
+          "d": "11-06",
+          "c": 328.53
+        },
+        {
+          "d": "11-09",
+          "c": 346.31
+        },
+        {
+          "d": "11-10",
+          "c": 334.38
+        },
+        {
+          "d": "11-11",
+          "c": 373.68
+        },
+        {
+          "d": "11-12",
+          "c": 371.17
+        },
+        {
+          "d": "11-13",
+          "c": 344.53
+        },
+        {
+          "d": "11-16",
+          "c": 320.55
+        },
+        {
+          "d": "11-17",
+          "c": 322.79
+        },
+        {
+          "d": "11-18",
+          "c": 313.11
+        },
+        {
+          "d": "11-19",
+          "c": 312.54
+        },
+        {
+          "d": "11-20",
+          "c": 278.02
+        },
+        {
+          "d": "11-23",
+          "c": 334.91
+        },
+        {
+          "d": "11-24",
+          "c": 295.28
+        },
+        {
+          "d": "11-25",
+          "c": 297.06
+        },
+        {
+          "d": "11-27",
+          "c": 316.96
+        }
+      ]
+    },
     {
       "id": "18ce7717d88425ad",
       "date": "Sun, 29 Nov 2026",
@@ -40760,534 +41300,6 @@
         {
           "d": "11-16",
           "c": 155.62
-        }
-      ]
-    },
-    {
-      "id": "c61be96ef9d0f1a9",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T17:16:04+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "The Hindu",
-      "type": "news",
-      "quote": "Trump says \u2018would not mind\u2019 Huang being reinstated at Nvidia - The Hindu Trump says \u2018would not mind\u2019 Huang being",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 162.85,
-      "change": -2.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSG5wQlhweXg0aDZyX3htdEc4bUxYVGE3aVhuMi1Ha2JpUUIyV0ZQUEZUeEdabnhlV1BNYkt5eUZ0YlBoemFLdmpKM000czUzZ292NTVtZGU2Umg5VUZfTlpsenJxVVR6RUJSSnpwQzhib3B0dTNFY055cHdhdEhVQ2VFaWJ5YUQ2emRueXFadVN3YS1ieVBLNzV5akd6d0xvMmN0WmJtUjNSbTBqU0l5RjBXVDU2SHU0Y2p5Tk5VONIBxgFBVV95cUxNOHRPY3BWQWs5OTZ0MEVZYnRaSVJIT3hLWXd4OFZ4UmlYUWt1T1djYUZRTmtzRGhaaXJLajJvRHhoZlk2U3laMW9Ea3hkaXEta2haYmw0NEN2cnNWQ1I2akpJNElGeDJxbmozRzhXZ29hUGJDSk82RHN6WU9sYWtVekVnMmtnbmZPWjdxb081SWh1NWpsaEVvNmp3bnN5MWRORk50VTh0RjBmU2hld2ZweVVON3NTeEctX0VVUGZiOGR5aHlWQUE?oc=5",
-      "image": null,
-      "headline": "Trump says \u2018would not mind\u2019 Huang being reinstated at Nvidia - The Hindu",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        }
-      ]
-    },
-    {
-      "id": "9e7b865621b8f31a",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T17:13:58+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "type": "news",
-      "quote": "says he 'would not mind' if Jensen Huang is reinstated as Nvidia CEO - ABC News - Breaking News, Latest News and Videos",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.62,
-      "change": -4.44,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUlQTWU2SGY4X1ZiRHRsT0dBaTRFMC03ckFRaGZxZzlLem5EaE94clZ3b0hEN0twUEh2RWdjX3QyZnRORWdtYnRQdmg5Yjk5UDZWaHpvZVg3Z3ZmMTVUZlNENWl4T1BBUE1NY0FQdHFLVkZPYzNGQWF3YmZRZFRreHZYLU05N0xoajdnbEU5VnJYVFRabnVVbtIBngFBVV95cUxOVkpKVTRZNi1DUEpPYklpMnd6UFprSFBBRUJIWDBuWUlCWm95ZGJBRzZLY2h5UmtuSnNnSHJfbkVqaDNWWlA4SnNPTk40VldOWmZfUXRhVkR2cnUxMUpOb1V2aGtESHNxSGFNakZtZ2d0M0YtUWlwdTdWMkt6ajJTWFl3NE1iRW0wR1ZHNmg5V0NqTXJQOTZiRTAzcmE2QQ?oc=5",
-      "image": null,
-      "headline": "Trump says he 'would not mind' if Jensen Huang is reinstated as Nvidia CEO - ABC News - Breaking News, Latest News and Videos",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 214.13
-        },
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 155.62
-        }
-      ]
-    },
-    {
-      "id": "a5e3ab2106b203da",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T17:10:03+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "BNN Bloomberg",
-      "type": "news",
-      "quote": "Trump backs potential return of Jensen Huang as Nvidia CEO - BNN Bloomberg Trump backs potential return of Jensen",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.14,
-      "change": -4.12,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV2Z2emw4U3NzV1ZyZE1zVmFyeHQ1Z2F2MWFUZ1g2LTFPRFpFNFkyWU5fMDVqeXI5VHdLYjhuWTVhTEp2V0hOdGtvNXUySE01c3d3QURWaUdHaEJUMjE5SlF3TklJeUNScEZNTzVTVVFEWDJQVmxiZ1RVeVlxeV9taklpcmlhVnFXeWhYZWRjbnQ4c2dJaWxfRFZiZ1JaT1Z6QzY3ZkZXOXhBd2JKOW56X1ZDX0xDMWFVUFkwUDB4Y3NQWkd5ZFE?oc=5",
-      "image": null,
-      "headline": "Trump backs potential return of Jensen Huang as Nvidia CEO - BNN Bloomberg",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-19",
-          "c": 217.09
-        },
-        {
-          "d": "10-20",
-          "c": 216.47
-        },
-        {
-          "d": "10-21",
-          "c": 221.97
-        },
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        }
-      ]
-    },
-    {
-      "id": "b696a602923ab159",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T17:02:00+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "24/7 Wall St.",
-      "type": "news",
-      "quote": "Deadline and TAE Merger Vote; Rumble Tumbles 11%, Meta Declines 2% - 24/7 Wall St. Trump Media Sinks 12% Ahead of",
-      "company": "Meta",
-      "ticker": "META",
-      "price": 624.31,
-      "change": -2.71,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUxTUVdfTm04SGMwazYyWTluajc4LTZHVjZNSnJNTGxxUXNpd28xVDQwN1E5OW92U0ZOQXl6UVR1Y1dfY0E5a0t3bkRaWU1LS1lLZEtiblpkWkNxMklfM2h2X1JvZkkwckJrY3JVYlNvM2l3Y3lSVDVMdjVHc0x6UVR3ZmdZZU1MRF9vQmwyWmRlY2UxeXdoWVJfcG5XUWpJdkY2bE0zVVE1QV9NMmlKdkhEVnVPNy13TUp4ZnVHN3lBSkFfb1hlSlR1M2hvQ2ZVazZseEtoQjlsQkFMT2ZOWmsyZHE5VE10?oc=5",
-      "image": null,
-      "headline": "Trump Media Sinks 12% Ahead of Convertible-Note Deadline and TAE Merger Vote; Rumble Tumbles 11%, Meta Declines 2% - 24/7 Wall St.",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 709.33
-        },
-        {
-          "d": "10-19",
-          "c": 705.44
-        },
-        {
-          "d": "10-20",
-          "c": 694.25
-        },
-        {
-          "d": "10-21",
-          "c": 697.52
-        },
-        {
-          "d": "10-22",
-          "c": 648.85
-        },
-        {
-          "d": "10-23",
-          "c": 642.62
-        },
-        {
-          "d": "10-26",
-          "c": 630.56
-        },
-        {
-          "d": "10-27",
-          "c": 620.19
-        },
-        {
-          "d": "10-28",
-          "c": 612.49
-        },
-        {
-          "d": "10-29",
-          "c": 624.52
-        },
-        {
-          "d": "10-30",
-          "c": 614.99
-        },
-        {
-          "d": "11-02",
-          "c": 606.73
-        },
-        {
-          "d": "11-03",
-          "c": 621.03
-        },
-        {
-          "d": "11-04",
-          "c": 630.0
-        },
-        {
-          "d": "11-05",
-          "c": 605.08
-        },
-        {
-          "d": "11-06",
-          "c": 610.15
-        },
-        {
-          "d": "11-09",
-          "c": 641.37
-        },
-        {
-          "d": "11-10",
-          "c": 641.39
-        },
-        {
-          "d": "11-11",
-          "c": 628.77
-        },
-        {
-          "d": "11-12",
-          "c": 623.61
-        },
-        {
-          "d": "11-13",
-          "c": 641.69
-        },
-        {
-          "d": "11-16",
-          "c": 624.31
-        }
-      ]
-    },
-    {
-      "id": "0f69f11a8772d187",
-      "date": "Mon, 16 Nov 2026",
-      "ts": "2026-11-16T17:02:00+00:00",
-      "date_display": "Nov 16, 2026",
-      "source": "24/7 Wall St.",
-      "type": "news",
-      "quote": "Trump Media Sinks 12% Ahead of Convertible-Note Deadline and TAE",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.01,
-      "change": -13.58,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeUxTUVdfTm04SGMwazYyWTluajc4LTZHVjZNSnJNTGxxUXNpd28xVDQwN1E5OW92U0ZOQXl6UVR1Y1dfY0E5a0t3bkRaWU1LS1lLZEtiblpkWkNxMklfM2h2X1JvZkkwckJrY3JVYlNvM2l3Y3lSVDVMdjVHc0x6UVR3ZmdZZU1MRF9vQmwyWmRlY2UxeXdoWVJfcG5XUWpJdkY2bE0zVVE1QV9NMmlKdkhEVnVPNy13TUp4ZnVHN3lBSkFfb1hlSlR1M2hvQ2ZVazZseEtoQjlsQkFMT2ZOWmsyZHE5VE10?oc=5",
-      "image": null,
-      "headline": "Trump Media Sinks 12% Ahead of Convertible-Note Deadline and TAE Merger Vote; Rumble Tumbles 11%, Meta Declines 2% - 24/7 Wall St.",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-16",
-          "c": 6.99
-        },
-        {
-          "d": "10-19",
-          "c": 6.43
-        },
-        {
-          "d": "10-20",
-          "c": 6.47
-        },
-        {
-          "d": "10-21",
-          "c": 6.66
-        },
-        {
-          "d": "10-22",
-          "c": 6.61
-        },
-        {
-          "d": "10-23",
-          "c": 6.4
-        },
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.01
         }
       ]
     }
