@@ -1,7 +1,547 @@
 {
-  "updated_at": "2026-12-04T09:03:27.594083+00:00",
+  "updated_at": "2026-12-04T18:11:45.635519+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "7d77afbf050290c6",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T16:35:06+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny President Donald Trump plans to visit a computer",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.34,
+      "change": -8.12,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T141224Z_1451362569_RC211PAR1CT5_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "headline": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 199.81
+        },
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.34
+        }
+      ]
+    },
+    {
+      "id": "fb9c96dbc7e07ff1",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T15:30:00+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "Foreign Policy Journal",
+      "type": "news",
+      "quote": "Trump Media & Technology Group (NASDAQ: DJT) Stock Trades At A",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 4.01,
+      "change": -7.6,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLV9fTkNES3kyVmpUVnE5T3A1SXFFUy1RUWhoaHE2a2pibC05MDlBY212STkyWnhXX2l4U0JuQmh0VFg5bVU0TjdkdnFLb2szbEk3VWtwSGQ3LWVFT2F2cGRScXJLaHZfMDdlVXR1Y29PX3hvRmFIWWYyUnFjZkFBdmpadjA4NUlmekdZYTduWHVQeWIyZl9QWnE4eFRPZThidVNGbnJVVE9PYml0SFhLS3loWVZsd3Y2WmdTb1ZvNEQ0Y19OMTZWeWpENGhqTVZ4eEdLRnJST0wyVFpLM2xtNXpmaC1ZR2xGVlFKWW40Z3Vydw?oc=5",
+      "image": null,
+      "headline": "Trump Media & Technology Group (NASDAQ: DJT) Stock Trades At A Discount Despite Wiping $883.5M In Debt From Its Books - Foreign Policy Journal",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 4.49
+        },
+        {
+          "d": "11-05",
+          "c": 4.02
+        },
+        {
+          "d": "11-06",
+          "c": 3.99
+        },
+        {
+          "d": "11-09",
+          "c": 4.06
+        },
+        {
+          "d": "11-10",
+          "c": 4.28
+        },
+        {
+          "d": "11-11",
+          "c": 5.19
+        },
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 4.01
+        }
+      ]
+    },
+    {
+      "id": "304863e512457f1b",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T11:42:37+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.34,
+      "change": -8.12,
+      "direction": "down",
+      "article_link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+      "image": null,
+      "headline": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 199.81
+        },
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.34
+        }
+      ]
+    },
+    {
+      "id": "580eeea2a984f3ad",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T11:40:42+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.34,
+      "change": -8.12,
+      "direction": "down",
+      "article_link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "image": null,
+      "headline": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 199.81
+        },
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.34
+        }
+      ]
+    },
+    {
+      "id": "df929cc3f4a6696a",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T09:35:00+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "Fortune",
+      "type": "news",
+      "quote": "Walmart cut prices, TJX funded bonuses: How 19 companies are",
+      "company": "Walmart",
+      "ticker": "WMT",
+      "price": 126.96,
+      "change": 0.73,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWYxNWltb0Z1QXYwNmUwVWRMS1ppWGhYaFFKbk1iMHRaQ2RtWWlzYUVBcGc5M3dhZXVtUkRrZml1bTVKV0M2em1SRS1GampxbkhXM1VTTWZOVlJRQjViR2ZMeGU4a0kteGFlNS1vcDRNaVRnWUhKTFU2eFBKZm1kQQ?oc=5",
+      "image": null,
+      "headline": "Walmart cut prices, TJX funded bonuses: How 19 companies are spending their Trump tariff refunds - Fortune",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 129.17
+        },
+        {
+          "d": "11-05",
+          "c": 127.72
+        },
+        {
+          "d": "11-06",
+          "c": 125.52
+        },
+        {
+          "d": "11-09",
+          "c": 125.66
+        },
+        {
+          "d": "11-10",
+          "c": 125.55
+        },
+        {
+          "d": "11-11",
+          "c": 125.67
+        },
+        {
+          "d": "11-12",
+          "c": 126.19
+        },
+        {
+          "d": "11-13",
+          "c": 128.09
+        },
+        {
+          "d": "11-16",
+          "c": 128.41
+        },
+        {
+          "d": "11-17",
+          "c": 127.52
+        },
+        {
+          "d": "11-18",
+          "c": 127.36
+        },
+        {
+          "d": "11-19",
+          "c": 126.04
+        },
+        {
+          "d": "11-20",
+          "c": 127.95
+        },
+        {
+          "d": "11-23",
+          "c": 129.58
+        },
+        {
+          "d": "11-24",
+          "c": 132.31
+        },
+        {
+          "d": "11-25",
+          "c": 131.94
+        },
+        {
+          "d": "11-27",
+          "c": 133.13
+        },
+        {
+          "d": "11-30",
+          "c": 130.03
+        },
+        {
+          "d": "12-01",
+          "c": 127.35
+        },
+        {
+          "d": "12-02",
+          "c": 126.64
+        },
+        {
+          "d": "12-03",
+          "c": 126.04
+        },
+        {
+          "d": "12-04",
+          "c": 126.96
+        }
+      ]
+    },
     {
       "id": "6a6a49aeb74a245f",
       "date": "Fri, 04 Dec 2026",
@@ -3999,6 +4539,114 @@
         {
           "d": "12-03",
           "c": 4.36
+        }
+      ]
+    },
+    {
+      "id": "b330cc70c2c4a2ec",
+      "date": "Thu, 03 Dec 2026",
+      "ts": "2026-12-03T07:40:21+00:00",
+      "date_display": "Dec 03, 2026",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "type": "news",
+      "quote": "Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 4.01,
+      "change": -7.6,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTlNxLWhIR2xFeDYzZTRuQjU2RUZJcjVkSTVIbGJvN3NyX0Q3eTNvaWVXQndoT3BtRTNqWHlFQkFyb2RRaUZ4ZjFnQVV2bGpUbWxSVklMNlJiam9sdHR6em1GTHZxQmRWVm9XRzBzV3l5NHZGT0w4SmVfQTRzR3ptVmNqNURhZ1QxZ3E4VURyMTg1NHQwbklMbjRZcDJXRzI3MGZ2c3dJeGvSAa4BQVVfeXFMUDdGSHgweGtzWU5EZ3VDQ0E3ZVp3OUtIaVlZLU80dkZUckhXUWt5cXIyQ0h2ZGh4MzNRRUFDT2Z4OWN4RUp2TkZSLWxkaFFTamUxckM0dWgxQzBOZE05Wm52cHdtb1hWTWNsSGk3cHJkaHlLWnBlWGVyZTl6RVhjdEktaGpJQUtaczI1N0lRQkpBX1pqVjVUUVBCTFNyR1R3eVlpOW94Q0I1OWhMeXdB?oc=5",
+      "image": null,
+      "headline": "'Profoundly corrupt': Trump sued in federal court over selling early access to Truth Social posts - ABC News - Breaking News, Latest News and Videos",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-04",
+          "c": 4.49
+        },
+        {
+          "d": "11-05",
+          "c": 4.02
+        },
+        {
+          "d": "11-06",
+          "c": 3.99
+        },
+        {
+          "d": "11-09",
+          "c": 4.06
+        },
+        {
+          "d": "11-10",
+          "c": 4.28
+        },
+        {
+          "d": "11-11",
+          "c": 5.19
+        },
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 4.01
         }
       ]
     },
@@ -41130,622 +41778,6 @@
           "d": "10-23",
           "c": 210.96
         },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "3ae6b474f795df61",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T09:49:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The Independent",
-      "type": "news",
-      "quote": "Trump urges Nvidia to rehire Jensen Huang and attacks Somalis in Truth Social",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGNJcDgyaWJaU3ZET2lCUmtCZ1R3ZW82Vkl1cGloUk1WWWJsSC00TFBEcE5tR2tkczN5Y0RUZ3dab2hrVDVKVWdqWW9KQzNjaEVZa01xQXQtSVJmQTNpWnlFTFFZd1dsU1ZXZk1jQVVweVFVVml6ZHpGWlBOclVnQzRwTGt6Rjc1MllBU3lkZ1IzakRIWWpzVWl4Z3RCSVZOTmJWWXBPV2ZieXd2TXExcQ?oc=5",
-      "image": null,
-      "headline": "Trump urges Nvidia to rehire Jensen Huang and attacks Somalis in Truth Social spree - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "54bf00d43041a099",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T09:49:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The Independent",
-      "type": "news",
-      "quote": "urges Nvidia to rehire Jensen Huang and attacks Somalis in Truth Social spree - The Independent Trump urges Nvidia to rehire",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 3.73,
-      "change": -8.8,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbGNJcDgyaWJaU3ZET2lCUmtCZ1R3ZW82Vkl1cGloUk1WWWJsSC00TFBEcE5tR2tkczN5Y0RUZ3dab2hrVDVKVWdqWW9KQzNjaEVZa01xQXQtSVJmQTNpWnlFTFFZd1dsU1ZXZk1jQVVweVFVVml6ZHpGWlBOclVnQzRwTGt6Rjc1MllBU3lkZ1IzakRIWWpzVWl4Z3RCSVZOTmJWWXBPV2ZieXd2TXExcQ?oc=5",
-      "image": null,
-      "headline": "Trump urges Nvidia to rehire Jensen Huang and attacks Somalis in Truth Social spree - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        }
-      ]
-    },
-    {
-      "id": "5771d34ab95e121d",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T09:38:37+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "CryptoRank",
-      "type": "news",
-      "quote": "Trump Wants Nvidia to Bring Back Jensen Huang: Could Leadership Uncertainty",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGtsblZPMXZoUnVrMUxKVUFXZ2luOVdmQVJ0ZUdYZkZ5Z2oxSjREY2RpTDN0Vm0wRzNUd1pxVWVaRk5EaHhvSUZNV1FIdXdMQkU4SmpGXzhZZEhXUExfdjVpdHQxa0liT0FfQzRNOS1GT2JmZ3BTeUY4ck1TZFhXbUZYM1VuZ0oxamFYZFpyZnItNWx2Y2dlcF9BTXIzbmFoUU4zUnhEYmhiM0wxaHFkVzRIYm5CYmFHeDVwZU4ybWY5aFdsWkd1ZUI4VWRLYTZl?oc=5",
-      "image": null,
-      "headline": "Trump Wants Nvidia to Bring Back Jensen Huang: Could Leadership Uncertainty Put NVDA Stock at Risk? - CryptoRank",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-22",
-          "c": 212.21
-        },
-        {
-          "d": "10-23",
-          "c": 210.96
-        },
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "b910e8a79f76afbb",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T09:33:09+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "Yahoo",
-      "type": "news",
-      "quote": "Trump Makes Wild Move After Shock Twist in Nvidia CEO Scandal - Yahoo Trump Makes Wild Move After Shock",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa0Ryamg5NzBydnBTcm4wMXhfSXYxRHNMTnJmREIwRDZ5VzR0SEViVTBYRTNMaUVWMVdkX1JYb1Q4bjYzaGpKblFPRkdkeGtSelMtc2FYMzZjQVBXZzRyd1lReXUxR2tYYlE5R3pQOFk2blltZGk1dFF1UW9IcG9PX1Rud2NLbGc5U2Z1N05zMG8?oc=5",
-      "image": null,
-      "headline": "Trump Makes Wild Move After Shock Twist in Nvidia CEO Scandal - Yahoo",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "99f51b9b5d508bd4",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T08:00:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "Democracy Defenders Fund",
-      "type": "news",
-      "quote": "New Report: Nvidia National Security Crisis Result of Trump Ethics Collapse -",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZzcySkN5YjY3anZVWWVDLTA1eE9GWmlJYk1UWUo1UWx2cGxVdXNSV2FnVE05ejFhYnF6V0Q4RjFiZGQ5OTBDb1JseWJkZE9lVjRZQ21TZlBDS2NBQWJMZ2h5TnNMZ3F6YkNCUnotZU9LdVBxR3l2Ymg3U2REMG5zazRHcmhDMzhUamRMLXlPUUFpTm1yVktXY0dYNVpqZnR1cms0MVBrTUwyMkxhanZIN1RGV0NhZ0xVMjlv?oc=5",
-      "image": null,
-      "headline": "New Report: Nvidia National Security Crisis Result of Trump Ethics Collapse - Democracy Defenders Fund",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "6d577e38bd229bab",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T07:48:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "Fox Business",
-      "type": "news",
-      "quote": "Trump doubles down on call for Nvidia to rehire Jensen Huang amid alleged Chinese spy scandal -",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONFJrVGN5d3FSZlNoRDBkX29hc0tMNG5EaHAzenpHMnJ0QnVpemQwY3ZHRkJTU2NoU0Vzd2tpR0ZndU9QcWw3cDd1aV9GZ3R3djQ4c0hYbkduSWNDdG1ZTklzRlJHUTh4RkR2Y1hicUZHUXVCcGJZbURSLW9BVUVCTXVocEFxWUdxWWNZUmUxV3p0eWlGTlNlZlpJcW1iOXNDTXRFaEZhaUtWblJjS0t3NXhkMGJaeWJqZ1hFeNIBwgFBVV95cUxNYlZiaHhyS1Vqbnk5YlZVZWNxUm1UaFNCc0FYTXE4dTJqMktQZVN0UjBHYnlabXFRd0ZTSWwwenV1YmdVU1BGYzVvLTJpd2lWQ3Y1MmtKMDNtQWl3VEUxb2F3T24wY2tfYmVHZjNXQlF4N0JrQmJWTXVFMnlZRVJFQTBDcnJlZjI0ZVg3V2t3NnNaSEJGdzVPN1NxdnhFXzY2b3VVbWlxOHJDTXNVa1JWQks5LWFoWW5zZ2ozbVFEWl93QQ?oc=5",
-      "image": null,
-      "headline": "Trump doubles down on call for Nvidia to rehire Jensen Huang amid alleged Chinese spy scandal - Fox Business",
-      "channel": "News",
-      "series": [
         {
           "d": "10-26",
           "c": 216.0
