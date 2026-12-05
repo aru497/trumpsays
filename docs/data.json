@@ -1,7 +1,319 @@
 {
-  "updated_at": "2026-12-05T01:07:30.844765+00:00",
+  "updated_at": "2026-12-05T09:20:01.166765+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "09e02cbe2ccb6518",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-05T03:49:54+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Nvidia's Huang said 'I do not recall' 138 times when questioned",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+      "image": null,
+      "headline": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        }
+      ]
+    },
+    {
+      "id": "b7b532b7072597fe",
+      "date": "Sat, 05 Dec 2026",
+      "ts": "2026-12-05T03:36:33+00:00",
+      "date_display": "Dec 05, 2026",
+      "source": "NHK\u30cb\u30e5\u30fc\u30b9",
+      "type": "news",
+      "quote": "Trump again says no reason for Huang to leave Nvidia - NHK\u30cb\u30e5\u30fc\u30b9 Trump again says no reason for Huang to leave",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vQmM2VTNraHUwUmt0bHYwWnBEZVFwYktidk9zNnUyeHJWcUdoaWdzdzVqdl8yRTZMUzY0S1BQV1BvdVBuSDhlT04tNXFHS0lEMVRNYWt0bHBGdEhzbHZVbVJsVQ?oc=5",
+      "image": null,
+      "headline": "Trump again says no reason for Huang to leave Nvidia - NHK\u30cb\u30e5\u30fc\u30b9",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        }
+      ]
+    },
+    {
+      "id": "d55d59327d453cd9",
+      "date": "Sat, 05 Dec 2026",
+      "ts": "2026-12-05T00:53:00+00:00",
+      "date_display": "Dec 05, 2026",
+      "source": "Yahoo Finance",
+      "type": "news",
+      "quote": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.94,
+      "change": -9.22,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+      "image": null,
+      "headline": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - Yahoo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 4.02
+        },
+        {
+          "d": "11-06",
+          "c": 3.99
+        },
+        {
+          "d": "11-09",
+          "c": 4.06
+        },
+        {
+          "d": "11-10",
+          "c": 4.28
+        },
+        {
+          "d": "11-11",
+          "c": 5.19
+        },
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        }
+      ]
+    },
     {
       "id": "43dab025d8aa9ef0",
       "date": "Fri, 04 Dec 2026",
@@ -803,6 +1115,110 @@
       ]
     },
     {
+      "id": "6e6617bc9a56e878",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T21:44:14+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "The Motley Fool",
+      "type": "news",
+      "quote": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPLURZVzFkbXZ5MVNFVFYxazhETVdGQUFiWHRmQ2RjSXoyaTNYVU5YZXRwdFJmQkpweEV5MUVOcEI2ZUZJUEtzbGxodW9jNV8tQThjV1VuUmEyelY3dU5ocjZtVWZmZ3FsZXpUTGs4dGFaQ2tvWmtxTlFZRVJYWnIwY19sXzV4bkJSSk5PVXhHSUlvMFFYWUU1WkNub3VDS0lEWktmdUlWMVp6eUpHVXlZNWszLWM2VVd0S0lJd0dkbXkwZXJuNDNLUkxWMFpjTS0yUUNwWWVSSHF3Z2hqVDAw?oc=5",
+      "image": null,
+      "headline": "President Trump Says He'd \"Hate to See\" Nvidia Without Jensen Huang. Here's What It Means for Shareholders. - The Motley Fool",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        }
+      ]
+    },
+    {
       "id": "d5e90df4a5f6e24a",
       "date": "Fri, 04 Dec 2026",
       "ts": "2026-12-04T21:23:00+00:00",
@@ -1099,6 +1515,110 @@
         {
           "d": "12-03",
           "c": 150.57
+        }
+      ]
+    },
+    {
+      "id": "469188f0199fa8be",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T20:03:12+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "BBC",
+      "type": "news",
+      "quote": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk - BBC Analysis:",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMlh3NXdKWnZNV2dYa2ZvcTUyQmpFUE9HM0NyOWozLVlkaThVcWM0Z1JzZG5nU0dGWjhPeVVqcTE1aTFPcUY3ZXEwdFlZb1gteEhaaE1HYlgzbU0?oc=5",
+      "image": null,
+      "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk - BBC",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
         }
       ]
     },
@@ -1507,6 +2027,110 @@
         {
           "d": "12-03",
           "c": 150.57
+        }
+      ]
+    },
+    {
+      "id": "a0624914b269b528",
+      "date": "Fri, 04 Dec 2026",
+      "ts": "2026-12-04T15:39:58+00:00",
+      "date_display": "Dec 04, 2026",
+      "source": "Yahoo Finance",
+      "type": "news",
+      "quote": "Trump says Huang should remain at Nvidia, but his full-throated defense is softening - Yahoo",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQkRrb1ZhbFBBTWFSNjB5aGRSVUJWTmNLMDFVcWxUVkl4Q3dRUzh4M2lsU0FGbTBzTm81cXI2UEZsS3U2V051bU5oaGRkVXdoTXI1UzdDN1BWZ0p1aVpkVkhOYlB0N1h3YnZuTlFkZUJVT0pFMkRIRmhUelFITTR4X04wWmlTYnNsc09YMmx1ZElIU3dPZF82M1RHekdjVUpJakFxZHBsRUNvemx5cVFwSlJaS21KSmtXZUFTbU1NOFd1N1pPcHZ4UzhBQXpkeFItZnlJQmZEdw?oc=5",
+      "image": null,
+      "headline": "Trump says Huang should remain at Nvidia, but his full-throated defense is softening - Yahoo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
         }
       ]
     },
@@ -3903,6 +4527,110 @@
         {
           "d": "12-03",
           "c": 4.34
+        }
+      ]
+    },
+    {
+      "id": "c496c2efd9c20be0",
+      "date": "Thu, 03 Dec 2026",
+      "ts": "2026-12-03T19:26:48+00:00",
+      "date_display": "Dec 03, 2026",
+      "source": "Gizmodo",
+      "type": "news",
+      "quote": "Trump Defends Nvidia CEO Jensen Huang Amid Senate Hearing - Gizmodo Trump",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.81,
+      "change": -7.81,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWGVWWFBPZ0FrOFdYdWo2WE5CZVJza1N2dWZINXJfSEZIemZVOE13d1RUQUdjbmVjVzFRQ2lpS2VtRmhGd0xCdWhLUzRMTU1vMDF0ZHhvZzFBTE5xdU9nWGI3blNDNUxieEo0NTZVT2JXMFVNMzhMRjdJdFhVX2dUSWo5UjNtdU9TdXhQOXF2RHBfNnVyR1hEc3pVdUxkZTNLcERrVFR3dnlYSW5LWVg1SHVqdW9rUGFoSC13VkRRUVhGcVk?oc=5",
+      "image": null,
+      "headline": "Trump Defends Nvidia CEO Jensen Huang Amid Senate Hearing - Gizmodo",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-05",
+          "c": 181.31
+        },
+        {
+          "d": "11-06",
+          "c": 186.34
+        },
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
         }
       ]
     },
@@ -40988,718 +41716,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQlZ2SUZLWDVHQURZRE9rd1g2dHRpbzE1RFdkUENhVVF3OFUtSjFsWjFaeUxxc3QzaDhVaVhUaUpDNFlHX19yNjFnX0RMQUpzUVNUaDFOeUFvckJySnFPVm5LdDdHaVM1Q2x1WDhTTGxOYWI0aVlobDhOMUNOTDZadEl3?oc=5",
       "image": null,
       "headline": "Trump Praises Nvidia Board for Reinstating Huang - Newsmax",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "e8cd00dc656624d5",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:47:56+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "Yahoo Finance Australia",
-      "type": "news",
-      "quote": "Trump praises 'correct and proper' return of Nvidia's Jensen Huang - Yahoo Finance Australia Trump praises",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORzIxT0NmX2pFZldKR3pGREs0MUY3MWh1SzRMRlNOd3dZTUxzOHFSVjRfaFVhQ0QxeUNHQW9WLTkzNDRGOElDcE9EZGRjdVRRLXJoWlZsRUdYa0F3OW03N1c0MVE2NlVJRlRRSVcteW9lamhyVnltUzRSVy1PM0xLWFJvUjY5eGtqbzVvSA?oc=5",
-      "image": null,
-      "headline": "Trump praises 'correct and proper' return of Nvidia's Jensen Huang - Yahoo Finance Australia",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "1e2e6f27135e1849",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:36:09+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "CNN",
-      "type": "news",
-      "quote": "Hours before Nvidia board announced Huang\u2019s return, President Donald Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcjhCSGIwLV9SOTZId2gybUI2czl3TTViV1ppY2NxSHN6a1FoQmE3akZ2S19FNURVWXN0UWxqdzNLX0EzdUdlWmxPdE5XcXd4QkNpU3JkazJkcmZ5YzFGVlFlS2REdW4yWHoyWG9MblhVcmR1V2NwY3lYVzFpVFUxYmpfRndjSjl3N1plaWNUVmxlMG9ob3ZISVl6ZUhMN0RmRUVYNUlxcUZTWG5PRm83MmdvdnB4S25HdzUtdGozdy1RYV9zVXZUVzBkNG9wR0ZmeVVNeHBWX1FyXy15MFFmVUVMTXgwM3ZpQW1mUEpITGJucEtPQUNpN29PLU93WTFV?oc=5",
-      "image": null,
-      "headline": "Hours before Nvidia board announced Huang\u2019s return, President Donald Trump endorsed his reinstatement in a Truth Social post - CNN",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "ceeed0f292befe5d",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:36:09+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "CNN",
-      "type": "news",
-      "quote": "President Donald Trump endorsed his reinstatement in a Truth Social post - CNN Hours before Nvidia board announced Huang\u2019s",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 3.73,
-      "change": -8.8,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcjhCSGIwLV9SOTZId2gybUI2czl3TTViV1ppY2NxSHN6a1FoQmE3akZ2S19FNURVWXN0UWxqdzNLX0EzdUdlWmxPdE5XcXd4QkNpU3JkazJkcmZ5YzFGVlFlS2REdW4yWHoyWG9MblhVcmR1V2NwY3lYVzFpVFUxYmpfRndjSjl3N1plaWNUVmxlMG9ob3ZISVl6ZUhMN0RmRUVYNUlxcUZTWG5PRm83MmdvdnB4S25HdzUtdGozdy1RYV9zVXZUVzBkNG9wR0ZmeVVNeHBWX1FyXy15MFFmVUVMTXgwM3ZpQW1mUEpITGJucEtPQUNpN29PLU93WTFV?oc=5",
-      "image": null,
-      "headline": "Hours before Nvidia board announced Huang\u2019s return, President Donald Trump endorsed his reinstatement in a Truth Social post - CNN",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        }
-      ]
-    },
-    {
-      "id": "de0929390e8db747",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:30:04+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The Hill",
-      "type": "news",
-      "quote": "Trump praises Nvidia\u2019s move reinstating Huang - The Hill Trump praises Nvidia\u2019s",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONmVuY1ptbTBIZW9KR1ZIdE1BNldHSjFuOE45dmNha3c0c1pqTFV2amxSZ0c5bkZocHJkNTNlVndPMWp5WERxSEFDd1NxdDFpc0t5Z2QtRHdlejhHdEM0YW5rdzJBTnJFSkdOTDhIb3l2SS1TN1FBeGtaUlV5VGtvTU5rSm1VdWV5eGEtLVRsNm0wQ0JueVZRV25jY9IBmwFBVV95cUxONmVuY1ptbTBIZW9KR1ZIdE1BNldHSjFuOE45dmNha3c0c1pqTFV2amxSZ0c5bkZocHJkNTNlVndPMWp5WERxSEFDd1NxdDFpc0t5Z2QtRHdlejhHdEM0YW5rdzJBTnJFSkdOTDhIb3l2SS1TN1FBeGtaUlV5VGtvTU5rSm1VdWV5eGEtLVRsNm0wQ0JueVZRV25jYw?oc=5",
-      "image": null,
-      "headline": "Trump praises Nvidia\u2019s move reinstating Huang - The Hill",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "2b5d5cb300729409",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:30:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The Hill",
-      "type": "news",
-      "quote": "Trump praises Nvidia\u2019s reinstatement of Huang - The Hill Trump praises Nvidia\u2019s",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTRCVVI2WFI4YjhvRzFDa19veWQ2LVFEdFBRN3hMYWtxMjUxYnhWS1NNcXZTdEp0YjZOeWNZbTNPU2hTZGFXc2wwTm9wNUpubFZXS0VzQ1JZWnlMNi1vQUpmUUY4bHRWZHFSUktPdC1vbm53bFlQMnBrQ1ZIbW41Z3JCbjh3R0xfRXUwOUlWdXRZWkNHcFHSAZsBQVVfeXFMTjZlbmNabW0wSGVvSkdWSHRNQTZXR0oxbjhOOXZjYWt3NHNaakxVdmpsUmdHOW5GaHByZDUzZVZ3TzFqeVhEcUhBQ3dTcXQxaXNLeWdkLUR3ZXo4R3RDNGFua3cyQU5yRUpHTkw4SG95dkktUzdRQXhrWlJVeVRrb01Oa0ptVXVleXhhLS1UbDZtMENCbnlWUVduY2M?oc=5",
-      "image": null,
-      "headline": "Trump praises Nvidia\u2019s reinstatement of Huang - The Hill",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "1dfee6b1be706425",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:28:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The Motley Fool",
-      "type": "news",
-      "quote": "Nvidia Stock Jumped on Trump's Call to Rehire Jensen Huang. - The",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNazQ4dWFPSVllX05wLVVaYU1SV2d6U05GOWd4ZGVXVlE1ZWRtTjI0VHd4NkNTQjd2MzRESVhQMWlCc1RNVGdSLVlSeUdpV2V1X1NMNUJjaWVCUVFWUnJQZHZqZ3IzUTkyY1duVlNtdU94UktuMVN4Q1BHVGEydDhKb196TDB4bkt5dTdxc2thdjY2VXBXa1ZZVTVYQUE5YkpRbHRERkNrMnJNa3ZTLVdTSkhOX0hGNVVzdTItbEFrdnJkNGtPaVE?oc=5",
-      "image": null,
-      "headline": "Nvidia Stock Jumped on Trump's Call to Rehire Jensen Huang. - The Motley Fool",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "9fb51a93109f063f",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T14:28:00+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "Reuters",
-      "type": "news",
-      "quote": "Trump rewrites the lame-duck rules with flex on Nvidia CEO - Reuters Trump rewrites the lame-duck rules with flex",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc3l1T3NpNEY5eFRTQ0xVT2tBNjQyS3JFaUF3SmQydUpCY0RaZEFZWDgyaUdhTUR2R2xzamVmcTJjeHFzRDN2eVpEVjVneE5QWHc0ZXlrSWc3T0gwSFlUY1k4ZjYzbm1GbWVxWVdxYW1XU1daZWNCZkVGeUFRRkxZQnpJS1JpZHY1UGRYVTExM29fbTRmbkpOU3hWUVl6Y1BPUjQxZzlOQ2sxUQ?oc=5",
-      "image": null,
-      "headline": "Trump rewrites the lame-duck rules with flex on Nvidia CEO - Reuters",
       "channel": "News",
       "series": [
         {
