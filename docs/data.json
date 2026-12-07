@@ -1,7 +1,207 @@
 {
-  "updated_at": "2026-12-07T04:01:16.024583+00:00",
+  "updated_at": "2026-12-07T15:52:57.210257+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "7b6a09a032df0ecf",
+      "date": "Mon, 07 Dec 2026",
+      "ts": "2026-12-07T12:05:00+00:00",
+      "date_display": "Dec 07, 2026",
+      "source": "Cointribune",
+      "type": "news",
+      "quote": "Nvidia : Jim Cramer Believes Jensen Huang Needs a Trump Pardon -",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 131.02,
+      "change": -5.61,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDVabDBVMlNhcGVlUk13aTRUb1RvdkU4eUYtSm92b19BSlk3WjZ3aEZRellzVTFiamJCYk9LVVlTWEZCWlF1ay1DbWQ0a1NDb3lFRVZDb1ZQdzJvNkhTWmRSS09PZWkyZVV6c2dETVVXOXQtUEtCdGdkSHVTNld3WEZRa2JFLUN6SEg0YTJ3?oc=5",
+      "image": null,
+      "headline": "Nvidia : Jim Cramer Believes Jensen Huang Needs a Trump Pardon - Cointribune",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 131.02
+        }
+      ]
+    },
+    {
+      "id": "61c28934ac80c842",
+      "date": "Mon, 07 Dec 2026",
+      "ts": "2026-12-07T09:43:57+00:00",
+      "date_display": "Dec 07, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Nvidia CEO faces hearing with House Intelligence Committee",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 131.02,
+      "change": -5.61,
+      "direction": "down",
+      "article_link": "https://www.npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
+      "image": null,
+      "headline": "Nvidia CEO faces hearing with House Intelligence Committee",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 131.02
+        }
+      ]
+    },
     {
       "id": "9f7f20ecc01ec566",
       "date": "Mon, 07 Dec 2026",
@@ -103,6 +303,106 @@
         {
           "d": "12-04",
           "c": 3.94
+        }
+      ]
+    },
+    {
+      "id": "f18918926cca41f0",
+      "date": "Sun, 06 Dec 2026",
+      "ts": "2026-12-06T21:33:21+00:00",
+      "date_display": "Dec 06, 2026",
+      "source": "CNN",
+      "type": "news",
+      "quote": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 131.02,
+      "change": -5.61,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
+      "image": null,
+      "headline": "Blanche says there is no evidence Huang or Nvidia broke laws as lawmakers continue to cast doubts over the company - CNN",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-09",
+          "c": 178.38
+        },
+        {
+          "d": "11-10",
+          "c": 168.62
+        },
+        {
+          "d": "11-11",
+          "c": 173.45
+        },
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 131.02
         }
       ]
     },
@@ -727,6 +1027,106 @@
         {
           "d": "12-04",
           "c": 3.94
+        }
+      ]
+    },
+    {
+      "id": "ca94f4a12ea38282",
+      "date": "Sat, 05 Dec 2026",
+      "ts": "2026-12-05T17:40:49+00:00",
+      "date_display": "Dec 05, 2026",
+      "source": "Yahoo Lifestyle Canada",
+      "type": "news",
+      "quote": "Donald Trump's Truth Social Parent Company 'Scrambles' to Cover $25Million Crypto",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 3.81,
+      "change": -3.3,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT2x5OFNadGdic1M5ejRrMUdDYjdvVUdXT29zaDlpTWswc2Vvc3FqeDU2dDZ5VTItU0VJZ2ZrZXptc3Fvd0VCalctTjBHVm1OUkt2VnFUd2RKX210WWJaeHV3ZVpRQjdoR1Rvc2p4eVFMc2UwejVKQTNZb05CUTc4cg?oc=5",
+      "image": null,
+      "headline": "Donald Trump's Truth Social Parent Company 'Scrambles' to Cover $25Million Crypto Margin Call Days After $450Million Loan Taken, Sources Say - Yahoo Lifestyle Canada",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-09",
+          "c": 4.06
+        },
+        {
+          "d": "11-10",
+          "c": 4.28
+        },
+        {
+          "d": "11-11",
+          "c": 5.19
+        },
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.81
         }
       ]
     },
@@ -41425,422 +41825,6 @@
         {
           "d": "11-20",
           "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "1eced070b3c25f47",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T17:04:35+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Trump\u2019s Own Stock Portfolio Likely Benefits From Nvidia\u2019s Rise - The New York Times Trump\u2019s Own Stock Portfolio",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 125.53,
-      "change": -14.01,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDFUcXJ0QmJqOHJ2V0tOUE5hTUgtTy01cnBiY0swakpXM1FQektvVGpmNDZVSTdkeFhpQ3dNVEpJUkcwYXlWRjViVUM3cENGZk9wb3NRZS1BV0lzVEJfZDVnVk9pYy0xVU9fYUZuTjZXQjllc1ZsRklOODZJS3NKNGlIM2lyUQ?oc=5",
-      "image": null,
-      "headline": "Trump\u2019s Own Stock Portfolio Likely Benefits From Nvidia\u2019s Rise - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        }
-      ]
-    },
-    {
-      "id": "608caa4d9f109323",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T17:04:35+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Stock Portfolio Likely Benefits From Nvidia\u2019s Rise - The New York Times Trump\u2019s Own Stock Portfolio Likely Benefits From Nvidia\u2019s",
-      "company": "New York Times",
-      "ticker": "NYT",
-      "price": 68.62,
-      "change": -0.61,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTDFUcXJ0QmJqOHJ2V0tOUE5hTUgtTy01cnBiY0swakpXM1FQektvVGpmNDZVSTdkeFhpQ3dNVEpJUkcwYXlWRjViVUM3cENGZk9wb3NRZS1BV0lzVEJfZDVnVk9pYy0xVU9fYUZuTjZXQjllc1ZsRklOODZJS3NKNGlIM2lyUQ?oc=5",
-      "image": null,
-      "headline": "Trump\u2019s Own Stock Portfolio Likely Benefits From Nvidia\u2019s Rise - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 70.66
-        },
-        {
-          "d": "10-27",
-          "c": 69.81
-        },
-        {
-          "d": "10-28",
-          "c": 69.18
-        },
-        {
-          "d": "10-29",
-          "c": 69.42
-        },
-        {
-          "d": "10-30",
-          "c": 70.17
-        },
-        {
-          "d": "11-02",
-          "c": 69.96
-        },
-        {
-          "d": "11-03",
-          "c": 67.12
-        },
-        {
-          "d": "11-04",
-          "c": 66.5
-        },
-        {
-          "d": "11-05",
-          "c": 65.57
-        },
-        {
-          "d": "11-06",
-          "c": 68.36
-        },
-        {
-          "d": "11-09",
-          "c": 72.17
-        },
-        {
-          "d": "11-10",
-          "c": 72.58
-        },
-        {
-          "d": "11-11",
-          "c": 72.7
-        },
-        {
-          "d": "11-12",
-          "c": 71.46
-        },
-        {
-          "d": "11-13",
-          "c": 72.81
-        },
-        {
-          "d": "11-16",
-          "c": 73.5
-        },
-        {
-          "d": "11-17",
-          "c": 73.82
-        },
-        {
-          "d": "11-18",
-          "c": 70.8
-        },
-        {
-          "d": "11-19",
-          "c": 69.04
-        },
-        {
-          "d": "11-20",
-          "c": 68.62
-        }
-      ]
-    },
-    {
-      "id": "89b1f26b2d80c2f1",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T16:51:55+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Trump Wanted Nvidia\u2019s Chief Reinstated. Here\u2019s How He Succeeded. - The New",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41T3Z1VnJLSk9LLURuSVhPYVJEdHZmUXIwQzYteGVERktDYm55NEpKNU1jMEFpbzgtTmVURzlzU2drN0Juc19HR0tCREl2MUJRWjFaTGFCd3FJWVEwNUwwalc3RktTcHVLMDVfMnZCVU9DLUZMaWZ1dnd3?oc=5",
-      "image": null,
-      "headline": "Trump Wanted Nvidia\u2019s Chief Reinstated. Here\u2019s How He Succeeded. - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "9d44ec5496fe7b44",
-      "date": "Mon, 23 Nov 2026",
-      "ts": "2026-11-23T16:51:55+00:00",
-      "date_display": "Nov 23, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Nvidia\u2019s Chief Reinstated. Here\u2019s How He Succeeded. - The New York Times Trump Wanted Nvidia\u2019s Chief Reinstated. Here\u2019s How He",
-      "company": "New York Times",
-      "ticker": "NYT",
-      "price": 71.47,
-      "change": -0.32,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41T3Z1VnJLSk9LLURuSVhPYVJEdHZmUXIwQzYteGVERktDYm55NEpKNU1jMEFpbzgtTmVURzlzU2drN0Juc19HR0tCREl2MUJRWjFaTGFCd3FJWVEwNUwwalc3RktTcHVLMDVfMnZCVU9DLUZMaWZ1dnd3?oc=5",
-      "image": null,
-      "headline": "Trump Wanted Nvidia\u2019s Chief Reinstated. Here\u2019s How He Succeeded. - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 69.18
-        },
-        {
-          "d": "10-29",
-          "c": 69.42
-        },
-        {
-          "d": "10-30",
-          "c": 70.17
-        },
-        {
-          "d": "11-02",
-          "c": 69.96
-        },
-        {
-          "d": "11-03",
-          "c": 67.12
-        },
-        {
-          "d": "11-04",
-          "c": 66.5
-        },
-        {
-          "d": "11-05",
-          "c": 65.57
-        },
-        {
-          "d": "11-06",
-          "c": 68.36
-        },
-        {
-          "d": "11-09",
-          "c": 72.17
-        },
-        {
-          "d": "11-10",
-          "c": 72.58
-        },
-        {
-          "d": "11-11",
-          "c": 72.7
-        },
-        {
-          "d": "11-12",
-          "c": 71.46
-        },
-        {
-          "d": "11-13",
-          "c": 72.81
-        },
-        {
-          "d": "11-16",
-          "c": 73.5
-        },
-        {
-          "d": "11-17",
-          "c": 73.82
-        },
-        {
-          "d": "11-18",
-          "c": 70.8
-        },
-        {
-          "d": "11-19",
-          "c": 69.04
-        },
-        {
-          "d": "11-20",
-          "c": 68.62
-        },
-        {
-          "d": "11-23",
-          "c": 68.32
-        },
-        {
-          "d": "11-24",
-          "c": 70.44
-        },
-        {
-          "d": "11-25",
-          "c": 71.7
-        },
-        {
-          "d": "11-27",
-          "c": 71.47
         }
       ]
     }
