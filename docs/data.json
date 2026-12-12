@@ -1,7 +1,754 @@
 {
-  "updated_at": "2026-12-11T10:58:17.446854+00:00",
+  "updated_at": "2026-12-12T03:55:50.744622+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "0e375cd733717d50",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T23:58:00+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "24/7 Wall St.",
+      "type": "news",
+      "quote": "Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.18,
+      "change": 0.32,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOeWxfNTVSX3ZDazh3VmQ3Y0RnT0l6LXlZLTAtLWkyNlFNbkVabm5OczNpMHdMSkU3OVBqXzRjTktsUTBQMGlMRnM0bFQ5UzdQOTVLZXp6NkpVcUw4VzI4N3ZyZ193RnNHS3RSRE1NTmJjN0hzbzQ4YnFXMDA5ajVKTFYzUmFIajJwVXdtb2JmaEppTTRqcVhxaFE4blZ2ZmZKZ2wtZXJWeFBtSENUOWZaUjUyZklYYnQ1cVVNc0N2VC1rZFVFcFBOVUJpckZOZTZNVzJvVTNvQkExX2ltS3B2OS00ckFkZ2JRQVJKQzFLc1MwTUxwd1RaTWpiX2tPWHF4cDZUNGNHRldkT3FGS2p3QklfVG5xQWVvQzljc2tXTGwzUmR3d0E0UFp4YmNXWk1La2NHMjBjOHYzSnYzTU4ydGlWY0taNGhBaGptZ2NmRjhIZw?oc=5",
+      "image": null,
+      "headline": "Trump Media's Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins' Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - 24/7 Wall St.",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        }
+      ]
+    },
+    {
+      "id": "983f506663371e43",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T23:45:50+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "at the G20 summit Correction: In this segment we misstated Microsoft President Brad Smith's title. We regret the",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "price": 439.91,
+      "change": -0.38,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/show/whats-at-stake-for-the-worlds-major-economies-at-the-g20-summit",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/worldstage-1024x683.jpg",
+      "headline": "What's at stake for the world's major economies at the G20 summit",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 521.99
+        },
+        {
+          "d": "11-13",
+          "c": 522.87
+        },
+        {
+          "d": "11-16",
+          "c": 516.99
+        },
+        {
+          "d": "11-17",
+          "c": 505.26
+        },
+        {
+          "d": "11-18",
+          "c": 507.31
+        },
+        {
+          "d": "11-19",
+          "c": 498.3
+        },
+        {
+          "d": "11-20",
+          "c": 484.52
+        },
+        {
+          "d": "11-23",
+          "c": 492.5
+        },
+        {
+          "d": "11-24",
+          "c": 496.13
+        },
+        {
+          "d": "11-25",
+          "c": 489.93
+        },
+        {
+          "d": "11-27",
+          "c": 492.85
+        },
+        {
+          "d": "11-30",
+          "c": 487.2
+        },
+        {
+          "d": "12-01",
+          "c": 475.46
+        },
+        {
+          "d": "12-02",
+          "c": 476.54
+        },
+        {
+          "d": "12-03",
+          "c": 467.11
+        },
+        {
+          "d": "12-04",
+          "c": 450.0
+        },
+        {
+          "d": "12-07",
+          "c": 458.57
+        },
+        {
+          "d": "12-08",
+          "c": 476.88
+        },
+        {
+          "d": "12-09",
+          "c": 457.89
+        },
+        {
+          "d": "12-10",
+          "c": 441.6
+        },
+        {
+          "d": "12-11",
+          "c": 439.91
+        }
+      ]
+    },
+    {
+      "id": "9a6d700b79b8c5c0",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T23:35:03+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "and Atkins Stohr on the generational shift in politics New York Times columnist David Brooks and Kimberly Atkins Stohr of the",
+      "company": "New York Times",
+      "ticker": "NYT",
+      "price": 73.87,
+      "change": 1.09,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/show/brooks-and-atkins-stohr-on-the-generational-shift-in-politics",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/brooksandatkinsnologo-1024x576.jpg",
+      "headline": "Brooks and Atkins Stohr on the generational shift in politics",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 71.46
+        },
+        {
+          "d": "11-13",
+          "c": 72.81
+        },
+        {
+          "d": "11-16",
+          "c": 73.5
+        },
+        {
+          "d": "11-17",
+          "c": 73.82
+        },
+        {
+          "d": "11-18",
+          "c": 70.8
+        },
+        {
+          "d": "11-19",
+          "c": 69.04
+        },
+        {
+          "d": "11-20",
+          "c": 68.62
+        },
+        {
+          "d": "11-23",
+          "c": 68.32
+        },
+        {
+          "d": "11-24",
+          "c": 70.44
+        },
+        {
+          "d": "11-25",
+          "c": 71.7
+        },
+        {
+          "d": "11-27",
+          "c": 71.47
+        },
+        {
+          "d": "11-30",
+          "c": 71.65
+        },
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
+        }
+      ]
+    },
+    {
+      "id": "26e0526c76b48036",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T22:02:08+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "\ub9e4\uc77c\uacbd\uc81c",
+      "type": "news",
+      "quote": "Gates Says Trump Shouldn't Direct Corporate Boards After Nvidia Intervention - \ub9e4\uc77c\uacbd\uc81c Bill Gates Says Trump Shouldn't Direct",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 127.53,
+      "change": 1.56,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZU05FMktqbENfVmFXWkIzX2t4ZUJqZlRob2h5V1NQUkJieXB5aV9lQ29yem5wWmlPNmd4QS1ZMnlyWmFMRUZXNnNrd1NDLWM?oc=5",
+      "image": null,
+      "headline": "Bill Gates Says Trump Shouldn't Direct Corporate Boards After Nvidia Intervention - \ub9e4\uc77c\uacbd\uc81c",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        }
+      ]
+    },
+    {
+      "id": "7b4ede69aced5faf",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T19:56:47+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects Sens. Patty",
+      "company": "Tiktok",
+      "ticker": "",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://www.pbs.org/newshour/politics/senate-democrats-are-investigating-the-use-of-tiktok-settlement-money-to-fund-trumps-dc-projects",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T202049Z_2112712696_RC28ROAWS944_RTRMADP_3_USA-CONGRESS-1024x683.jpg",
+      "headline": "Senate Democrats are investigating the use of TikTok settlement money to fund Trump's D.C. projects",
+      "channel": "News",
+      "series": null
+    },
+    {
+      "id": "d13ff545284106a9",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T17:49:30+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "WATCH: House passes farm bill, delaying SNAP cost-sharing mandate for states The bill passed by an",
+      "company": "Snap",
+      "ticker": "SNAP",
+      "price": 5.41,
+      "change": 3.24,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/politics/watch-live-house-passes-farm-bill-delaying-snap-cost-sharing-mandate-for-states",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-20T175604Z_816724291_RC2QROAVB2KB_RTRMADP_3_CHRISTMAS-SEASON-TREE-CAPITOLHILL-1024x683.jpg",
+      "headline": "WATCH: House passes farm bill, delaying SNAP cost-sharing mandate for states",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 5.22
+        },
+        {
+          "d": "11-13",
+          "c": 5.26
+        },
+        {
+          "d": "11-16",
+          "c": 5.09
+        },
+        {
+          "d": "11-17",
+          "c": 5.5
+        },
+        {
+          "d": "11-18",
+          "c": 5.44
+        },
+        {
+          "d": "11-19",
+          "c": 5.12
+        },
+        {
+          "d": "11-20",
+          "c": 4.55
+        },
+        {
+          "d": "11-23",
+          "c": 4.92
+        },
+        {
+          "d": "11-24",
+          "c": 4.89
+        },
+        {
+          "d": "11-25",
+          "c": 5.04
+        },
+        {
+          "d": "11-27",
+          "c": 5.19
+        },
+        {
+          "d": "11-30",
+          "c": 5.35
+        },
+        {
+          "d": "12-01",
+          "c": 5.94
+        },
+        {
+          "d": "12-02",
+          "c": 5.8
+        },
+        {
+          "d": "12-03",
+          "c": 5.61
+        },
+        {
+          "d": "12-04",
+          "c": 5.37
+        },
+        {
+          "d": "12-07",
+          "c": 5.32
+        },
+        {
+          "d": "12-08",
+          "c": 5.31
+        },
+        {
+          "d": "12-09",
+          "c": 5.33
+        },
+        {
+          "d": "12-10",
+          "c": 5.24
+        },
+        {
+          "d": "12-11",
+          "c": 5.41
+        }
+      ]
+    },
+    {
+      "id": "a17aa0520acbeebc",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T16:44:55+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "qz.com",
+      "type": "news",
+      "quote": "Claiming a child's Trump Account unlocks SpaceX shares and Dell money - qz.com Claiming a child's Trump Account unlocks",
+      "company": "Dell",
+      "ticker": "DELL",
+      "price": 300.8,
+      "change": -8.85,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TdjBsWVJBVkhHcHBfNW5McjV5SFRUZEdYQkVQaVBKdF9yVXdFTGFXMm4zZjEzdTJ2RU5HYnBud2RreUdfVVUxLWxTbE5vZ1I5VXF3SnpqTmpER3c?oc=5",
+      "image": null,
+      "headline": "Claiming a child's Trump Account unlocks SpaceX shares and Dell money - qz.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 371.17
+        },
+        {
+          "d": "11-13",
+          "c": 344.53
+        },
+        {
+          "d": "11-16",
+          "c": 320.55
+        },
+        {
+          "d": "11-17",
+          "c": 322.79
+        },
+        {
+          "d": "11-18",
+          "c": 313.11
+        },
+        {
+          "d": "11-19",
+          "c": 312.54
+        },
+        {
+          "d": "11-20",
+          "c": 278.02
+        },
+        {
+          "d": "11-23",
+          "c": 334.91
+        },
+        {
+          "d": "11-24",
+          "c": 295.28
+        },
+        {
+          "d": "11-25",
+          "c": 297.06
+        },
+        {
+          "d": "11-27",
+          "c": 316.96
+        },
+        {
+          "d": "11-30",
+          "c": 328.4
+        },
+        {
+          "d": "12-01",
+          "c": 353.01
+        },
+        {
+          "d": "12-02",
+          "c": 357.15
+        },
+        {
+          "d": "12-03",
+          "c": 376.18
+        },
+        {
+          "d": "12-04",
+          "c": 355.17
+        },
+        {
+          "d": "12-07",
+          "c": 334.14
+        },
+        {
+          "d": "12-08",
+          "c": 341.99
+        },
+        {
+          "d": "12-09",
+          "c": 354.01
+        },
+        {
+          "d": "12-10",
+          "c": 329.99
+        },
+        {
+          "d": "12-11",
+          "c": 300.8
+        }
+      ]
+    },
+    {
+      "id": "873d7bdd9fa6896f",
+      "date": "Fri, 11 Dec 2026",
+      "ts": "2026-12-11T15:46:23+00:00",
+      "date_display": "Dec 11, 2026",
+      "source": "Futurism",
+      "type": "news",
+      "quote": "Truth Social Appears to Be Facing a Brutal Reckoning - Futurism Truth",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 3.18,
+      "change": 0.32,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10emVXTW83QXE2bHM3TWR3ZC0tbUxuX2RhNDFQVEhic2NBaXhBVUlhS2syVVVNNktmVlh6MS1XOVJKdmt1WVo5ZzRZTFNNZTdiVm4xZ3ZIZjNZYUdQb202MThMUVQzVEV5SDJzclYtTGl1WTA?oc=5",
+      "image": null,
+      "headline": "Truth Social Appears to Be Facing a Brutal Reckoning - Futurism",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        }
+      ]
+    },
     {
       "id": "37f8f02849c62465",
       "date": "Thu, 10 Dec 2026",
@@ -1474,6 +2221,110 @@
         {
           "d": "12-10",
           "c": 3.17
+        }
+      ]
+    },
+    {
+      "id": "aba7ab4337538142",
+      "date": "Thu, 10 Dec 2026",
+      "ts": "2026-12-10T10:04:30+00:00",
+      "date_display": "Dec 10, 2026",
+      "source": "The New York Times",
+      "type": "news",
+      "quote": "| Trump and the Art of a Deal That Makes No Sense - The New York Times Opinion | Trump and the Art of a Deal That Makes No",
+      "company": "New York Times",
+      "ticker": "NYT",
+      "price": 73.87,
+      "change": 1.09,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RVW5vNzJDQnBqVDVXVkdUMHVNZmNsb0FsTEEtY0ZHVG5pcEI2VUdlUEFkdGRfUEpEc1ZPdjNUZ2Y2UnFsTkFqMUlQOUliMG1ZbEhuVnJrMVRnUDBXUVc3QUhMZjREME1ub3ZMeTBwQU16ZHkyeUNZ?oc=5",
+      "image": null,
+      "headline": "Opinion | Trump and the Art of a Deal That Makes No Sense - The New York Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 71.46
+        },
+        {
+          "d": "11-13",
+          "c": 72.81
+        },
+        {
+          "d": "11-16",
+          "c": 73.5
+        },
+        {
+          "d": "11-17",
+          "c": 73.82
+        },
+        {
+          "d": "11-18",
+          "c": 70.8
+        },
+        {
+          "d": "11-19",
+          "c": 69.04
+        },
+        {
+          "d": "11-20",
+          "c": 68.62
+        },
+        {
+          "d": "11-23",
+          "c": 68.32
+        },
+        {
+          "d": "11-24",
+          "c": 70.44
+        },
+        {
+          "d": "11-25",
+          "c": 71.7
+        },
+        {
+          "d": "11-27",
+          "c": 71.47
+        },
+        {
+          "d": "11-30",
+          "c": 71.65
+        },
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
         }
       ]
     },
@@ -40387,950 +41238,6 @@
         {
           "d": "12-09",
           "c": 132.82
-        }
-      ]
-    },
-    {
-      "id": "6bcec10423015ab2",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T07:58:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Yahoo",
-      "type": "news",
-      "quote": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang - Yahoo Trump faces backlash",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXBzV2NKX3ZnMHljckNJTGp3TGdXYkxiZlQ1QjlzcFJUSTJoU0ZCcUxoZVZCSkllSVBnbFRXYUhUUzZFbnl3VFhHQjJpY21fNFRFUE5wSENucWdGZVQ4TF91eVdZVGlib191TEQyelpYbnN4OWZFRThtbTNRWG5QZTdnUHQtYVZzYVEzYkk4Y2ljVXNzb3hDQ0U0X0Zzdw?oc=5",
-      "image": null,
-      "headline": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang - Yahoo",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "0e06158e51f2207a",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T07:11:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "i24NEWS",
-      "type": "news",
-      "quote": "Trump held at least $12 million in Nvidia stock while pressing for Jensen Huang's return - report -",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSjEwNWY4ZXl2Y2NnMmxfeGV6QXd0VzZxRjBmY3BJdDBXV0pSbmhycnp2MGhnN1FocGNueFk3YUp0cDRkVEdNcGt1TDRlcFdrTnM2THJublJlb25hZnM2dm8tTkVBTlEydFB2eXdjU2NjeVVKd0FrSC05YXhwZjBtZGV4dzk3bGR5bUxqTWt1RGNoTU1ycFZpaEVTWWRjNlNDQWlrTUJ1VHlMMGxnWWllTFBPNTkySU94T0NjYXpzSHpLOERkdmFJUjQ3ZGpUWlVTM2FWTXJVdmFMR2poQnJsZVVIRWRHUXZm?oc=5",
-      "image": null,
-      "headline": "Trump held at least $12 million in Nvidia stock while pressing for Jensen Huang's return - report - i24NEWS",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "2d6d19cb9797bedf",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T05:50:02+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The New Indian Express",
-      "type": "news",
-      "quote": "Truth Social post celebrates Jensen Huang's return as Nvidia CEO - The New Indian Express Trump's bizarre Truth Social",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa21kRlhkcko4b05WT1NZR2xPcU9QX29EdjgzZms5YUJKSkY2NGt4RXNpSGt6bkp0R0lTdHItMUhRY2NUYXFxZ2hZZFRhMUZmVjZvSlpUVXhZREtOY3d1UjZ0aXdIaVlNLXE4cFlYdzl6bmRIMjFHMlJJeUNNd2NSX3ZQUUhKY2QycjFqRlhadU04TGliMGc1ZmNncTFQQTk2ejVacGQwbkJYR3UzVFJ3d2JMelNXNndFSTFpWkxjM2J2X2duMnJPeNIB1gFBVV95cUxNMG5iYm92eXV4Q0tVSHk4QWVtUWxObFdDTDVrWFplNUFUSjAyRVdvanNaXzAzejNadU43azdaSDYtS1BDU3B3cmxhZXEzQk1lSGlqT29sRUNUQmtweDlJZmNiN013SDA1SEt0ZHF0Y2FYVHBFMERQZ1hFRFd3WHpyNnVpT0FmbnAycTZLT2xYa2RJREwxSkxzVENaZWhiSzJPbDJ2QVJESk4yWDFhLU1WYlY5YjFTT3FIbnRKcno3R24tX3R3TW50NF9yN2tmc3RSQmNQZGZB?oc=5",
-      "image": null,
-      "headline": "Trump's bizarre Truth Social post celebrates Jensen Huang's return as Nvidia CEO - The New Indian Express",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "6f7ea9766ff1ca22",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T05:50:02+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The New Indian Express",
-      "type": "news",
-      "quote": "Trump's bizarre Truth Social post celebrates Jensen Huang's return as Nvidia CEO - The",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 3.88,
-      "change": 4.02,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa21kRlhkcko4b05WT1NZR2xPcU9QX29EdjgzZms5YUJKSkY2NGt4RXNpSGt6bkp0R0lTdHItMUhRY2NUYXFxZ2hZZFRhMUZmVjZvSlpUVXhZREtOY3d1UjZ0aXdIaVlNLXE4cFlYdzl6bmRIMjFHMlJJeUNNd2NSX3ZQUUhKY2QycjFqRlhadU04TGliMGc1ZmNncTFQQTk2ejVacGQwbkJYR3UzVFJ3d2JMelNXNndFSTFpWkxjM2J2X2duMnJPeNIB1gFBVV95cUxNMG5iYm92eXV4Q0tVSHk4QWVtUWxObFdDTDVrWFplNUFUSjAyRVdvanNaXzAzejNadU43azdaSDYtS1BDU3B3cmxhZXEzQk1lSGlqT29sRUNUQmtweDlJZmNiN013SDA1SEt0ZHF0Y2FYVHBFMERQZ1hFRFd3WHpyNnVpT0FmbnAycTZLT2xYa2RJREwxSkxzVENaZWhiSzJPbDJ2QVJESk4yWDFhLU1WYlY5YjFTT3FIbnRKcno3R24tX3R3TW50NF9yN2tmc3RSQmNQZGZB?oc=5",
-      "image": null,
-      "headline": "Trump's bizarre Truth Social post celebrates Jensen Huang's return as Nvidia CEO - The New Indian Express",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        }
-      ]
-    },
-    {
-      "id": "f9ec2dd0c8c8c0a9",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T05:31:15+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Stocks Surge as Nvidia Sets Off Tech Rally - The New York Times Stocks Surge as",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXRXMlFUQkJfcnJPMGVlaWZRejZzSnVuRWJiV1E3TUM3c3pkWkxSSGZJaGtCcEc0Uzdja0xzbFFNcWRIZEtZNlFHMHNDclAzVzJqUHU2Z2lFRE51V3AwSWV1cnRoamFsbDVleTdVUFVhSElYMEhXTlhiNkhQNWtSZlRGT1FYQURPeE9RTA?oc=5",
-      "image": null,
-      "headline": "Stocks Surge as Nvidia Sets Off Tech Rally - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "797e426b157b75d7",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T05:31:15+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Stocks Surge as Nvidia Sets Off Tech Rally - The New York Times Stocks Surge as Nvidia Sets Off Tech Rally&nbsp;&nbsp;The",
-      "company": "New York Times",
-      "ticker": "NYT",
-      "price": 70.44,
-      "change": 3.1,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNXRXMlFUQkJfcnJPMGVlaWZRejZzSnVuRWJiV1E3TUM3c3pkWkxSSGZJaGtCcEc0Uzdja0xzbFFNcWRIZEtZNlFHMHNDclAzVzJqUHU2Z2lFRE51V3AwSWV1cnRoamFsbDVleTdVUFVhSElYMEhXTlhiNkhQNWtSZlRGT1FYQURPeE9RTA?oc=5",
-      "image": null,
-      "headline": "Stocks Surge as Nvidia Sets Off Tech Rally - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 70.66
-        },
-        {
-          "d": "10-27",
-          "c": 69.81
-        },
-        {
-          "d": "10-28",
-          "c": 69.18
-        },
-        {
-          "d": "10-29",
-          "c": 69.42
-        },
-        {
-          "d": "10-30",
-          "c": 70.17
-        },
-        {
-          "d": "11-02",
-          "c": 69.96
-        },
-        {
-          "d": "11-03",
-          "c": 67.12
-        },
-        {
-          "d": "11-04",
-          "c": 66.5
-        },
-        {
-          "d": "11-05",
-          "c": 65.57
-        },
-        {
-          "d": "11-06",
-          "c": 68.36
-        },
-        {
-          "d": "11-09",
-          "c": 72.17
-        },
-        {
-          "d": "11-10",
-          "c": 72.58
-        },
-        {
-          "d": "11-11",
-          "c": 72.7
-        },
-        {
-          "d": "11-12",
-          "c": 71.46
-        },
-        {
-          "d": "11-13",
-          "c": 72.81
-        },
-        {
-          "d": "11-16",
-          "c": 73.5
-        },
-        {
-          "d": "11-17",
-          "c": 73.82
-        },
-        {
-          "d": "11-18",
-          "c": 70.8
-        },
-        {
-          "d": "11-19",
-          "c": 69.04
-        },
-        {
-          "d": "11-20",
-          "c": 68.62
-        },
-        {
-          "d": "11-23",
-          "c": 68.32
-        },
-        {
-          "d": "11-24",
-          "c": 70.44
-        }
-      ]
-    },
-    {
-      "id": "eddb2a0365535bb8",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T04:57:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The Conversation",
-      "type": "news",
-      "quote": "Trump had 4 reasons to \u2018convince\u2019 Nvidia to rehire Jensen Huang. Here\u2019s why it matters globally -",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSExKQlhycmtSUmdvNWYtNUhGVlZWTzBscjNNTGZ6Z2lBN1BtUWdQREhCdFZLSHE3MXlZcUt6V3Y2cFZOX1VwcVRWY1lkMHZ6b0FrYVlNZ19lOEMwejM5aGVRWFd1aDQtTTlWUVdfREUwenZRbUQyYUZ5V1BjaXZLdklVcFktdVBaeUV6NXBzRFZObDlpMzNVV1kzeHZ0YTJJYUc5djJ0X0dPSXN0VGt2RFZwVS1JQ0hIR3FldVRSM3BtckJ0?oc=5",
-      "image": null,
-      "headline": "Trump had 4 reasons to \u2018convince\u2019 Nvidia to rehire Jensen Huang. Here\u2019s why it matters globally - The Conversation",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "b74b0144903a4553",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T04:51:33+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "type": "news",
-      "quote": "Trump owned at least $12 million in Nvidia stock at the end of last year - ABC News - Breaking News,",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm16eGltaFhHdnNpMi1kZi1vVERncG1Qc0pGa2Voa3B5WV82YnhTSTh1WXc3b3Q5VjFudjBpd2lFZExCT2Y4TkZZN0xIXzhlZ2d4dE9wbWpNRXNpcHhoRXRCaUJnWG9mdjJTa242VU9zQThKZVlGZEdUZUJPbi1lVVY4Q1psOXNxaW1jQkxhMNIBlAFBVV95cUxQOXhoLWhSci1qSU5XTHpYclFNTUd5V1NENzRzRksyS185Vmd3VDU4VmxtLUl1MFVtSktfRnpCUzE2RTFnMnd5TFIweHpKSjNITzVMMm9IUWlGMG9FMjl5enFYblFyb25wWHFFVjdCd1h6SFByVjlYQVphMDI4MlA3dE9jamR3N2ZBWlRDUURLOTFCMHRs?oc=5",
-      "image": null,
-      "headline": "Trump owned at least $12 million in Nvidia stock at the end of last year - ABC News - Breaking News, Latest News and Videos",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        }
-      ]
-    },
-    {
-      "id": "729fa47c3fcbd4db",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T04:51:28+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "\uc870\uc120\uc77c\ubcf4",
-      "type": "news",
-      "quote": "Trump Mobilizes White House to Reinstate Nvidia CEO Over Chinese AI - \uc870\uc120\uc77c\ubcf4 Trump Mobilizes White House to",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3U5dk51Nk96dFlUdUwyWU96VlJNY0NqMG9jNTRMMDJuc1E1VnE3Z2JrTHBlcWVyMW9NN2piLVNPSmZWSFRQNVRScVB3Y19uZlNPMmZRbGhfSmw4cWtFUjVkWlM2eVhzOEVNZmJXTHlERktIUWZHbzNtbHVvb190ZFRiblVra3JE?oc=5",
-      "image": null,
-      "headline": "Trump Mobilizes White House to Reinstate Nvidia CEO Over Chinese AI - \uc870\uc120\uc77c\ubcf4",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
         }
       ]
     }
