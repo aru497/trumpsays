@@ -1,7 +1,546 @@
 {
-  "updated_at": "2026-12-13T08:01:14.939536+00:00",
+  "updated_at": "2026-12-13T23:56:35.956305+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "87adddca2d0fe3f0",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T23:16:05+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations For",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 127.53,
+      "change": 1.56,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-18T114405Z_2005066786_RC2BQOAEXIZV_RTRMADP_3_APEC-SUMMIT-1024x683.jpg",
+      "headline": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        }
+      ]
+    },
+    {
+      "id": "6af0a811654dd3f0",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T19:31:35+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "Ticker News",
+      "type": "news",
+      "quote": "Trump Media shareholders to vote on nuclear-fusion merger as scrutiny",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.18,
+      "change": 0.32,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUzlNV1FXSjIxSUpaQnN5VVJZOVF6bVVQLV9LM0dnUFF4a0NXejlHT3hXSzkwaGJ0ZmpHdUN2amhjVWU4N1Z4ZzhvS2RuMDRoY0lDdDFZSmE3Z1dGM3dUVmx0NTJFMElnM2dvZVlsRHQ0bmlFNkNaSmpzVlBaQXpsWWpGYlQ3VDNnbDFkMVJtUms4RFJmQ1FUOGlMR01nbEE?oc=5",
+      "image": null,
+      "headline": "Trump Media shareholders to vote on nuclear-fusion merger as scrutiny grows - Ticker News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 4.97
+        },
+        {
+          "d": "11-13",
+          "c": 4.64
+        },
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        }
+      ]
+    },
+    {
+      "id": "18e7a9bbb5f02e56",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T18:23:41+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "about that over the Christmas holiday,\" Johnson told \"Fox News Sunday.\" He won a sixth term in November.",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 63.19,
+      "change": -0.43,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/politics/johnson-says-hes-assessing-whether-he-can-have-a-bigger-influence-on-things-from-outside-congress",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T205355Z_511144034_RC2J4PAYC5HQ_RTRMADP_3_RELIGION-HANUKKAH-USA-1024x683.jpg",
+      "headline": "Johnson says he's assessing whether he can have 'a bigger influence on things' from outside Congress",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 58.71
+        },
+        {
+          "d": "11-13",
+          "c": 61.11
+        },
+        {
+          "d": "11-16",
+          "c": 60.75
+        },
+        {
+          "d": "11-17",
+          "c": 59.71
+        },
+        {
+          "d": "11-18",
+          "c": 58.68
+        },
+        {
+          "d": "11-19",
+          "c": 56.98
+        },
+        {
+          "d": "11-20",
+          "c": 56.14
+        },
+        {
+          "d": "11-23",
+          "c": 57.33
+        },
+        {
+          "d": "11-24",
+          "c": 58.48
+        },
+        {
+          "d": "11-25",
+          "c": 57.99
+        },
+        {
+          "d": "11-27",
+          "c": 58.87
+        },
+        {
+          "d": "11-30",
+          "c": 59.58
+        },
+        {
+          "d": "12-01",
+          "c": 61.02
+        },
+        {
+          "d": "12-02",
+          "c": 60.91
+        },
+        {
+          "d": "12-03",
+          "c": 60.14
+        },
+        {
+          "d": "12-04",
+          "c": 61.31
+        },
+        {
+          "d": "12-07",
+          "c": 62.41
+        },
+        {
+          "d": "12-08",
+          "c": 63.73
+        },
+        {
+          "d": "12-09",
+          "c": 63.72
+        },
+        {
+          "d": "12-10",
+          "c": 63.46
+        },
+        {
+          "d": "12-11",
+          "c": 63.19
+        }
+      ]
+    },
+    {
+      "id": "ebd70743de1fa425",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T16:54:08+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown The",
+      "company": "Block",
+      "ticker": "SQ",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://www.pbs.org/newshour/economy/banks-scramble-to-block-a-credit-card-rate-cap-as-washington-eyes-a-crackdown",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-02-04T185955Z_1589960242_RC26FJAFIOIS_RTRMADP_3_VISA-RESULTS-1024x683.jpg",
+      "headline": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
+      "channel": "News",
+      "series": null
+    },
+    {
+      "id": "218d7f918ea3dba0",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T15:02:23+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "NBC News",
+      "type": "news",
+      "quote": "administration officials may be asked to testify about Nvidia scandal - NBC News Sen. John Kennedy says more Trump",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 127.53,
+      "change": 1.56,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3VfTHQ1UzJ3em1qUHVwcTdOd1hfQk4zZXZNb3dlOU0yTUMyNmRKa3lBbDUzNnhrZG1oSnp2UlVkZWpXNC02cVkyQl80V0szVzdfdF9BUVlSWUpFRzBDejZzb2pNTzNJc1lqVmREZ0VEZVJ6LW9UYU5xYmtYZDNlTWxnc2tINnduU2t6U2JHR3NwM3BZWm56NUcySlJWMGxRM1BkMGFORGVuallUdFo3YnFZUHZ5U3Fs?oc=5",
+      "image": null,
+      "headline": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal - NBC News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 165.92
+        },
+        {
+          "d": "11-13",
+          "c": 162.59
+        },
+        {
+          "d": "11-16",
+          "c": 155.89
+        },
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        }
+      ]
+    },
+    {
+      "id": "76c093ed58b53d9b",
+      "date": "Sun, 13 Dec 2026",
+      "ts": "2026-12-13T09:34:00+00:00",
+      "date_display": "Dec 13, 2026",
+      "source": "The Japan Times",
+      "type": "news",
+      "quote": "Trump says Putin will \u2018Zoom\u2019 into G20, sidelining Zelenskyy - The Japan Times Trump",
+      "company": "Zoom",
+      "ticker": "ZM",
+      "price": 87.23,
+      "change": -1.22,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTFF4WmJLNXU2eEJLeWpnWFBrMmtUM3RRQTFwZHJ6SXh6ZTRfN0dzbEJfUU9YV0NZNHZ6NWk2NjNuOWFXalZkejJZWEg4X2o0VDFVOUoybEhaRzJVUjlVLXFwVW9EQUtjNFB5aU05V0RrRVBwSDFxaWZlRml6VUZRRFJkZGFPX2ExakRhenUxdjZuSmttUUE?oc=5",
+      "image": null,
+      "headline": "Trump says Putin will \u2018Zoom\u2019 into G20, sidelining Zelenskyy - The Japan Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-12",
+          "c": 97.43
+        },
+        {
+          "d": "11-13",
+          "c": 99.52
+        },
+        {
+          "d": "11-16",
+          "c": 95.91
+        },
+        {
+          "d": "11-17",
+          "c": 91.27
+        },
+        {
+          "d": "11-18",
+          "c": 92.42
+        },
+        {
+          "d": "11-19",
+          "c": 83.59
+        },
+        {
+          "d": "11-20",
+          "c": 81.03
+        },
+        {
+          "d": "11-23",
+          "c": 85.79
+        },
+        {
+          "d": "11-24",
+          "c": 88.15
+        },
+        {
+          "d": "11-25",
+          "c": 88.31
+        },
+        {
+          "d": "11-27",
+          "c": 89.19
+        },
+        {
+          "d": "11-30",
+          "c": 87.75
+        },
+        {
+          "d": "12-01",
+          "c": 90.27
+        },
+        {
+          "d": "12-02",
+          "c": 89.65
+        },
+        {
+          "d": "12-03",
+          "c": 90.91
+        },
+        {
+          "d": "12-04",
+          "c": 90.15
+        },
+        {
+          "d": "12-07",
+          "c": 88.97
+        },
+        {
+          "d": "12-08",
+          "c": 95.7
+        },
+        {
+          "d": "12-09",
+          "c": 89.85
+        },
+        {
+          "d": "12-10",
+          "c": 88.31
+        },
+        {
+          "d": "12-11",
+          "c": 87.23
+        }
+      ]
+    },
     {
       "id": "dbfe0925ae5cf0c2",
       "date": "Sat, 12 Dec 2026",
@@ -40598,650 +41137,6 @@
         {
           "d": "11-24",
           "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "cc127ebdcb51f10d",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T11:15:55+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Yahoo",
-      "type": "news",
-      "quote": "Trump says Jensen Huang's Nvidia return is not a national security risk. Why are others",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNb29QTW40UTZMMl9ZdmJiR1k4Q0xfN2R5QnJfbnFjMlM0dnFlRzJfWGxNVm5ONFF5akIzYWwtVDdfaERKb25nZGFoVVdLOFFiaGZpamtacnlmeVJpQlpXYVVjSlFmVUlPdFZtVGo0OS1fdGh1N3F4TXpIM2YxQU51dGdHdW5DS1ZnbkNabjRmc1pXY3c5NEJiRWJRX1VjSUIxTVRjR3VMT1RCN1RpOWV0YzRkcUNXTUlWNjZEdFk1X3JFWVlNX1FCY2czdS1lTGVTOXhnQVJhUmhrZDJBNno1N2JiSXhvTlpFdFE?oc=5",
-      "image": null,
-      "headline": "Trump says Jensen Huang's Nvidia return is not a national security risk. Why are others concerned? - Yahoo",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "fe7288523fa8d7d5",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T10:53:37+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "BBC",
-      "type": "news",
-      "quote": "Trump faces backlash after he 'convinced' Nvidia to reinstate Jensen Huang - BBC Trump faces backlash after",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGLU9yX2djdGRQV01hM0llUENSZ0U3a1YzQU1WdWx5Z0dMMVJGUFduWkhJTjBxOHVVeE9SN1lyaE1sNjdJYWVENzhrRUJ2cXNUZEZHaUpRUHE0UXM?oc=5",
-      "image": null,
-      "headline": "Trump faces backlash after he 'convinced' Nvidia to reinstate Jensen Huang - BBC",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "269b71f811ec6571",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T10:51:23+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Common Dreams",
-      "type": "news",
-      "quote": "'Psychotically Crooked': Trump Made Up to $15 Million on Nvidia Shares in a Single Day - Common Dreams 'Psychotically",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sMnZlVGROVTJxbHIzcm9UZ1hkcWdVTElpMTVsam13cmhraTQzOS04Y1FqZWhkUVlra2VyeUlsNWVjZmhfOEVrZDZhS256VHpKMzNFWkJuSC1pUDlNc193SEdfT2J0TkJ1eVhWWQ?oc=5",
-      "image": null,
-      "headline": "'Psychotically Crooked': Trump Made Up to $15 Million on Nvidia Shares in a Single Day - Common Dreams",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "658ece887c39590f",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T10:49:39+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Al Jazeera",
-      "type": "news",
-      "quote": "Was Jensen Huang too big to fire? Why Nvidia, Trump brought him back - Al Jazeera Was Jensen Huang too",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFBSSzN3dVBWSkhiYnBiWWJTY19MTWp4Q1ZpU2JwRDJrQnpsUFlxMHFQRkZOczVudU5DZVlQZVFRbUVuVE4tUnc0OXZxdkZmdzlwVW5WNy1SZDUyaE5XZ3lXX1d3bVdMc2c3NDhwenJiOVJTWjc1RXR3MkxtY1JITXpQUzhqSXduLUc4dmVhX3dXQlBBRk1RSnE1Tk9OaXdtMmVjbzYwT0tIMkl1UWNqOVJB0gG3AUFVX3lxTE5MZ3RfaFF1YzZOWk9NOUxSRTdlZTREOEcxblNWMkF2WHFFTDlYbERJVzRRMFA2Z3B6eTdYNnlqanVLeEV0eVJUbkdYM0pkY1dhNkhIbEdPcjNnTm1pU3BaY3pVUjJ4YXdLY2I4bTZ2bzdmX0dDVGlfVWdWUGdBMVBFZ29QQksxSW45S0kyRUUtcXVBNTZWSkQybk5Tcm4zTmlTSnJPdGFBYzQ1aHlMbjhMTUcxcHd5bw?oc=5",
-      "image": null,
-      "headline": "Was Jensen Huang too big to fire? Why Nvidia, Trump brought him back - Al Jazeera",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "eb3e2e705ceb072c",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T10:32:15+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Trump celebrates Jensen Huang's return after pushing Nvidia for his reinstatement - Yahoo Finance Trump celebrates",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTzRMM0UxcjNjZzdQMDZnODdUdlRYa3ljMGM5aVBtT2lkanNieDlDcklZSWg4OUVlNUlRS0x6cmZZZWw4bnRVaklCclBSNDV6dEo3SmVuWWJnVnVFRVlERkJJZlgwaTBJT0RyR24ydFowVXFhaTdFc0ZWOGJINjFjcTFKaVc4TjF1M0RzU3d1Qi1zVGpaNFRyTk1oX2M0TGYycXROem9rQ2p5dlNQeGNpbjRId0pwbWJxekhYamRHVl9BY0w1Qi1ldGdsejgwSjJFU0hJ?oc=5",
-      "image": null,
-      "headline": "Trump celebrates Jensen Huang's return after pushing Nvidia for his reinstatement - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "6b313521bae9acf9",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T10:00:41+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Anadolu Ajans\u0131",
-      "type": "news",
-      "quote": "German foreign minister says he was 'shocked' by Trump\u2019s Nvidia intervention - Anadolu Ajans\u0131 German foreign minister says",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 165.05,
-      "change": 31.48,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSzZKUG9POGduM0MtZ1VlV2RZWmNQdk5fTVNCMGx2RVc2UkVINlJvT1p6eEFIcWdkbGtfSnpXcGtXWnpfc1ZzM2FVZVVWalRyLVhGZGZ0X2dRZnpLMnNfeXZ3ams2SkJyci1WOFhtNUJzal9EM3I2WWQ4TlpHd0ZEOW9zMlRxWmRfZnc3RzdQQ0wxTFRkT1FZYXhaLUJubmZJNnhyaTVNSWVnd1BkR3Rz?oc=5",
-      "image": null,
-      "headline": "German foreign minister says he was 'shocked' by Trump\u2019s Nvidia intervention - Anadolu Ajans\u0131",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
         }
       ]
     }
