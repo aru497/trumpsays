@@ -1,7 +1,907 @@
 {
-  "updated_at": "2026-12-14T11:41:59.882177+00:00",
+  "updated_at": "2026-12-15T09:02:14.795300+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "3b6b257d63c20cae",
+      "date": "Tue, 15 Dec 2026",
+      "ts": "2026-12-15T01:56:57+00:00",
+      "date_display": "Dec 15, 2026",
+      "source": "blue News",
+      "type": "news",
+      "quote": "Trump Media Shareholders Approve Merger - blue News Trump Media",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMHZ6SmdjeG1Oa29vdmI1NjQyRUpPdEU0VWZMSjJEcEhUOXAwUVIwd0JOSjc3bThjSlJnaFRFN3g2N25DV2ZWZ1pXd3VJVVNPOWM0dXJJOEtCWTlEbnFXWjBRcjdBWjc1Q2RmVnhpVDBJTWVrN3kxQ1dyeEc2aFR1eFYwUjJkWlJq?oc=5",
+      "image": null,
+      "headline": "Trump Media Shareholders Approve Merger - blue News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "2a3d2d7186ed8806",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T23:18:44+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "NPR",
+      "type": "news",
+      "quote": "Trump\u2019s Truth Social venture is merging with a nuclear fusion company - NPR",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTU9MVEgxZzh6WTJxNFcwTzlJRzUzd0NMc01abFI2RFYtcXdaSHhhZVVsQTVvd1ljbUNEbkxuMTJVendNdG9paHNMd2t5cFRHWldyNmw2Mm1xVEt4YlI5VEZBR3h4dWtHdzdpamloV2VHUXhYVk80SkpIbV9nbWw0ZFR3anBPLUgwWlRVQm1TX21jWTZLRmFRWnJ4WmgyMElhMzR0NWczMUpGQ1VENy0zMlFaZw?oc=5",
+      "image": null,
+      "headline": "Trump\u2019s Truth Social venture is merging with a nuclear fusion company - NPR",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "79aa0ee0bba03484",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T22:31:53+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "The Defiant",
+      "type": "news",
+      "quote": "Trump Media Shareholders Back TAE Fusion Deal: Report - The Defiant",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlk0WC1HMDZKbE9XUmhJcUVwWlNRY3M3ckdWcXc0WjNNa0JXczU2ek1BaUFkZXNkNWhFNTJLRnFlemYzOEcyOXZNLXRqYXhHdGVXU19JR1oxT3kzMmJrdl9BTUdROFNDcWF6SmdhZkNKLUtoVDRJUE1KRk8wVEZwMkY3d1FKYWtTWF9qRTluMGZoLXA2Y2M0WnA5RUtYUXVYZE5yZg?oc=5",
+      "image": null,
+      "headline": "Trump Media Shareholders Back TAE Fusion Deal: Report - The Defiant",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "2587fbf91c0cecfa",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T21:37:31+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "Futurism",
+      "type": "news",
+      "quote": "Truth Social Stock Sinks to Lowest Point in History as It Undergoes",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS3VTUk41V05oRnlHT293RHM5LV8tVnh1U2RDU09LNGc4Y2JXOXBzMjNKWjEwczFCWUlxWTA1b2hXTEI0OWtMNmdPVThaMUtSTEhpX0RJM2hYZGlQTVU5MHR5VDByNkZQbmFaVlZhQnNEOWJSckNpVWlaa0dqaGI0ZnhLUXJYZldKZWc?oc=5",
+      "image": null,
+      "headline": "Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company - Futurism",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "238bf0ad42c9fd92",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T20:30:40+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "recognition of the American Bar Association's accrediting arm angered Democratic lawmakers, although law schools said",
+      "company": "Arm",
+      "ticker": "ARM",
+      "price": 151.9,
+      "change": -3.22,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/politics/despite-trumps-move-law-schools-predict-american-bar-association-will-keep-accrediting",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/AP26346004894682-1024x550.jpg",
+      "headline": "Despite Trump's move, law schools predict American Bar Association will keep accrediting",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 175.05
+        },
+        {
+          "d": "11-17",
+          "c": 183.39
+        },
+        {
+          "d": "11-18",
+          "c": 182.76
+        },
+        {
+          "d": "11-19",
+          "c": 177.17
+        },
+        {
+          "d": "11-20",
+          "c": 152.2
+        },
+        {
+          "d": "11-23",
+          "c": 176.67
+        },
+        {
+          "d": "11-24",
+          "c": 161.56
+        },
+        {
+          "d": "11-25",
+          "c": 161.51
+        },
+        {
+          "d": "11-27",
+          "c": 171.55
+        },
+        {
+          "d": "11-30",
+          "c": 171.32
+        },
+        {
+          "d": "12-01",
+          "c": 179.48
+        },
+        {
+          "d": "12-02",
+          "c": 173.82
+        },
+        {
+          "d": "12-03",
+          "c": 179.63
+        },
+        {
+          "d": "12-04",
+          "c": 161.39
+        },
+        {
+          "d": "12-07",
+          "c": 153.85
+        },
+        {
+          "d": "12-08",
+          "c": 153.43
+        },
+        {
+          "d": "12-09",
+          "c": 161.14
+        },
+        {
+          "d": "12-10",
+          "c": 152.12
+        },
+        {
+          "d": "12-11",
+          "c": 156.95
+        },
+        {
+          "d": "12-14",
+          "c": 151.9
+        }
+      ]
+    },
+    {
+      "id": "021865d20329d6d3",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T20:05:06+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "Mashable",
+      "type": "news",
+      "quote": "Trump Media and Truth Social are getting into nuclear fusion. Why? -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrLV9jZW9lT1RnQ2F1RzdJVTZEc2dZZ0dFVlJfcGd1T3hqbUJyeXZfX2JxSkNVcm1UU01QSXI5LXVRdWFnX3lza2wzN3ZFdmpMSTE1R2NfQW41aFNLNkhQczRWc0xYZWtVMTNhWWFEek4?oc=5",
+      "image": null,
+      "headline": "Trump Media and Truth Social are getting into nuclear fusion. Why? - Mashable",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "342ef2ea2cb927bb",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T18:48:48+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "Reuters",
+      "type": "news",
+      "quote": "Trump Media shareholders approve fusion energy merger, sources say -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdzemJPdVRaNDVlQUQ5T3JJTTkyWV8yLWtLMlRJUEx6ZE40RmlkalUyaV90WVdNRERNaEozbkVuNlVYcHBLa0lyODhqX1B6YW1EZjFHNlYtSDlwLS1RX3M0OWhKZU94ODZuZGxfekNOUUlTWEpXVnpmMG5jMGlzdkhfdmlSS2VSa0hIUlVVbzhhQUxRbF9hVW1Qb1MwTGR5bV9pOGs0cUVHcjd5eXRhUzFsUFBBWHRzTXc?oc=5",
+      "image": null,
+      "headline": "Trump Media shareholders approve fusion energy merger, sources say - Reuters",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
+    {
+      "id": "bbe6c7d8f339a0d0",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T17:35:33+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "The New York Times",
+      "type": "news",
+      "quote": "Approve Merger With Nuclear Fusion Company - The New York Times Trump Media Shareholders Approve Merger With Nuclear",
+      "company": "New York Times",
+      "ticker": "NYT",
+      "price": 73.98,
+      "change": 0.15,
+      "direction": "flat",
+      "article_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
+      "image": null,
+      "headline": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company - The New York Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 73.5
+        },
+        {
+          "d": "11-17",
+          "c": 73.82
+        },
+        {
+          "d": "11-18",
+          "c": 70.8
+        },
+        {
+          "d": "11-19",
+          "c": 69.04
+        },
+        {
+          "d": "11-20",
+          "c": 68.62
+        },
+        {
+          "d": "11-23",
+          "c": 68.32
+        },
+        {
+          "d": "11-24",
+          "c": 70.44
+        },
+        {
+          "d": "11-25",
+          "c": 71.7
+        },
+        {
+          "d": "11-27",
+          "c": 71.47
+        },
+        {
+          "d": "11-30",
+          "c": 71.65
+        },
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
+        },
+        {
+          "d": "12-14",
+          "c": 73.98
+        }
+      ]
+    },
+    {
+      "id": "76f367b97c729592",
+      "date": "Mon, 14 Dec 2026",
+      "ts": "2026-12-14T17:35:33+00:00",
+      "date_display": "Dec 14, 2026",
+      "source": "The New York Times",
+      "type": "news",
+      "quote": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.05,
+      "change": -4.09,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWk1ibFBfaHBta1lNejVwcTVDYzVJZklSWXA2aTZ6R1YxTDR3TTlPaXYzZHFXa1VOSGFPNDd5VGlldmNOVFB1LVN2eWxwMEZWRmhUVGxWY2RmUnFDeFMzOFFDV3JTOXJSUGxuTTFkbGNyZjJoU1h1ZUFWTmRmZFZDYnItZzBGYlZ5Nk1Pcg?oc=5",
+      "image": null,
+      "headline": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company - The New York Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 4.08
+        },
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        }
+      ]
+    },
     {
       "id": "d615d42f766074a9",
       "date": "Mon, 14 Dec 2026",
@@ -642,6 +1542,106 @@
         {
           "d": "12-11",
           "c": 87.23
+        }
+      ]
+    },
+    {
+      "id": "f4e18eed06ad56e5",
+      "date": "Sat, 12 Dec 2026",
+      "ts": "2026-12-12T21:01:58+00:00",
+      "date_display": "Dec 12, 2026",
+      "source": "Fox News",
+      "type": "news",
+      "quote": "praises security guard who took down Milwaukee gunman - Fox News President Trump praises security guard who took down",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 62.34,
+      "change": -1.35,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16UkQtR0ZYN01LcmlraTlCcDBxNV9odnJCX2FUcFZTY3A3Um5BdkI0X0NVYWI0a29xWTU5SmFVOGp2ejdxcTRwa2pDNV9uaGRkNXFzNFlB?oc=5",
+      "image": null,
+      "headline": "President Trump praises security guard who took down Milwaukee gunman - Fox News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-16",
+          "c": 60.75
+        },
+        {
+          "d": "11-17",
+          "c": 59.71
+        },
+        {
+          "d": "11-18",
+          "c": 58.68
+        },
+        {
+          "d": "11-19",
+          "c": 56.98
+        },
+        {
+          "d": "11-20",
+          "c": 56.14
+        },
+        {
+          "d": "11-23",
+          "c": 57.33
+        },
+        {
+          "d": "11-24",
+          "c": 58.48
+        },
+        {
+          "d": "11-25",
+          "c": 57.99
+        },
+        {
+          "d": "11-27",
+          "c": 58.87
+        },
+        {
+          "d": "11-30",
+          "c": 59.58
+        },
+        {
+          "d": "12-01",
+          "c": 61.02
+        },
+        {
+          "d": "12-02",
+          "c": 60.91
+        },
+        {
+          "d": "12-03",
+          "c": 60.14
+        },
+        {
+          "d": "12-04",
+          "c": 61.31
+        },
+        {
+          "d": "12-07",
+          "c": 62.41
+        },
+        {
+          "d": "12-08",
+          "c": 63.73
+        },
+        {
+          "d": "12-09",
+          "c": 63.72
+        },
+        {
+          "d": "12-10",
+          "c": 63.46
+        },
+        {
+          "d": "12-11",
+          "c": 63.19
+        },
+        {
+          "d": "12-14",
+          "c": 62.34
         }
       ]
     },
@@ -39960,1086 +40960,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLW44MERLeUE5V1BMUWt6NWg0ZDdyOTUtUE0wMzE3aGpySFB6YlhZNk9WdjVfUExKRTBRTE1jdkxhVEJBcVVLbzRCSFdYaGJUcHJacGROb0IwSXZZZ0ZMOEtkeFdsRGFBY2QtTFdyZ09yNTBRSF93TkJnQ3NkWFpZb0NQdG9aem9iWVYwaDZJUTY3VE0xZDdsOWJwTHBoUUZhdWhON0M4NnhJeGNTb3FTeQ?oc=5",
       "image": null,
       "headline": "Trump says Nvidia CEO has \u2018worked it out\u2019 with his wife after affair scandal: \u2018She\u2019s a fantastic woman\u2019 - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "213ea81db6f87dcb",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T15:18:48+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "PBS",
-      "type": "news",
-      "quote": "believed he needed to get Jensen Huang back on top at Nvidia - PBS Why Trump believed he needed to get Jensen Huang",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHVnamlXQVRuX1lscHU3VWY4dGp3NmNlZjBDOXBWZVJJUmVHbTVIRTlsTUlITGV3andJbXlkTUlydk9ZY2t1eHJWVWdSRTUxQ2EtLWFaOG00bWhXWlFPeEtsSzNLWGJuMTFMY2t6b3dlSG82THplWVlOV2xrbms2RktCT0hDVmdsWFI0T012MHFaZ1FDVDVwQXhmMFVaZUFQQUtVR25JZWdLUF9z0gGyAUFVX3lxTFBkSEdQdlduR3lFal9WbTV6U0lGV0RJdHNyVkpIV2lyaEN1eEEyMm0yNS1hZG9tNURNU3RTcEVReWVGU3hWeTE0S2lwWVE3a0FNRGY4c28zMXp4SXBJWjl0MnNWSFVRSHp4RnJLMFF0bnVCZC11eTVQSGt1NDNqNFpsdTZSd05vWTlRdUdRbi1sMHN6d3FsVGxZd25JV2xTV0xyQVJEVUpSS2gtUXlZaUltdEE?oc=5",
-      "image": null,
-      "headline": "Why Trump believed he needed to get Jensen Huang back on top at Nvidia - PBS",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "82807c789d95abbe",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T15:13:50+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "Indy100",
-      "type": "news",
-      "quote": "People think Trump has 'lost it' after this Truth Social meme post - Indy100 People think Trump has 'lost it' after",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 3.66,
-      "change": -5.67,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS3p5TkF5NFhrYXN6eWF3N0FVUUd3QVVVdHB0SkQ3QjRFNU4yZnJCb2x4WjE4aWVhekliekxqMk9Gcmkxa05QMURlckJwNDEtdVUxa2xpUERVeW9RdXNQelgxLW9rYWUyM2tWOXI5YnFuVWRzanlha2FnMm0taVpoZ09oMlFsVU0?oc=5",
-      "image": null,
-      "headline": "People think Trump has 'lost it' after this Truth Social meme post - Indy100",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 6.14
-        },
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        }
-      ]
-    },
-    {
-      "id": "2107f83d28df844a",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T14:40:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The Independent",
-      "type": "news",
-      "quote": "Trump made up to $15m after ousted Nvidia boss Jensen Huang reinstated: report - The Independent",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFdtZDFLcGJVOUFwWHh5UW9FVWJmajZxV05BcXBIbVB0X0dyeWh0SzhHc2V0ZmN2V2ZBYjJBdWR6eGdwTll1blV1NE9mNHZyVUUwNW42TkktQ1NsdkJxVHJLQmY1NzZzbGtfM3lVNzg3NTlXVlpjb2FYdWduZ2h6QkhxTXh0TG80aktzOHNHMDNmTnVsVFVRVjRYU2dnRzBIejQ2dExxQmVnemp1?oc=5",
-      "image": null,
-      "headline": "Trump made up to $15m after ousted Nvidia boss Jensen Huang reinstated: report - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "4535365010304cc4",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T13:44:21+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "DW.com",
-      "type": "news",
-      "quote": "after Trump says he helped get Huang reinstated as Nvidia CEO - DW.com German Foreign Minister Wadephul 'shocked'",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdXBDWEZscVF5SFpYcUFZeml3RFZST2hWQjZuYzdObWQwQzNPeWtzMnFIQWtKS0N0bERWVkFuNHNxUm9SV2IwaHJhaktJbkdGWHl0ZjR0N211YjVXU3B4eGhEM0NZcWcwTDdVamRING5qUzQtcVBtYkVMMVdTNkpnQnd1Z3JOSy12aEFlbTRwWnlLZ9IBkgFBVV95cUxONUM0VzlzbW4ydVRZWjFta0lxZUFiQnVEeTlKSDExNmxKVkQwSmN3QVEwSERxcVBxSzFvS2FMSzRsblhWdEVQdUYyWF9BaVVueHN5d25GMU5nSkR4aUN4MzM3NkZodXZxLXVSUGRPNlUxSFlPQy1ZYzV1ZG1ST25kS1h2bzJKT1g5eGk3a1R2NFZZZw?oc=5",
-      "image": null,
-      "headline": "German Foreign Minister Wadephul 'shocked' after Trump says he helped get Huang reinstated as Nvidia CEO - DW.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "e61fca8fef6d3335",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T12:52:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The Guardian",
-      "type": "news",
-      "quote": "Trump appears to make millions from Nvidia intervention over Huang | First Thing - The Guardian Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW5Sd09kdWk3ZGtaNFhXWEgtUkFleURMUEZlYi1WZHo1aEFocVE5WHd2SllOQUdPR2FWVll4amFvWWc1dTRER1h4cU8xcGU5X2l1Z0JSV1psNTM2OENWdU9qQjVkd1FmSURkNE9kOThmeXRYdFFPV1Z4ZzdXRDFHc1pRbkV2a0duWmNzQWdLakhlQmRvekJqaUtxV0xyNnJ0N3dwaWRHZzl2RmZxUmxyeDBoc2RHQnJRMXdLY0JoXzIwN2d6?oc=5",
-      "image": null,
-      "headline": "Trump appears to make millions from Nvidia intervention over Huang | First Thing - The Guardian",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "31a3ebd57ddf3e08",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T12:50:00+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The Independent",
-      "type": "news",
-      "quote": "Inside the extraordinary push to get Nvidia CEO back in power with Trump\u2019s support - The Independent",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSGpRRDhpaTBIWjBPdG9obXU5MW5ZTTdfR2RLRG9Rck5OcUluVDZiUmlTT1BtaHpDYnJoNmVYNEpLdGo0SE0tTFVhVVFSZHZ3NzdqRHZTdE9YWjhhQ2N2X2VxR2JoTGRiSlhXRTJ4YXZkUXVWU0JuMDd5NE1WN1pCWTQ2RDAwdjlOd3hQQjYtNVJJYVcxb004eDJjRUlNY051TWgycFZ0ZHh5ZVNJcnc?oc=5",
-      "image": null,
-      "headline": "Inside the extraordinary push to get Nvidia CEO back in power with Trump\u2019s support - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "c4b9dfecbb36aa35",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T12:39:59+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "type": "news",
-      "quote": "General Blanche sidesteps questions about DOJ probe into Nvidia's Huang - ABC News - Breaking News, Latest News and Videos",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 141.72,
-      "change": -8.79,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1pfZWlMUm5INU9nRHZhcHpiYmNneHZFZGFqSzBJNE92ZXlVVDdhTS1CUFUzZ2lPb2Vxa2d4ODd1aXVFNEJGYXRReEMxZUF5bkJCQVVXbms3YS1pTEJta3lEYXliQ2tmbmt1ZVZSOUJVMWNka2VOOU9XRHZvb3J4NzJ1REF2N0RKNEI3TGR3ZmtabjBndF93ODJlMXNXOEx2Yzk0SEx0TUhPdTDSAbABQVVfeXFMT0FwUXkxdzVqM2VwVUZxZnVLZlRVaEd5b1g4SnZoUXZuNjR3YkZqS2M3dUZpWVZhV3FrUmZFM3djUVhzX2tjZDF4bjQ2VndwdUhYRnI4QnVfZXdlSjZWaE53SGphVE16SS14eG5ib2VxcktUeDNkUjJpbnUtMTJNZnQ1SzlQand4M09mYjlBbU5OWG8tWHB0SVY5NktSb3F6S1lwLXc4QnVrS1VwTEFkaEI?oc=5",
-      "image": null,
-      "headline": "Attorney General Blanche sidesteps questions about DOJ probe into Nvidia's Huang - ABC News - Breaking News, Latest News and Videos",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 141.72
-        }
-      ]
-    },
-    {
-      "id": "d46be4a39bb90ed3",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T12:12:25+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "NPR Politics",
-      "type": "news",
-      "quote": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://www.npr.org/2026/11/24/g-s1-155227/up-first-newsletter-nvidia-jensen-huang-trump-ukraine-russia-jimmy-gomez",
-      "image": null,
-      "headline": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "fd25eb5dcd19194b",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T11:42:24+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "NPR",
-      "type": "news",
-      "quote": "Trump takes credit for Jensen Huang returns to Nvidia, says its good for the economy - NPR Trump takes credit",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOekZLUTJsemhUVXl5ZkM5ZUNCaTBRcXZQQnFVVms1azA5dk9GN0Y2c0tVbzloNEtCbEFRRlJfaTdyd1RqQVlKZ0FfWnpYdEVzbmdrbkxMX0gxRkRMN0hucGZ0ZU5fMVVjUVRxTG5vQzIxMzhFc19kX2g3OHFXejlXNVpJekVrQnJtbVhlVDFJX2Z0cnlQYXl5SVFBY2JTTGx4eHNXVVpyNjdJaUJScEh4T2Z0QkRlQzQ2UlJfM0VaRHowNHo1cHIw?oc=5",
-      "image": null,
-      "headline": "Trump takes credit for Jensen Huang returns to Nvidia, says its good for the economy - NPR",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        }
-      ]
-    },
-    {
-      "id": "0a08732a11a604b3",
-      "date": "Tue, 24 Nov 2026",
-      "ts": "2026-11-24T11:35:01+00:00",
-      "date_display": "Nov 24, 2026",
-      "source": "The London Economic",
-      "type": "news",
-      "quote": "Fury from US politicians as Trump makes $15m in Nvidia shares after Huang reinstated - The London Economic Fury",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTVrSTFaSnBpRWZOdjVFLS1DU2J5YWxkMU9HRW9GbDZXaGhHT0gzUS1zYVJ3MkdYZndybVotSnQxMHgzbFBabjJpUFNNcnNRbEdDRjFrN1BvMFJ1emJUTDRDS2lQeWxGNkhoR2RVajI1bzBTV1VRbWwxdnRndnNUTVZzZURXOWNTVWd5LVJENA?oc=5",
-      "image": null,
-      "headline": "Fury from US politicians as Trump makes $15m in Nvidia shares after Huang reinstated - The London Economic",
       "channel": "News",
       "series": [
         {
