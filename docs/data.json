@@ -1,7 +1,439 @@
 {
-  "updated_at": "2026-12-17T15:38:59.338420+00:00",
+  "updated_at": "2026-12-17T20:06:01.571488+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "6eccf18663652c74",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T18:25:13+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Banking Committee hearing, Lutnick defends his approach to Nvidia Commerce Secretary Howard Lutnick faced difficult",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.41,
+      "change": 12.27,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "image": null,
+      "headline": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 138.41
+        }
+      ]
+    },
+    {
+      "id": "724efee127c8f98a",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T16:55:00+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "24/7 Wall St.",
+      "type": "news",
+      "quote": "Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce Cleared Its China Chip Sales - 24/7 Wall",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.41,
+      "change": 12.27,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZTRKME1MRVUyZGpnZkY3WWJ1NV9zNllJQ05XM2luTkNESDNTdDRwQnVHeFQzUEdVd0lFNVQ3NllfTnlyYklIUkF1V3ZCOUJVeVZDcWp1ekFjRzVzRkczNmNVYmlZQnRzdG9KUHIybDRMeTNqTXlKYThObDJiaWx0azNVRmpJVVY3LVROejMzSkR1ZG9FZEZ3U1ctSFdZYUVqTlE5aEJMT0ZhYmN2QnVSMEJnYzg2UE9NVVdNWnZmXzQ1VEZqZjNteW9tVlY3S29TcTEtWjcxTHRRQVU?oc=5",
+      "image": null,
+      "headline": "Lutnick Swore He Never Knew Trump Was Trading Nvidia Stock as Commerce Cleared Its China Chip Sales - 24/7 Wall St.",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 138.41
+        }
+      ]
+    },
+    {
+      "id": "33c655be9f4df4c9",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T15:39:25+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "qz.com",
+      "type": "news",
+      "quote": "Trump Media's path to a TAE Technologies fusion merger took five years",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 2.94,
+      "change": -3.29,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3lrVnRzMzl2NlVZMlZZU1EwdWlfVTY4Sk9XbkEzcXNDVGw1Xzc2MXdmeWlrNEJJY0hMZUFBUW9SaGllRlhDZTdBSlpfOThQaFBYMVhmRTlmbUxwa094My1KUlNCeTRuYXF3M2t2ajVPaFJ1ZzdSYnNMMjViZ2x5NGxR?oc=5",
+      "image": null,
+      "headline": "Trump Media's path to a TAE Technologies fusion merger took five years - qz.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.94
+        }
+      ]
+    },
+    {
+      "id": "0a4927aa928e2f72",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T15:38:00+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "CoinCodex",
+      "type": "news",
+      "quote": "Trump Media Considers Spinning Off Truth Social After $6B Nuclear",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 2.94,
+      "change": -3.29,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzBrdG5icFk5bHRfcURBVnZjUm9TUVFBRHRGSlpucHZkVW1pUUdGNENTRkNCRWs1cHBpQWZZWURPZm5xVjVTWHpHWUJXdFhjbm5HcGtzS01JZDRtUmFCZmF6LXlPbHVUcm90YVY3bDFWcWV4UVhhWkMzRkFoZmpPYzBnUmVTQ3M3YzNkUXhpNldRRFJ3UHRmV1hDTV95YlpZYk12cjRIUGtwOWFqMW5YeDZyTjBZZw?oc=5",
+      "image": null,
+      "headline": "Trump Media Considers Spinning Off Truth Social After $6B Nuclear Fusion Merger - CoinCodex",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.94
+        }
+      ]
+    },
     {
       "id": "0e141c03fe18a316",
       "date": "Thu, 17 Dec 2026",
@@ -107,6 +539,222 @@
         {
           "d": "12-17",
           "c": 814.41
+        }
+      ]
+    },
+    {
+      "id": "cd0703f30c19ac99",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T15:14:44+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "The Seattle Times",
+      "type": "news",
+      "quote": "Amazon, Microsoft join AI pact after cryptic remark from Trump - The Seattle",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "price": 441.52,
+      "change": 4.55,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1ByLW1PM1dYb0syWXVPZXpUcTZsckxRbHFIM0JENFp2NFA0VWd3b1diWHFaRWxHa1h1Q1NRR211WEliZllJZ2J1T3R2NWU2SWZ5c2UxcnBPVzRvRnRJT01OMkp5bDFOLThrUFhnSjBicUdVU21KaGFGd3l0SHAzaDQxbnRpVzNKblUyeTRQNEdScXNIWDNMWjJFc09YOGlKMEgtQTBqSVhYUQ?oc=5",
+      "image": null,
+      "headline": "Amazon, Microsoft join AI pact after cryptic remark from Trump - The Seattle Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 505.26
+        },
+        {
+          "d": "11-18",
+          "c": 507.31
+        },
+        {
+          "d": "11-19",
+          "c": 498.3
+        },
+        {
+          "d": "11-20",
+          "c": 484.52
+        },
+        {
+          "d": "11-23",
+          "c": 492.5
+        },
+        {
+          "d": "11-24",
+          "c": 496.13
+        },
+        {
+          "d": "11-25",
+          "c": 489.93
+        },
+        {
+          "d": "11-27",
+          "c": 492.85
+        },
+        {
+          "d": "11-30",
+          "c": 487.2
+        },
+        {
+          "d": "12-01",
+          "c": 475.46
+        },
+        {
+          "d": "12-02",
+          "c": 476.54
+        },
+        {
+          "d": "12-03",
+          "c": 467.11
+        },
+        {
+          "d": "12-04",
+          "c": 450.0
+        },
+        {
+          "d": "12-07",
+          "c": 458.57
+        },
+        {
+          "d": "12-08",
+          "c": 476.88
+        },
+        {
+          "d": "12-09",
+          "c": 457.89
+        },
+        {
+          "d": "12-10",
+          "c": 441.6
+        },
+        {
+          "d": "12-11",
+          "c": 439.91
+        },
+        {
+          "d": "12-14",
+          "c": 428.19
+        },
+        {
+          "d": "12-15",
+          "c": 422.28
+        },
+        {
+          "d": "12-16",
+          "c": 422.29
+        },
+        {
+          "d": "12-17",
+          "c": 441.52
+        }
+      ]
+    },
+    {
+      "id": "58fc3b957e884515",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T15:14:44+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "The Seattle Times",
+      "type": "news",
+      "quote": "Amazon, Microsoft join AI pact after cryptic remark from Trump -",
+      "company": "Amazon",
+      "ticker": "AMZN",
+      "price": 259.96,
+      "change": 3.86,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1ByLW1PM1dYb0syWXVPZXpUcTZsckxRbHFIM0JENFp2NFA0VWd3b1diWHFaRWxHa1h1Q1NRR211WEliZllJZ2J1T3R2NWU2SWZ5c2UxcnBPVzRvRnRJT01OMkp5bDFOLThrUFhnSjBicUdVU21KaGFGd3l0SHAzaDQxbnRpVzNKblUyeTRQNEdScXNIWDNMWjJFc09YOGlKMEgtQTBqSVhYUQ?oc=5",
+      "image": null,
+      "headline": "Amazon, Microsoft join AI pact after cryptic remark from Trump - The Seattle Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 257.89
+        },
+        {
+          "d": "11-18",
+          "c": 267.74
+        },
+        {
+          "d": "11-19",
+          "c": 257.37
+        },
+        {
+          "d": "11-20",
+          "c": 246.82
+        },
+        {
+          "d": "11-23",
+          "c": 255.39
+        },
+        {
+          "d": "11-24",
+          "c": 252.29
+        },
+        {
+          "d": "11-25",
+          "c": 244.43
+        },
+        {
+          "d": "11-27",
+          "c": 254.12
+        },
+        {
+          "d": "11-30",
+          "c": 258.74
+        },
+        {
+          "d": "12-01",
+          "c": 262.48
+        },
+        {
+          "d": "12-02",
+          "c": 262.47
+        },
+        {
+          "d": "12-03",
+          "c": 258.78
+        },
+        {
+          "d": "12-04",
+          "c": 254.52
+        },
+        {
+          "d": "12-07",
+          "c": 255.26
+        },
+        {
+          "d": "12-08",
+          "c": 259.43
+        },
+        {
+          "d": "12-09",
+          "c": 257.55
+        },
+        {
+          "d": "12-10",
+          "c": 249.89
+        },
+        {
+          "d": "12-11",
+          "c": 252.39
+        },
+        {
+          "d": "12-14",
+          "c": 253.28
+        },
+        {
+          "d": "12-15",
+          "c": 250.87
+        },
+        {
+          "d": "12-16",
+          "c": 250.29
+        },
+        {
+          "d": "12-17",
+          "c": 259.96
         }
       ]
     },
@@ -867,6 +1515,114 @@
       ]
     },
     {
+      "id": "ac36eda0a3556523",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T10:00:00+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal Lutnick was questioned about how the Trump",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.41,
+      "change": 12.27,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+      "image": null,
+      "headline": "Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 138.41
+        }
+      ]
+    },
+    {
       "id": "9e28be551559d0dc",
       "date": "Thu, 17 Dec 2026",
       "ts": "2026-12-17T09:25:16+00:00",
@@ -1083,6 +1839,114 @@
       ]
     },
     {
+      "id": "d966edbac605db81",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T09:20:14+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls NPR's Michel Martin speaks with former",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.41,
+      "change": 12.27,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+      "image": null,
+      "headline": "Former U.S. trade official discusses Lutnick's role in Nvidia and export controls",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 138.41
+        }
+      ]
+    },
+    {
       "id": "12075ce0e7485b87",
       "date": "Thu, 17 Dec 2026",
       "ts": "2026-12-17T08:17:29+00:00",
@@ -1185,6 +2049,25 @@
           "c": 3.04
         }
       ]
+    },
+    {
+      "id": "b3f0ce393bfc3038",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T07:26:00+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "Metro.co.uk",
+      "type": "news",
+      "quote": "Donald Trump says he\u2019ll block the Epstein files bill again if it\u2019s resubmitted -",
+      "company": "Block",
+      "ticker": "SQ",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc2tkRnRmZ1pYTS1ySnhpbmFycVpPZ044UHJIUHJWWW1wbmM3Z1NfN0ozNENJeDI0TUI3Y3NTMmJhRktndWRxc3d4bHpvQXhEYUg4VEt1QTA4RnNtVUdPSWg1RE93YXh3OEZvR2lSWTBLcG9lUFlVOUdvRm4zcDVRMzBXUDVvUnZnVWg3eXlydkdEQTBiSzFxeU5n0gGfAUFVX3lxTFA2TUdBN1JhcmdPejdzWDhCNUJZbW11Z1FPaktUWi1oX2dKQTM5MUxBWmxtWGRlVWw4amp4ZERCeEQ2T3hCMWlzVDRhSkY2MEI3VFE0SGk0cHhpWVBTbXFIbUFzN2Z5MmoxblhnSXFVYU1YUklad3ZNeXp2YWFzNGdWZ2wxaDI1T2ZZVTdsRVM0eHV0SlZBV1FGZzQ0WXNKWQ?oc=5",
+      "image": null,
+      "headline": "Donald Trump says he\u2019ll block the Epstein files bill again if it\u2019s resubmitted - Metro.co.uk",
+      "channel": "News",
+      "series": null
     },
     {
       "id": "53febab1335ad20d",
@@ -2327,6 +3210,114 @@
         {
           "d": "12-16",
           "c": 123.28
+        }
+      ]
+    },
+    {
+      "id": "c510b4ed47b65d3c",
+      "date": "Wed, 16 Dec 2026",
+      "ts": "2026-12-16T20:48:11+00:00",
+      "date_display": "Dec 16, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "WATCH: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China Commerce Secretary Howard Lutnick",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 138.41,
+      "change": 12.27,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T140506Z_674573059_RC2P9PA7ZLTJ_RTRMADP_3_NVIDIA-CEO-LUTNICK-1024x575.jpg",
+      "headline": "WATCH: Lutnick faces Senate questioning on oversight of Nvidia chip exports to China",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 155.21
+        },
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 138.41
         }
       ]
     },
@@ -39826,1086 +40817,6 @@
         {
           "d": "11-25",
           "c": 71.7
-        }
-      ]
-    },
-    {
-      "id": "fb214906c388e394",
-      "date": "Thu, 26 Nov 2026",
-      "ts": "2026-11-26T01:46:00+00:00",
-      "date_display": "Nov 26, 2026",
-      "source": "AOL.com",
-      "type": "news",
-      "quote": "GOP Senator Says Trump's Nvidia Intervention Sets 'Dangerous Precedent' - AOL.com GOP",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yeWs1Xzc0WHZ3eUR5TnZya05MWTJIRzY5U2d5c3FQVHlpMmlBSWp5VWtra0JLYkhfTUt3TU1tbUowek5JMklHOHViTDQ5SWNneEFKMHpXeUM5MWFKX1czM19KeHZRM01YYXZTMkNoNnhwZ2N0Y0JveHZGVjRaSkU?oc=5",
-      "image": null,
-      "headline": "GOP Senator Says Trump's Nvidia Intervention Sets 'Dangerous Precedent' - AOL.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "22305e5fdfef7e5d",
-      "date": "Thu, 26 Nov 2026",
-      "ts": "2026-11-26T00:39:40+00:00",
-      "date_display": "Nov 26, 2026",
-      "source": "Snopes.com",
-      "type": "news",
-      "quote": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes.com Did Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PMzZzbEl0ckpwVlNDUkJveUZOdkQ2ZGVBMUg3YUZlaUU5dldUOXZfYk14U05FMm45SjVnQnBXME1CdjAybG1LZ3ZhaUZyUTlCNnR6UnF1Rkxxems1bTlDSExRb0NISWtmNlVkQnhZQlZHSEU?oc=5",
-      "image": null,
-      "headline": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "02495ad721785372",
-      "date": "Thu, 26 Nov 2026",
-      "ts": "2026-11-26T00:39:40+00:00",
-      "date_display": "Nov 26, 2026",
-      "source": "Snopes.com",
-      "type": "news",
-      "quote": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes.com",
-      "company": "3M",
-      "ticker": "MMM",
-      "price": 189.83,
-      "change": 1.44,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PMzZzbEl0ckpwVlNDUkJveUZOdkQ2ZGVBMUg3YUZlaUU5dldUOXZfYk14U05FMm45SjVnQnBXME1CdjAybG1LZ3ZhaUZyUTlCNnR6UnF1Rkxxems1bTlDSExRb0NISWtmNlVkQnhZQlZHSEU?oc=5",
-      "image": null,
-      "headline": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 170.86
-        },
-        {
-          "d": "10-28",
-          "c": 172.08
-        },
-        {
-          "d": "10-29",
-          "c": 176.62
-        },
-        {
-          "d": "10-30",
-          "c": 173.61
-        },
-        {
-          "d": "11-02",
-          "c": 177.61
-        },
-        {
-          "d": "11-03",
-          "c": 176.31
-        },
-        {
-          "d": "11-04",
-          "c": 193.14
-        },
-        {
-          "d": "11-05",
-          "c": 186.98
-        },
-        {
-          "d": "11-06",
-          "c": 184.37
-        },
-        {
-          "d": "11-09",
-          "c": 187.84
-        },
-        {
-          "d": "11-10",
-          "c": 188.58
-        },
-        {
-          "d": "11-11",
-          "c": 188.09
-        },
-        {
-          "d": "11-12",
-          "c": 185.46
-        },
-        {
-          "d": "11-13",
-          "c": 183.66
-        },
-        {
-          "d": "11-16",
-          "c": 181.68
-        },
-        {
-          "d": "11-17",
-          "c": 180.88
-        },
-        {
-          "d": "11-18",
-          "c": 181.05
-        },
-        {
-          "d": "11-19",
-          "c": 178.47
-        },
-        {
-          "d": "11-20",
-          "c": 177.99
-        },
-        {
-          "d": "11-23",
-          "c": 184.44
-        },
-        {
-          "d": "11-24",
-          "c": 187.14
-        },
-        {
-          "d": "11-25",
-          "c": 189.83
-        }
-      ]
-    },
-    {
-      "id": "2af703f093b3f678",
-      "date": "Thu, 26 Nov 2026",
-      "ts": "2026-11-26T00:39:40+00:00",
-      "date_display": "Nov 26, 2026",
-      "source": "Snopes",
-      "type": "news",
-      "quote": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes Did Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PMzZzbEl0ckpwVlNDUkJveUZOdkQ2ZGVBMUg3YUZlaUU5dldUOXZfYk14U05FMm45SjVnQnBXME1CdjAybG1LZ3ZhaUZyUTlCNnR6UnF1Rkxxems1bTlDSExRb0NISWtmNlVkQnhZQlZHSEU?oc=5",
-      "image": null,
-      "headline": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "2c556d2e0efe7ce4",
-      "date": "Thu, 26 Nov 2026",
-      "ts": "2026-11-26T00:39:40+00:00",
-      "date_display": "Nov 26, 2026",
-      "source": "Snopes",
-      "type": "news",
-      "quote": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes Did",
-      "company": "3M",
-      "ticker": "MMM",
-      "price": 189.83,
-      "change": 1.44,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PMzZzbEl0ckpwVlNDUkJveUZOdkQ2ZGVBMUg3YUZlaUU5dldUOXZfYk14U05FMm45SjVnQnBXME1CdjAybG1LZ3ZhaUZyUTlCNnR6UnF1Rkxxems1bTlDSExRb0NISWtmNlVkQnhZQlZHSEU?oc=5",
-      "image": null,
-      "headline": "Did Trump invest $3M in Nvidia before it reinstated Jensen Huang? - Snopes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 170.86
-        },
-        {
-          "d": "10-28",
-          "c": 172.08
-        },
-        {
-          "d": "10-29",
-          "c": 176.62
-        },
-        {
-          "d": "10-30",
-          "c": 173.61
-        },
-        {
-          "d": "11-02",
-          "c": 177.61
-        },
-        {
-          "d": "11-03",
-          "c": 176.31
-        },
-        {
-          "d": "11-04",
-          "c": 193.14
-        },
-        {
-          "d": "11-05",
-          "c": 186.98
-        },
-        {
-          "d": "11-06",
-          "c": 184.37
-        },
-        {
-          "d": "11-09",
-          "c": 187.84
-        },
-        {
-          "d": "11-10",
-          "c": 188.58
-        },
-        {
-          "d": "11-11",
-          "c": 188.09
-        },
-        {
-          "d": "11-12",
-          "c": 185.46
-        },
-        {
-          "d": "11-13",
-          "c": 183.66
-        },
-        {
-          "d": "11-16",
-          "c": 181.68
-        },
-        {
-          "d": "11-17",
-          "c": 180.88
-        },
-        {
-          "d": "11-18",
-          "c": 181.05
-        },
-        {
-          "d": "11-19",
-          "c": 178.47
-        },
-        {
-          "d": "11-20",
-          "c": 177.99
-        },
-        {
-          "d": "11-23",
-          "c": 184.44
-        },
-        {
-          "d": "11-24",
-          "c": 187.14
-        },
-        {
-          "d": "11-25",
-          "c": 189.83
-        }
-      ]
-    },
-    {
-      "id": "d3c5500433f73dce",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T22:30:05+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re Going to Put A",
-      "company": "Microsoft",
-      "ticker": "MSFT",
-      "price": 489.93,
-      "change": -1.25,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2JSTHF4ZWZIVm5nVlJ2QWV5djRnODFBU0ZlalV5eG4tQ0Uxdmp2cHNKMFdvYjVPSXp3SXBLc0x6YVNRN2tvLUZCWEhPTkRTVU5LVDk2R2dHaXI1d0NET2hEQVVfSDlrQ1dETC1aT3BLdW5FZmM4bGtlRXhTWWFQUjNFWnhXMm1HNmV1ZlpSTURDWVFoMHBlYQ?oc=5",
-      "image": null,
-      "headline": "Trump Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re Going to Put A Tremendous Tax On Them\u2019 - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 530.31
-        },
-        {
-          "d": "10-28",
-          "c": 529.99
-        },
-        {
-          "d": "10-29",
-          "c": 529.12
-        },
-        {
-          "d": "10-30",
-          "c": 520.9
-        },
-        {
-          "d": "11-02",
-          "c": 506.14
-        },
-        {
-          "d": "11-03",
-          "c": 519.99
-        },
-        {
-          "d": "11-04",
-          "c": 554.73
-        },
-        {
-          "d": "11-05",
-          "c": 534.9
-        },
-        {
-          "d": "11-06",
-          "c": 529.59
-        },
-        {
-          "d": "11-09",
-          "c": 544.13
-        },
-        {
-          "d": "11-10",
-          "c": 532.13
-        },
-        {
-          "d": "11-11",
-          "c": 520.13
-        },
-        {
-          "d": "11-12",
-          "c": 521.99
-        },
-        {
-          "d": "11-13",
-          "c": 522.87
-        },
-        {
-          "d": "11-16",
-          "c": 516.99
-        },
-        {
-          "d": "11-17",
-          "c": 505.26
-        },
-        {
-          "d": "11-18",
-          "c": 507.31
-        },
-        {
-          "d": "11-19",
-          "c": 498.3
-        },
-        {
-          "d": "11-20",
-          "c": 484.52
-        },
-        {
-          "d": "11-23",
-          "c": 492.5
-        },
-        {
-          "d": "11-24",
-          "c": 496.13
-        },
-        {
-          "d": "11-25",
-          "c": 489.93
-        }
-      ]
-    },
-    {
-      "id": "462df2586d8e8f69",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T22:30:05+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Trump Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re Going",
-      "company": "Google",
-      "ticker": "GOOGL",
-      "price": 273.1,
-      "change": -2.13,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2JSTHF4ZWZIVm5nVlJ2QWV5djRnODFBU0ZlalV5eG4tQ0Uxdmp2cHNKMFdvYjVPSXp3SXBLc0x6YVNRN2tvLUZCWEhPTkRTVU5LVDk2R2dHaXI1d0NET2hEQVVfSDlrQ1dETC1aT3BLdW5FZmM4bGtlRXhTWWFQUjNFWnhXMm1HNmV1ZlpSTURDWVFoMHBlYQ?oc=5",
-      "image": null,
-      "headline": "Trump Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re Going to Put A Tremendous Tax On Them\u2019 - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 320.58
-        },
-        {
-          "d": "10-28",
-          "c": 324.89
-        },
-        {
-          "d": "10-29",
-          "c": 283.82
-        },
-        {
-          "d": "10-30",
-          "c": 279.84
-        },
-        {
-          "d": "11-02",
-          "c": 278.99
-        },
-        {
-          "d": "11-03",
-          "c": 280.03
-        },
-        {
-          "d": "11-04",
-          "c": 288.93
-        },
-        {
-          "d": "11-05",
-          "c": 282.57
-        },
-        {
-          "d": "11-06",
-          "c": 284.78
-        },
-        {
-          "d": "11-09",
-          "c": 288.15
-        },
-        {
-          "d": "11-10",
-          "c": 287.38
-        },
-        {
-          "d": "11-11",
-          "c": 293.45
-        },
-        {
-          "d": "11-12",
-          "c": 298.7
-        },
-        {
-          "d": "11-13",
-          "c": 295.77
-        },
-        {
-          "d": "11-16",
-          "c": 283.72
-        },
-        {
-          "d": "11-17",
-          "c": 280.2
-        },
-        {
-          "d": "11-18",
-          "c": 282.44
-        },
-        {
-          "d": "11-19",
-          "c": 272.66
-        },
-        {
-          "d": "11-20",
-          "c": 265.29
-        },
-        {
-          "d": "11-23",
-          "c": 282.1
-        },
-        {
-          "d": "11-24",
-          "c": 279.05
-        },
-        {
-          "d": "11-25",
-          "c": 273.1
-        }
-      ]
-    },
-    {
-      "id": "b01c40672f38f0fd",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T22:30:05+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Trump Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re",
-      "company": "Amazon",
-      "ticker": "AMZN",
-      "price": 244.43,
-      "change": -3.12,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa2JSTHF4ZWZIVm5nVlJ2QWV5djRnODFBU0ZlalV5eG4tQ0Uxdmp2cHNKMFdvYjVPSXp3SXBLc0x6YVNRN2tvLUZCWEhPTkRTVU5LVDk2R2dHaXI1d0NET2hEQVVfSDlrQ1dETC1aT3BLdW5FZmM4bGtlRXhTWWFQUjNFWnhXMm1HNmV1ZlpSTURDWVFoMHBlYQ?oc=5",
-      "image": null,
-      "headline": "Trump Has A Message for Big Tech Firms Like Amazon, Google and Microsoft Building Data Centers Abroad: \u2018We\u2019re Going to Put A Tremendous Tax On Them\u2019 - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 253.1
-        },
-        {
-          "d": "10-28",
-          "c": 254.6
-        },
-        {
-          "d": "10-29",
-          "c": 243.79
-        },
-        {
-          "d": "10-30",
-          "c": 240.35
-        },
-        {
-          "d": "11-02",
-          "c": 245.63
-        },
-        {
-          "d": "11-03",
-          "c": 250.69
-        },
-        {
-          "d": "11-04",
-          "c": 266.03
-        },
-        {
-          "d": "11-05",
-          "c": 260.21
-        },
-        {
-          "d": "11-06",
-          "c": 259.3
-        },
-        {
-          "d": "11-09",
-          "c": 266.93
-        },
-        {
-          "d": "11-10",
-          "c": 270.87
-        },
-        {
-          "d": "11-11",
-          "c": 266.17
-        },
-        {
-          "d": "11-12",
-          "c": 267.44
-        },
-        {
-          "d": "11-13",
-          "c": 266.66
-        },
-        {
-          "d": "11-16",
-          "c": 257.75
-        },
-        {
-          "d": "11-17",
-          "c": 257.89
-        },
-        {
-          "d": "11-18",
-          "c": 267.74
-        },
-        {
-          "d": "11-19",
-          "c": 257.37
-        },
-        {
-          "d": "11-20",
-          "c": 246.82
-        },
-        {
-          "d": "11-23",
-          "c": 255.39
-        },
-        {
-          "d": "11-24",
-          "c": 252.29
-        },
-        {
-          "d": "11-25",
-          "c": 244.43
-        }
-      ]
-    },
-    {
-      "id": "f24b86819eba0ce6",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T22:24:00+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Demokratis.co.id",
-      "type": "news",
-      "quote": "Trump Portfolios Trade Nvidia Shares 44 Times in 2026 - Demokratis.co.id Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.3,
-      "change": -3.91,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OTVZjUWVORC1fcElibERpeGk5QV85VEVaeXY5bDk0Y3FtNFpTMVhKeFRPY0paU01qcTVzNk5SNGVTMG1odTRpUDZ2V0I0a0c0bkZfWXZlM3pqTE5saHRJSExid3lzc20wX0E?oc=5",
-      "image": null,
-      "headline": "Trump Portfolios Trade Nvidia Shares 44 Times in 2026 - Demokratis.co.id",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        }
-      ]
-    },
-    {
-      "id": "e82b1775fec14b52",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T21:00:00+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Yahoo Lifestyle Canada",
-      "type": "news",
-      "quote": "Natalie Harp Named in New Discovery Order Over President's Truth Social Deal, Per Court Docs - Yahoo Lifestyle Canada Trump Aide",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 3.65,
-      "change": -0.27,
-      "direction": "flat",
-      "article_link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YR190eTdrNk45RVpOaGMxOUF4OG9zcVZydVRWaTBDNzJGazc5RHlmajQ5QkoyM3FZYnVEQlh6QW9CVlRKZG9wMktrZmliRlVIa291bzBpVmM5RW5XWWlCb01sUS1NY05HZ3E2SGR5MmVSSDNRTnYtWkRESQ?oc=5",
-      "image": null,
-      "headline": "Trump Aide Natalie Harp Named in New Discovery Order Over President's Truth Social Deal, Per Court Docs - Yahoo Lifestyle Canada",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 6.36
-        },
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
         }
       ]
     }
