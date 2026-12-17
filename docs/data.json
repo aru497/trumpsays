@@ -1,7 +1,527 @@
 {
-  "updated_at": "2026-12-16T22:49:04.760302+00:00",
+  "updated_at": "2026-12-17T02:55:02.971520+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "3618264212433bdc",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T01:36:33+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "Reuters",
+      "type": "news",
+      "quote": "Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters Trump",
+      "company": "Microsoft",
+      "ticker": "MSFT",
+      "price": 422.29,
+      "change": 0.0,
+      "direction": "flat",
+      "article_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+      "image": null,
+      "headline": "Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 505.26
+        },
+        {
+          "d": "11-18",
+          "c": 507.31
+        },
+        {
+          "d": "11-19",
+          "c": 498.3
+        },
+        {
+          "d": "11-20",
+          "c": 484.52
+        },
+        {
+          "d": "11-23",
+          "c": 492.5
+        },
+        {
+          "d": "11-24",
+          "c": 496.13
+        },
+        {
+          "d": "11-25",
+          "c": 489.93
+        },
+        {
+          "d": "11-27",
+          "c": 492.85
+        },
+        {
+          "d": "11-30",
+          "c": 487.2
+        },
+        {
+          "d": "12-01",
+          "c": 475.46
+        },
+        {
+          "d": "12-02",
+          "c": 476.54
+        },
+        {
+          "d": "12-03",
+          "c": 467.11
+        },
+        {
+          "d": "12-04",
+          "c": 450.0
+        },
+        {
+          "d": "12-07",
+          "c": 458.57
+        },
+        {
+          "d": "12-08",
+          "c": 476.88
+        },
+        {
+          "d": "12-09",
+          "c": 457.89
+        },
+        {
+          "d": "12-10",
+          "c": 441.6
+        },
+        {
+          "d": "12-11",
+          "c": 439.91
+        },
+        {
+          "d": "12-14",
+          "c": 428.19
+        },
+        {
+          "d": "12-15",
+          "c": 422.28
+        },
+        {
+          "d": "12-16",
+          "c": 422.29
+        }
+      ]
+    },
+    {
+      "id": "23903fe7738907dd",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T01:36:33+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "Reuters",
+      "type": "news",
+      "quote": "Trump says Amazon, Microsoft will be allowed to sign White House Accord -",
+      "company": "Amazon",
+      "ticker": "AMZN",
+      "price": 250.29,
+      "change": -0.23,
+      "direction": "flat",
+      "article_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
+      "image": null,
+      "headline": "Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 257.89
+        },
+        {
+          "d": "11-18",
+          "c": 267.74
+        },
+        {
+          "d": "11-19",
+          "c": 257.37
+        },
+        {
+          "d": "11-20",
+          "c": 246.82
+        },
+        {
+          "d": "11-23",
+          "c": 255.39
+        },
+        {
+          "d": "11-24",
+          "c": 252.29
+        },
+        {
+          "d": "11-25",
+          "c": 244.43
+        },
+        {
+          "d": "11-27",
+          "c": 254.12
+        },
+        {
+          "d": "11-30",
+          "c": 258.74
+        },
+        {
+          "d": "12-01",
+          "c": 262.48
+        },
+        {
+          "d": "12-02",
+          "c": 262.47
+        },
+        {
+          "d": "12-03",
+          "c": 258.78
+        },
+        {
+          "d": "12-04",
+          "c": 254.52
+        },
+        {
+          "d": "12-07",
+          "c": 255.26
+        },
+        {
+          "d": "12-08",
+          "c": 259.43
+        },
+        {
+          "d": "12-09",
+          "c": 257.55
+        },
+        {
+          "d": "12-10",
+          "c": 249.89
+        },
+        {
+          "d": "12-11",
+          "c": 252.39
+        },
+        {
+          "d": "12-14",
+          "c": 253.28
+        },
+        {
+          "d": "12-15",
+          "c": 250.87
+        },
+        {
+          "d": "12-16",
+          "c": 250.29
+        }
+      ]
+    },
+    {
+      "id": "40e8010f52452435",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T00:03:09+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "type": "news",
+      "quote": "What happens to DJT shares after the Trump Media-TAE fusion merger? Holders keep them, diluted - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.04,
+      "change": 3.75,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Xd0otRXh0Smt1XzB4Y3c0V2luUjB5V1FzdV9xMlF5eWR2RS1QZ0xrN0EySWFjZ2JVdkFPdjNvM0lwazdDSlgzUDNnV2VnQXdUalpF?oc=5",
+      "image": null,
+      "headline": "What happens to DJT shares after the Trump Media-TAE fusion merger? Holders keep them, diluted - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        }
+      ]
+    },
+    {
+      "id": "ea1dda0b939587b3",
+      "date": "Wed, 16 Dec 2026",
+      "ts": "2026-12-16T23:30:06+00:00",
+      "date_display": "Dec 16, 2026",
+      "source": "The New York Times",
+      "type": "news",
+      "quote": "Social Spinoff After Closing Nuclear Fusion Merger - The New York Times Trump Media Explores Truth Social Spinoff After Closing",
+      "company": "New York Times",
+      "ticker": "NYT",
+      "price": 74.41,
+      "change": 2.89,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFNGRjdmaFNyVk1MazhjVmxBSmlhbkFaZUhGUDFKbkxELWlxQ2pydUZsTW5CZHh0U2pmdmRmVGpjWG5CSmJrVXBlMkdhVVlER1Bnd3VVTGRpRlZiZHEtVWEwRW1lcW82M3VyN2RrYVVld2N0V0gtWkdjSDN5bnNrd21nLUllakFF?oc=5",
+      "image": null,
+      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger - The New York Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 73.82
+        },
+        {
+          "d": "11-18",
+          "c": 70.8
+        },
+        {
+          "d": "11-19",
+          "c": 69.04
+        },
+        {
+          "d": "11-20",
+          "c": 68.62
+        },
+        {
+          "d": "11-23",
+          "c": 68.32
+        },
+        {
+          "d": "11-24",
+          "c": 70.44
+        },
+        {
+          "d": "11-25",
+          "c": 71.7
+        },
+        {
+          "d": "11-27",
+          "c": 71.47
+        },
+        {
+          "d": "11-30",
+          "c": 71.65
+        },
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
+        },
+        {
+          "d": "12-14",
+          "c": 73.98
+        },
+        {
+          "d": "12-15",
+          "c": 72.32
+        },
+        {
+          "d": "12-16",
+          "c": 74.41
+        }
+      ]
+    },
+    {
+      "id": "27f4d030cd8ea13c",
+      "date": "Wed, 16 Dec 2026",
+      "ts": "2026-12-16T23:30:06+00:00",
+      "date_display": "Dec 16, 2026",
+      "source": "The New York Times",
+      "type": "news",
+      "quote": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.04,
+      "change": 3.75,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaFNGRjdmaFNyVk1MazhjVmxBSmlhbkFaZUhGUDFKbkxELWlxQ2pydUZsTW5CZHh0U2pmdmRmVGpjWG5CSmJrVXBlMkdhVVlER1Bnd3VVTGRpRlZiZHEtVWEwRW1lcW82M3VyN2RrYVVld2N0V0gtWkdjSDN5bnNrd21nLUllakFF?oc=5",
+      "image": null,
+      "headline": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger - The New York Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        }
+      ]
+    },
     {
       "id": "f792caa14771027e",
       "date": "Wed, 16 Dec 2026",
@@ -1739,6 +2259,110 @@
         {
           "d": "12-14",
           "c": 123.62
+        }
+      ]
+    },
+    {
+      "id": "3561e31ccbce6732",
+      "date": "Tue, 15 Dec 2026",
+      "ts": "2026-12-15T21:24:00+00:00",
+      "date_display": "Dec 15, 2026",
+      "source": "MarketWatch",
+      "type": "news",
+      "quote": "Trump talks up fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger - MarketWatch Trump",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.04,
+      "change": 3.75,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNzhGMmJxai0xUmZfT05wSzBfREFZRkVDZHpPSmNGTEwwRWdYbzVZd0gtcmdFTTBRdnpEWUFXTUVpLUgtOTZEOVY2enF6OUZMc1MzWmpnWHAwbmg3U01uSTFFbUVEaklEV1plZ0dGTTE5dGR3Ym12aVVKNThFcV9EQjRuRzNPOHJxZUFvcDBrbnRyVUVXWDRkTEZUS1Y5c1dCNEpqSDdzeGNzTXN3MkRweXI2WmtpWlhYeEllZ0VJSERFM0lzLTJUNjFFT3FkTTA0Z0JrS1BJMFVBeWlHZjl1Sk5aelh3WExuUTBHZw?oc=5",
+      "image": null,
+      "headline": "Trump talks up fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger - MarketWatch",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-17",
+          "c": 4.05
+        },
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
         }
       ]
     },
@@ -40298,650 +40922,6 @@
         {
           "d": "11-25",
           "c": 141.72
-        }
-      ]
-    },
-    {
-      "id": "f7beb922f574a8aa",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T05:29:56+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Forbes",
-      "type": "news",
-      "quote": "Trump Says He\u2019s Open To Pardoning Nvidia CEO Jensen Huang\u2014Who Reportedly Still Holds Security",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 141.72,
-      "change": -8.79,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTUtJeEpfeE9fd0ZaREJhazAyZkQ1dDNxWTZxWE1sQ2dVUnV5NjhnbTh3NGFUTG1oZm1fVXZZQnotRzBCTkdWSEVoZWFNN3pqeGlla29GS0hCZEQ5UWlJeG9QaHE5TkRnbHZ6MGU4Ym9mWkc2bE9uU3pCZF96LWo0STdrQlNtNE1YRkliWEhnTUZDVUVqUUxoZ2RHYTJzOElWQXRRWXBzamtvZGlVeHNGeDFEemNaRHk2THFYdk0xQWtqb04wVV9YZGtaRDdEY3NiRjJqSk5RT0tsVnRiY25fWUUzODVvQTZsN2M5ZA?oc=5",
-      "image": null,
-      "headline": "Trump Says He\u2019s Open To Pardoning Nvidia CEO Jensen Huang\u2014Who Reportedly Still Holds Security Clearance - Forbes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 141.72
-        }
-      ]
-    },
-    {
-      "id": "0960416bf3798fe8",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T05:29:56+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Forbes",
-      "type": "news",
-      "quote": "Trump Says He Could Pardon Nvidia CEO Jensen Huang, Who Reportedly Retains U.S. Security",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 157.68,
-      "change": 3.36,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTUtJeEpfeE9fd0ZaREJhazAyZkQ1dDNxWTZxWE1sQ2dVUnV5NjhnbTh3NGFUTG1oZm1fVXZZQnotRzBCTkdWSEVoZWFNN3pqeGlla29GS0hCZEQ5UWlJeG9QaHE5TkRnbHZ6MGU4Ym9mWkc2bE9uU3pCZF96LWo0STdrQlNtNE1YRkliWEhnTUZDVUVqUUxoZ2RHYTJzOElWQXRRWXBzamtvZGlVeHNGeDFEemNaRHk2THFYdk0xQWtqb04wVV9YZGtaRDdEY3NiRjJqSk5RT0tsVnRiY25fWUUzODVvQTZsN2M5ZA?oc=5",
-      "image": null,
-      "headline": "Trump Says He Could Pardon Nvidia CEO Jensen Huang, Who Reportedly Retains U.S. Security Clearance - Forbes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        },
-        {
-          "d": "12-01",
-          "c": 157.68
-        }
-      ]
-    },
-    {
-      "id": "17df3b5bbfd9bf7e",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T05:12:09+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "MLQ.ai",
-      "type": "news",
-      "quote": "option and it is probably not too late for a US stake in Nvidia - MLQ.ai Trump says a pardon for Jensen Huang is an option",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 141.72,
-      "change": -8.79,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMnNJOGsyQWhXZGFnVnQzWUMwS3BqRi1zTVV0T2hQRnNlcGJEdEhwSUlkMVZqWVI3Umg0TmpxYTc0eS1MUFYyeHF3eW5sc3UwNGxsaU9jT3hhOTJ5WWdTZXY5SDV1bnNiMFFRV1pzRk05bEM2RGljMVRzUW1pZ1pySFhnVGpyWW9tNnFlaVBFVm9KLUtRZk9BVXlnVVZuaHplbkJMZjQyNWV5RUFDcVdFNGE0UEJZcTNyckJrbXF6ZVJBc3hsM3c?oc=5",
-      "image": null,
-      "headline": "Trump says a pardon for Jensen Huang is an option and it is probably not too late for a US stake in Nvidia - MLQ.ai",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 141.72
-        }
-      ]
-    },
-    {
-      "id": "423f7ee488c69dc1",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T04:51:00+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Fox Business",
-      "type": "news",
-      "quote": "milestone as family contributions surpass $1 billion - Fox Business Trump Accounts hit major milestone as family",
-      "company": "Fox",
-      "ticker": "FOX",
-      "price": 57.99,
-      "change": -0.84,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLU9rZlpJcFFGYmw2eDVlQUhnOHd4NVNtN3ZKaFU4QUhwYXp3ci1fQS1PZno4c3Q3d2ZwUDlpeGw2QW9OY2xyWVVDYm9xYlZZSFNlQ1EzT1RBV3Izb0lyZ2JsUW5IMkJjQm5NNHlQcldUY21lM2N6bVN0NmlENmtzY0NEZGtvRHNtZDV6U2lvcGdjQmZSSlkyS0ttLWJyNW53LTM5OHFuV0h3WVJrZWlv0gG0AUFVX3lxTE9tcmpPVHM4Um93VWN2dzZpeEFyaC1qUTcyZndQelYwMlZwRXMxWTVMN3l6dUtUMmhWbXlGaDJEaUlQV05HVmlEaWdMekVtWGQwVHNiaElFZmFoMWlqX0RfbWJpeVNhUGlyY1ZVZ2RtZDZhSmt5azBFbUt4NU1YOTc5dnVXRm1rT0plTjBvWFlSWjFoN21PaHBjWlRGMkdoQkhXZEFJbjVXLXhTTUdRdS1UcGlNZw?oc=5",
-      "image": null,
-      "headline": "Trump Accounts hit major milestone as family contributions surpass $1 billion - Fox Business",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 57.43
-        },
-        {
-          "d": "10-28",
-          "c": 56.35
-        },
-        {
-          "d": "10-29",
-          "c": 57.25
-        },
-        {
-          "d": "10-30",
-          "c": 56.2
-        },
-        {
-          "d": "11-02",
-          "c": 55.96
-        },
-        {
-          "d": "11-03",
-          "c": 59.63
-        },
-        {
-          "d": "11-04",
-          "c": 61.62
-        },
-        {
-          "d": "11-05",
-          "c": 59.99
-        },
-        {
-          "d": "11-06",
-          "c": 59.5
-        },
-        {
-          "d": "11-09",
-          "c": 60.51
-        },
-        {
-          "d": "11-10",
-          "c": 60.25
-        },
-        {
-          "d": "11-11",
-          "c": 60.63
-        },
-        {
-          "d": "11-12",
-          "c": 58.71
-        },
-        {
-          "d": "11-13",
-          "c": 61.11
-        },
-        {
-          "d": "11-16",
-          "c": 60.75
-        },
-        {
-          "d": "11-17",
-          "c": 59.71
-        },
-        {
-          "d": "11-18",
-          "c": 58.68
-        },
-        {
-          "d": "11-19",
-          "c": 56.98
-        },
-        {
-          "d": "11-20",
-          "c": 56.14
-        },
-        {
-          "d": "11-23",
-          "c": 57.33
-        },
-        {
-          "d": "11-24",
-          "c": 58.48
-        },
-        {
-          "d": "11-25",
-          "c": 57.99
-        }
-      ]
-    },
-    {
-      "id": "62ec7b29504d0846",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T04:41:16+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "Benzinga",
-      "type": "news",
-      "quote": "Up?\u2019 Chuck Schumer Demands Answers Over Xi Jinping Talks, Nvidia CEO Jensen Huang\u2019s - Benzinga \u2018What Did Trump Give Up?\u2019",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 141.72,
-      "change": -8.79,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQlFCNkQ4M3h0UUlYNE1sQWUtZEYtTEVMci02Z3pHck5rZWVUS2xOaHVOWFMyckxDcFY2SjY2XzJJTEJES0NBclRuay1XNUlzTWxEU25Fckdwa1JHdFA1REdmY0pJTG5lUDlRNlN3Z1ZPZ0ttbUpBU3A5M0kxcUNqakc1cDJ6UQ?oc=5",
-      "image": null,
-      "headline": "\u2018What Did Trump Give Up?\u2019 Chuck Schumer Demands Answers Over Xi Jinping Talks, Nvidia CEO Jensen Huang\u2019s - Benzinga",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 141.72
-        }
-      ]
-    },
-    {
-      "id": "074a3c8452fdbd2c",
-      "date": "Wed, 25 Nov 2026",
-      "ts": "2026-11-25T04:03:57+00:00",
-      "date_display": "Nov 25, 2026",
-      "source": "The Washington Post",
-      "type": "news",
-      "quote": "Analysis | Trump\u2019s Nvidia gambit shows the stock market is the economy - The",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 155.38,
-      "change": -5.86,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkp6YllFbGVuUS04S1E1aWdta2paXzVJTE00amRvblR0dGVFVHZwVTBUVXRpZEFSMVpYNnc0bmM3YUFKZG9vX3NRdWFaTGVRblktZ1gtRk1CY25Ea2ZwV2RCS0pnMXpiTnk0OGxHRDd4eExYZC1sZlZhZ0V4ajE1LUdGWWlzUzh0X3RoZHZR?oc=5",
-      "image": null,
-      "headline": "Analysis | Trump\u2019s Nvidia gambit shows the stock market is the economy - The Washington Post",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-26",
-          "c": 216.0
-        },
-        {
-          "d": "10-27",
-          "c": 217.94
-        },
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
         }
       ]
     }
