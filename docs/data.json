@@ -1,7 +1,350 @@
 {
-  "updated_at": "2026-12-18T15:52:43.548262+00:00",
+  "updated_at": "2026-12-18T20:12:27.641912+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "a649a5708db9ab03",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T17:31:30+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered",
+      "company": "Block",
+      "ticker": "SQ",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-16T003035Z_4473146_RC2G8PAC7HFF_RTRMADP_3_G20-SUMMIT-1024x686.jpg",
+      "headline": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+      "channel": "News",
+      "series": null
+    },
+    {
+      "id": "7bb38d0fd20a397a",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T16:32:36+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "Barchart.com",
+      "type": "news",
+      "quote": "Donald Trump Just Sent AMD Stock Up 9% With One Reported Comment to Xi Jinping. Why",
+      "company": "Amd",
+      "ticker": "AMD",
+      "price": 512.49,
+      "change": 1.05,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZl9LRnlnMnR0M1RsNkdFSWVPSVVjZ3dzZDA0ZWNSam5kRWpMWF9BaENoX1diN204cndVaXZMWUVyTkJacUt3d0Rkd3RfTjBzeG9PTUFQSm9rbDRWN0dMZ1VKOG5JSDZvVjhQSDRRc2cwdW5zYy1EeHBSY2tmdUJvMDROcWpoTUp0dXl4cHFkWkRWbDFvRFAxOUJMVWhPS3FVMHBXWkJRWWo2OFA0U1JPalpFcTZYQnQyRGJwS0VKSmw2RzE1UGFvRDdVNERhcUdVRVN0YS13MmlPaHVvTmVObEVZc1NGSVVXQ1FuTm5QSQ?oc=5",
+      "image": null,
+      "headline": "Donald Trump Just Sent AMD Stock Up 9% With One Reported Comment to Xi Jinping. Why You Shouldn\u2019t Chase the Rally Yet. - Barchart.com",
+      "channel": "Speech",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 530.14
+        },
+        {
+          "d": "11-19",
+          "c": 489.19
+        },
+        {
+          "d": "11-20",
+          "c": 424.39
+        },
+        {
+          "d": "11-23",
+          "c": 453.46
+        },
+        {
+          "d": "11-24",
+          "c": 413.27
+        },
+        {
+          "d": "11-25",
+          "c": 406.03
+        },
+        {
+          "d": "11-27",
+          "c": 424.54
+        },
+        {
+          "d": "11-30",
+          "c": 427.78
+        },
+        {
+          "d": "12-01",
+          "c": 463.7
+        },
+        {
+          "d": "12-02",
+          "c": 457.75
+        },
+        {
+          "d": "12-03",
+          "c": 490.43
+        },
+        {
+          "d": "12-04",
+          "c": 451.14
+        },
+        {
+          "d": "12-07",
+          "c": 428.69
+        },
+        {
+          "d": "12-08",
+          "c": 418.96
+        },
+        {
+          "d": "12-09",
+          "c": 437.85
+        },
+        {
+          "d": "12-10",
+          "c": 407.45
+        },
+        {
+          "d": "12-11",
+          "c": 420.28
+        },
+        {
+          "d": "12-14",
+          "c": 408.5
+        },
+        {
+          "d": "12-15",
+          "c": 415.79
+        },
+        {
+          "d": "12-16",
+          "c": 454.45
+        },
+        {
+          "d": "12-17",
+          "c": 507.18
+        },
+        {
+          "d": "12-18",
+          "c": 512.49
+        }
+      ]
+    },
+    {
+      "id": "007b293526067b8c",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T15:53:15+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "long-awaited farm bill, with 2-year delay to federal SNAP cuts The legislation includes several other SNAP-related",
+      "company": "Snap",
+      "ticker": "SNAP",
+      "price": 5.64,
+      "change": 1.08,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "image": null,
+      "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 5.44
+        },
+        {
+          "d": "11-19",
+          "c": 5.12
+        },
+        {
+          "d": "11-20",
+          "c": 4.55
+        },
+        {
+          "d": "11-23",
+          "c": 4.92
+        },
+        {
+          "d": "11-24",
+          "c": 4.89
+        },
+        {
+          "d": "11-25",
+          "c": 5.04
+        },
+        {
+          "d": "11-27",
+          "c": 5.19
+        },
+        {
+          "d": "11-30",
+          "c": 5.35
+        },
+        {
+          "d": "12-01",
+          "c": 5.94
+        },
+        {
+          "d": "12-02",
+          "c": 5.8
+        },
+        {
+          "d": "12-03",
+          "c": 5.61
+        },
+        {
+          "d": "12-04",
+          "c": 5.37
+        },
+        {
+          "d": "12-07",
+          "c": 5.32
+        },
+        {
+          "d": "12-08",
+          "c": 5.31
+        },
+        {
+          "d": "12-09",
+          "c": 5.33
+        },
+        {
+          "d": "12-10",
+          "c": 5.24
+        },
+        {
+          "d": "12-11",
+          "c": 5.41
+        },
+        {
+          "d": "12-14",
+          "c": 5.37
+        },
+        {
+          "d": "12-15",
+          "c": 5.27
+        },
+        {
+          "d": "12-16",
+          "c": 5.31
+        },
+        {
+          "d": "12-17",
+          "c": 5.58
+        },
+        {
+          "d": "12-18",
+          "c": 5.64
+        }
+      ]
+    },
+    {
+      "id": "dc2dd883d16a176d",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T15:51:25+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "FinanceFeeds",
+      "type": "news",
+      "quote": "the TAE Merger Closed: Co-CEOs, Fusion and a Review of Truth Social - FinanceFeeds DJT Stock After the TAE Merger Closed:",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 2.9,
+      "change": 1.05,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkpnU3VqRWZMYjhHMnd0bmJDRnltcWo5ZjJqQS0tRkRpdUZLWlcwd2hDTnBxVDhtaE1ycUw3RUdUblRLcnNXbzZOMVlnQlk4OGVHN0Vwdm1Ebkc1NWJKVzNTdVZPeVRxZFlMbjF0NzFOZnpQUldaRG4xbVZMcVNrR0F2cWZfbEE4alFGMXN2bUR6akhUOTZuU1dDQ0xFYnlvWmhVbndFOGViaVE?oc=5",
+      "image": null,
+      "headline": "DJT Stock After the TAE Merger Closed: Co-CEOs, Fusion and a Review of Truth Social - FinanceFeeds",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.9
+        }
+      ]
+    },
     {
       "id": "edf1d2f8666a965b",
       "date": "Fri, 18 Dec 2026",
@@ -40099,434 +40442,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZWgwekNkUTkyTEtXYklGZlJLZ25GQS1LOUNHQXZxYXQtSkItUmZWOWJ4VE9UY2d6TURKSHdpSHhyclYzWktJOTBlQjBaRFMxWDktanFtNFJFWjdXTG5tSFVqX3NvVS10amkzdzRZeVluazVEX193c0tvQm5kREdLVHhVTWdza0ZLZjhIVGlsR3Z5b1JuRDV2cmhxaWhaZEpDYVYyVzRLTU00Q1FVZXJyc05BVE5yWEVMWHFsQU9jUzNTeUVQMVZWZzlMMjc4VHg4ZVViREJ3c2dPdXBMb0tIVTNqZERiTXpxTF9ZNDBlN1ZrMHhBZkRSb1hZZ3ZodnYxbC1keEhR?oc=5",
       "image": null,
       "headline": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week - TradingView",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "675d88c0677387b7",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T08:56:28+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "www.tokenpost.com",
-      "type": "news",
-      "quote": "Trump Says He Persuaded Nvidia Board to Reinstate Jensen Huang - www.tokenpost.com Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yd3VrWVFqejAwTEhfMzh4MkFHWHk4NXZ6ektkTllIN0hpY1VoX21aSnJhT204QmFMWUhZSG1MaVZlaDgzSmdZVjNHMXpWaldzMm9nXzdVR20?oc=5",
-      "image": null,
-      "headline": "Trump Says He Persuaded Nvidia Board to Reinstate Jensen Huang - www.tokenpost.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "445356a483cc44cd",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T08:32:00+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "Fortune",
-      "type": "news",
-      "quote": "Trump says he talked Nvidia\u2019s board into reinstating Jensen Huang. It\u2019s not the first",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByYmdLMURnTXFsSTdqaUtDN3pkcVpNckk1ZjBTTlcybnlYdkNxWm44d1c2cUp3MmNhdkRiQjk5ZXB3WjlYa2tRUU9kMlpJQ3U4VWtpdVhpdUdudkx5Uml6VXNxUTFNTW53bkJoZUtTRURMZ3Q2N2MzcnNB?oc=5",
-      "image": null,
-      "headline": "Trump says he talked Nvidia\u2019s board into reinstating Jensen Huang. It\u2019s not the first company he\u2019s stepped into - Fortune",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "f3045323dfc854c1",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T08:00:00+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "TradingView",
-      "type": "news",
-      "quote": "Trump Media stock has plunged: Top reasons it may drop below $1",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 3.04,
-      "change": 3.75,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaTY4ZG5YdV9yNWUwb2RZWUQ2ckktYk5ROFRQZS1CWDBadU40Tkp3STMzM1BHVjFnT2pVWjZoMFpaYlE1ZHR1YXJ6N3JTVTNlVnlNLTQ3TkJFaEFzd3NzMXpqWjR3RU9ZblJTeTEtbVF0TVhPRGlpTTRTU0ZwM3pLOWFXZXdwd2hHXzJZdUhSZ29GRVQ1U3I5bEtTN0t6eTNiNTFTQzFpT1RZYmZMenpkeTY1V3dDVEZTa1VhakpZLTJraXE3WlZSRw?oc=5",
-      "image": null,
-      "headline": "Trump Media stock has plunged: Top reasons it may drop below $1 eventually - TradingView",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.34
-        },
-        {
-          "d": "12-04",
-          "c": 3.94
-        },
-        {
-          "d": "12-07",
-          "c": 3.45
-        },
-        {
-          "d": "12-08",
-          "c": 3.34
-        },
-        {
-          "d": "12-09",
-          "c": 3.27
-        },
-        {
-          "d": "12-10",
-          "c": 3.17
-        },
-        {
-          "d": "12-11",
-          "c": 3.18
-        },
-        {
-          "d": "12-14",
-          "c": 3.05
-        },
-        {
-          "d": "12-15",
-          "c": 2.93
-        },
-        {
-          "d": "12-16",
-          "c": 3.04
-        }
-      ]
-    },
-    {
-      "id": "0740a486baf14a8e",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T23:40:22+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "PBS NewsHour",
-      "type": "news",
-      "quote": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership David Brooks of The",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/brooksandcapehartnologo-1024x576.jpg",
-      "headline": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
       "channel": "News",
       "series": [
         {
