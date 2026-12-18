@@ -1,7 +1,419 @@
 {
-  "updated_at": "2026-12-17T23:43:23.529766+00:00",
+  "updated_at": "2026-12-18T02:59:34.725251+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "e2d68176bd6820c4",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T01:05:00+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "Foreign Policy Journal",
+      "type": "news",
+      "quote": "$6 Billion Deal Now Anchors A Company Worth $849 Million: Trump Media (NASDAQ: DJT) Hits Fresh All-Time Low - Foreign Policy",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 3.04,
+      "change": 3.75,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcXlHS3JFMTl2RWdYTmMyc2JoZnFyTDVlY2p5WlFJV0IxWkczTFJFTmpCV3R6ay1fM3REaHNrTl96ZDIyM3BZTWpRQmQ4TnhaTFprUEhPTW92NnFYZFExRjJocnlLVVNJY29BdGZaMU5nOW8tUVBsVDBiUlB5RjU2NEI3djBqQndPc3FBMlhTY0prX3Frc3d4YTBjVGJsU2dXYmU1RThwcjZKZ1lYUGotS3BEUzh0U2IzUWxfNU9sNjA2NVRHZE1jRGo3dGZXeDBpY2I2aVVZVDZHUlBtZE9FY3lkdEc?oc=5",
+      "image": null,
+      "headline": "$6 Billion Deal Now Anchors A Company Worth $849 Million: Trump Media (NASDAQ: DJT) Hits Fresh All-Time Low - Foreign Policy Journal",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 4.05
+        },
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        }
+      ]
+    },
+    {
+      "id": "134c0163722803fd",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T23:45:39+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China On Capitol Hill, Commerce Secretary",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 137.77,
+      "change": 11.75,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseatpackage-1024x683.jpg",
+      "headline": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        }
+      ]
+    },
+    {
+      "id": "97d143977425f5c1",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T23:40:52+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 137.77,
+      "change": 11.75,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat2-1024x576.jpg",
+      "headline": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        }
+      ]
+    },
+    {
+      "id": "e245ddd362a96cd9",
+      "date": "Thu, 17 Dec 2026",
+      "ts": "2026-12-17T23:35:52+00:00",
+      "date_display": "Dec 17, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain For more perspective on Commerce",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 137.77,
+      "change": 11.75,
+      "direction": "up",
+      "article_link": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat3-1024x576.jpg",
+      "headline": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        }
+      ]
+    },
     {
       "id": "1aebaee02c87bbef",
       "date": "Thu, 17 Dec 2026",
@@ -40212,438 +40624,6 @@
         {
           "d": "11-27",
           "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "7c546ade6e120dd1",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T11:00:29+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "TradingView",
-      "type": "news",
-      "quote": "Trump Media to spend up to $13M courting shareholders for TAE merger",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 3.88,
-      "change": 6.3,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOURrTy1PUTd6WmZCaDU5R3RvTmVVMHdfdHUzNFRvcGdlNjBpdjRYamNMWnBkdlM1cFZLVjNaMVVqdU9PNUlTSHIzUERnX0lyZzR0VF9DcVIzdkdvRG9KcEo1SjVWX3BVaF9sZ0kyLXctcThucV9rVGV1UzVLLV8zZ2JHMnRMYndLTzk0VmNsUUJoN0gyUm1PMUMzVG52V21TempRcU1tYm9vWFBBaHdQWkxORVNxU1YwM2lweE9DYWRqNmxSLV9BLTFBZE9xVXoxdFNkY0xVc0FkVnIxQ280?oc=5",
-      "image": null,
-      "headline": "Trump Media to spend up to $13M courting shareholders for TAE merger approval - report - TradingView",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.88
-        }
-      ]
-    },
-    {
-      "id": "c454201f72810f1d",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T10:02:53+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "How to Live Calmly, Despite Stock Market Whiplash - The New York Times How to Live Calmly, Despite Stock Market",
-      "company": "New York Times",
-      "ticker": "NYT",
-      "price": 71.36,
-      "change": -0.47,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRE03NElfUWJSZjhYYURjSlk5c1NueTQyMndIaFptWVRXQ1ZrR2xOOTNub1hRX0pGWm91WXE2ZjcxelR5M3RqdXl5SmhXMnJyMHpFNktDQkV0WWlYLTZ0R04zSHJZdEUxdkRFZ215VFZCNzRoZU5qWVdpdGEzWmFMbHJONnJ1SkVNTkE?oc=5",
-      "image": null,
-      "headline": "How to Live Calmly, Despite Stock Market Whiplash - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 69.18
-        },
-        {
-          "d": "10-29",
-          "c": 69.42
-        },
-        {
-          "d": "10-30",
-          "c": 70.17
-        },
-        {
-          "d": "11-02",
-          "c": 69.96
-        },
-        {
-          "d": "11-03",
-          "c": 67.12
-        },
-        {
-          "d": "11-04",
-          "c": 66.5
-        },
-        {
-          "d": "11-05",
-          "c": 65.57
-        },
-        {
-          "d": "11-06",
-          "c": 68.36
-        },
-        {
-          "d": "11-09",
-          "c": 72.17
-        },
-        {
-          "d": "11-10",
-          "c": 72.58
-        },
-        {
-          "d": "11-11",
-          "c": 72.7
-        },
-        {
-          "d": "11-12",
-          "c": 71.46
-        },
-        {
-          "d": "11-13",
-          "c": 72.81
-        },
-        {
-          "d": "11-16",
-          "c": 73.5
-        },
-        {
-          "d": "11-17",
-          "c": 73.82
-        },
-        {
-          "d": "11-18",
-          "c": 70.8
-        },
-        {
-          "d": "11-19",
-          "c": 69.04
-        },
-        {
-          "d": "11-20",
-          "c": 68.62
-        },
-        {
-          "d": "11-23",
-          "c": 68.32
-        },
-        {
-          "d": "11-24",
-          "c": 70.44
-        },
-        {
-          "d": "11-25",
-          "c": 71.7
-        },
-        {
-          "d": "11-27",
-          "c": 71.36
-        }
-      ]
-    },
-    {
-      "id": "7aea5e21dd667198",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T08:31:00+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "Fortune",
-      "type": "news",
-      "quote": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds",
-      "company": "Target",
-      "ticker": "TGT",
-      "price": 172.37,
-      "change": 0.09,
-      "direction": "flat",
-      "article_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaVUNOZUJVOTNOMG5SUlZub2JGWVVhX3ZORnRZT2dYZzgxSUxjMXN0eDA3OHhHWG5lVWxpeWJESUt3czd3RzloMmVfOGtJMzA3bnZ4SUp5OTBCSnJXZnU0NklQcnRUQ1dGaTJIUFdkcEpWMEt6c3FRZVo0ODdOMHBHcw?oc=5",
-      "image": null,
-      "headline": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds - Fortune",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 147.92
-        },
-        {
-          "d": "10-29",
-          "c": 150.76
-        },
-        {
-          "d": "10-30",
-          "c": 153.3
-        },
-        {
-          "d": "11-02",
-          "c": 157.27
-        },
-        {
-          "d": "11-03",
-          "c": 153.32
-        },
-        {
-          "d": "11-04",
-          "c": 161.96
-        },
-        {
-          "d": "11-05",
-          "c": 156.85
-        },
-        {
-          "d": "11-06",
-          "c": 157.3
-        },
-        {
-          "d": "11-09",
-          "c": 164.74
-        },
-        {
-          "d": "11-10",
-          "c": 161.78
-        },
-        {
-          "d": "11-11",
-          "c": 162.7
-        },
-        {
-          "d": "11-12",
-          "c": 160.9
-        },
-        {
-          "d": "11-13",
-          "c": 161.45
-        },
-        {
-          "d": "11-16",
-          "c": 160.32
-        },
-        {
-          "d": "11-17",
-          "c": 159.53
-        },
-        {
-          "d": "11-18",
-          "c": 165.93
-        },
-        {
-          "d": "11-19",
-          "c": 167.46
-        },
-        {
-          "d": "11-20",
-          "c": 165.83
-        },
-        {
-          "d": "11-23",
-          "c": 168.19
-        },
-        {
-          "d": "11-24",
-          "c": 176.06
-        },
-        {
-          "d": "11-25",
-          "c": 172.22
-        },
-        {
-          "d": "11-27",
-          "c": 172.37
-        }
-      ]
-    },
-    {
-      "id": "ad942c41d51cb298",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T08:31:00+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "Fortune",
-      "type": "news",
-      "quote": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds - Fortune",
-      "company": "Best Buy",
-      "ticker": "BBY",
-      "price": 104.2,
-      "change": 1.58,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMkFaVUNOZUJVOTNOMG5SUlZub2JGWVVhX3ZORnRZT2dYZzgxSUxjMXN0eDA3OHhHWG5lVWxpeWJESUt3czd3RzloMmVfOGtJMzA3bnZ4SUp5OTBCSnJXZnU0NklQcnRUQ1dGaTJIUFdkcEpWMEt6c3FRZVo0ODdOMHBHcw?oc=5",
-      "image": null,
-      "headline": "Shoppers helped pay Trump's tariffs. Now Target, Best Buy, and Kohl's are booking $387 million in refunds - Fortune",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 96.96
-        },
-        {
-          "d": "10-29",
-          "c": 100.39
-        },
-        {
-          "d": "10-30",
-          "c": 95.65
-        },
-        {
-          "d": "11-02",
-          "c": 96.14
-        },
-        {
-          "d": "11-03",
-          "c": 93.87
-        },
-        {
-          "d": "11-04",
-          "c": 101.36
-        },
-        {
-          "d": "11-05",
-          "c": 99.4
-        },
-        {
-          "d": "11-06",
-          "c": 99.63
-        },
-        {
-          "d": "11-09",
-          "c": 106.28
-        },
-        {
-          "d": "11-10",
-          "c": 104.1
-        },
-        {
-          "d": "11-11",
-          "c": 105.16
-        },
-        {
-          "d": "11-12",
-          "c": 103.41
-        },
-        {
-          "d": "11-13",
-          "c": 104.07
-        },
-        {
-          "d": "11-16",
-          "c": 103.35
-        },
-        {
-          "d": "11-17",
-          "c": 98.4
-        },
-        {
-          "d": "11-18",
-          "c": 100.31
-        },
-        {
-          "d": "11-19",
-          "c": 99.27
-        },
-        {
-          "d": "11-20",
-          "c": 97.95
-        },
-        {
-          "d": "11-23",
-          "c": 97.0
-        },
-        {
-          "d": "11-24",
-          "c": 99.62
-        },
-        {
-          "d": "11-25",
-          "c": 102.58
-        },
-        {
-          "d": "11-27",
-          "c": 104.2
         }
       ]
     }
