@@ -1,7 +1,215 @@
 {
-  "updated_at": "2026-12-18T02:59:34.725251+00:00",
+  "updated_at": "2026-12-18T09:11:32.222054+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "8c385a32f5a4e2a2",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T09:02:15+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Secretary Lutnick faced tough questions in Senate over Nvidia chips Senators zeroed in on Lutnick's oversight on export",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 137.77,
+      "change": 11.75,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/18/nx-s1-6084106/commerce-secretary-lutnick-faced-tough-questions-in-senate-over-nvidia-chips",
+      "image": null,
+      "headline": "Commerce Secretary Lutnick faced tough questions in Senate over Nvidia chips",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        }
+      ]
+    },
+    {
+      "id": "c7fa99327ce34fb9",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T05:37:05+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "\u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+      "type": "news",
+      "quote": "Howard Lutnick\u2019s defense before Congress regarding the Nvidia chip crisis - \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a Trump praises Commerce",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 137.77,
+      "change": 11.75,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX3dlbXI1V2h3VEJHSHlpVFgyVURNRUM5Rlh3VHk3R1YzWml6cEZtVjZHMkZ1MFFhekVDX2dwTTBZVjVGNXFlQmNxcktFRjI3WklucW1UZksxYkQ2T2RJc3liYmhCa2gwSFdPUGNmXzMwT0d0ek8wRk1EZ2M0amVIVkl6S1lwWWJaTERnUlNrLUlHUHcyOWdzbzJ4Z0FZRi0xOWNyQXBDS0J0MUVpZFlrTEc4azFXaTU3TEJoMGFMaXVVdTd6RWZBQmo5TU0wNU1ILVA1TmRQT1ZFeTZLNEtLUy11NzlOaWR5MHdYM3AzR0lzdFdNSW9Jc3NGdGd0QQ?oc=5",
+      "image": null,
+      "headline": "Trump praises Commerce Secretary Howard Lutnick\u2019s defense before Congress regarding the Nvidia chip crisis - \u0635\u0648\u062a \u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-18",
+          "c": 150.72
+        },
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        }
+      ]
+    },
     {
       "id": "e2d68176bd6820c4",
       "date": "Fri, 18 Dec 2026",
@@ -40319,222 +40527,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWEdlM3FlT09EY1cxTklwcFIxZG1WT01hcjNFbkZ5WlF0bXlWN0E2UlhrcHZ5ZmFYeGg2cEhleGswbzBFemQxbGZRVmY2cWV0clEtTDlqOWZ2QldnREFvUlJJeUdNRlo4QmxiaVZOUUJ6dldGcHo3Vzc1U2FteVE0ZzVGb2YtUkwwUXVaMkt3OGFvYm93QklnNkoxdGxreWhqM0NjSXNMeTN4S2NqV0ZwZ2hiTFTSAboBQVVfeXFMUDVQZXUtZklkM3FaOEk0Y0hJMHFwOTlBd1hCaUMyQkJjX3N4N01oWi1VZjFQOS1TcTZ5dzdwS3FaZzBKSXIwRWd3cWFNdHAyOHJFS0tzTG9udEZ0WUF1WHh1aVUxWVllLVJDWG5xUFJmeUVVY3dxNlljOGxGV3hlckZSa2tKNy1Nc2VLbDFWdzJqdkVOX044WG9QR3hpQ2RDM2dYcTN4cHFMNkpPejRlOWlSdzBZVGdmbU1R?oc=5",
       "image": null,
       "headline": "\u2018Playing with fire\u2019: Trump faces GOP backlash over Nvidia CEO\u2019s return - Al Jazeera",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "1ee3d6d04b6b1c76",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T12:26:02+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Floated the Idea of the U.S. Government Buying a Stake in Nvidia -- but It Wouldn't Fix the Company's Biggest Flaw - Yahoo",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 149.23,
-      "change": -0.05,
-      "direction": "flat",
-      "article_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjJrdzluTE9jeFp5SG85VDJrQ2xueG5IVndSck5kbWw5dXJvbkhQVldYYU16LUhlMVdoaGhWeGl0M2dwUE5MT2g4WElfT0RPSEEycUpjQV9FVm5KS2Vqek1rVjlCYmpIa05CaXh6Q3I5N2llYURZbFJucHNiNUtrSHRxR2VRUVZrei1hY2htb0hsTHY2WGY2S2taZFZzQkVYMUE?oc=5",
-      "image": null,
-      "headline": "President Donald Trump Just Floated the Idea of the U.S. Government Buying a Stake in Nvidia -- but It Wouldn't Fix the Company's Biggest Flaw - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 149.23
-        }
-      ]
-    },
-    {
-      "id": "5400b223f1931268",
-      "date": "Fri, 27 Nov 2026",
-      "ts": "2026-11-27T12:00:00+00:00",
-      "date_display": "Nov 27, 2026",
-      "source": "Cheddar",
-      "type": "news",
-      "quote": "Big Business This Week: Huanging Tough As CEO Back at Nvidia - Cheddar Big Business This Week: Huanging Tough As CEO",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUGIxellrd2pENFoyTEZnWlZaUXlCZUFpeWlscWw3VEM3YzlxRjZTQ0lYYWhPZU1pMjVoRm0zSnRvLVkxa0UyUGo0OWVDMEtBV2VyWm5OeWl0bkVvaldyaFRGLTN1cTd2QmhHazJkTWRvVWxGdzh2LVp3N0U5LWlLMTg5NXlKV1k3clF1YUktck1xSC1N?oc=5",
-      "image": null,
-      "headline": "Big Business This Week: Huanging Tough As CEO Back at Nvidia - Cheddar",
       "channel": "News",
       "series": [
         {
