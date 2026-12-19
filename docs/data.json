@@ -1,7 +1,215 @@
 {
-  "updated_at": "2026-12-19T02:56:59.658478+00:00",
+  "updated_at": "2026-12-19T08:47:14.389690+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "1984f7ebc695ac10",
+      "date": "Sat, 19 Dec 2026",
+      "ts": "2026-12-19T01:12:00+00:00",
+      "date_display": "Dec 19, 2026",
+      "source": "The Business Times",
+      "type": "news",
+      "quote": "Trump says Bessent, Lutnick 'straightened out' dispute over Nvidia chip export curbs on China - The Business Times Trump says",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 141.22,
+      "change": 2.5,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU2QtU2I0TmZZM0ZsZFB3NFJ1b1FMWUpDOFJZNVE0N182YmUxU0JWZk1faURLeEh1NzYzbTMwa3JtTWRpUkRBUzd5eXRZV2NERjM5RUFITkJyUVZDbklIbDB6TEFIQ2UwUlQ2NUhuZWl4WkJ4OFFLWHFjWXQ1MmItOElGTnQ3RDhfMkxrNWdnZGFOWkQwbTNWbWpEdkVINXJoakVxTHZRY3dBZUlWY25kbUpuUHZ1WVplOHJpY3UwODNjd1ZSMTZ4aWN2cm9FTUE?oc=5",
+      "image": null,
+      "headline": "Trump says Bessent, Lutnick 'straightened out' dispute over Nvidia chip export curbs on China - The Business Times",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        }
+      ]
+    },
+    {
+      "id": "9e5131948f8a692b",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T23:33:08+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "Unite.AI",
+      "type": "news",
+      "quote": "Booker Says NVIDIA\u2019s Account of Official Contacts Omits Trump - Unite.AI",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 141.22,
+      "change": 2.5,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMVFFNGxYZlpTSmJwaGUzaGtKRFNiYW0xTkRzTDd0eHVNeXRNbF9sMWh1djVIX0c4WEVQcXlNU2lPai16dThlQ2daalVXbno1R3B5WnYtSXh1TUhWbWYtXzBkMHppTE0tVURhWDVwYnh5R3RSSE4yc1B5MlkwcTI5Vjdrb1FEWDJReEE?oc=5",
+      "image": null,
+      "headline": "Booker Says NVIDIA\u2019s Account of Official Contacts Omits Trump - Unite.AI",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 145.75
+        },
+        {
+          "d": "11-20",
+          "c": 125.33
+        },
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        }
+      ]
+    },
     {
       "id": "a4f51dbe783f03d8",
       "date": "Fri, 18 Dec 2026",
@@ -107,6 +315,110 @@
       ]
     },
     {
+      "id": "a3c7ae7dc140cec6",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T23:03:37+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "IntraFish",
+      "type": "news",
+      "quote": "UPDATES: Walmart customers sue retailer over its $2.9B in tariff refunds -",
+      "company": "Walmart",
+      "ticker": "WMT",
+      "price": 121.78,
+      "change": 1.38,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHVMRWZtZTdVeVA1MEtyWHpnYkhsd01feDJ1WWV4bnN0bEhDTFcwclVBdE9wUmlwSkk3MnU1dW5jOC16YmlRNGNjMmJMbWl0Uks1Njk0bjllcXBGNDFEcnRIdkluYURsY3pBOWZhVHhjYzdVc25BNUVBRzNzbmZfQzN6SzJlX3pLQU5iaTk5UnhyOHNyVmZDZUZBWHFiNWFySzhjek5kNzF2SGdjMHMwWWxMdVg?oc=5",
+      "image": null,
+      "headline": "UPDATES: Walmart customers sue retailer over its $2.9B in tariff refunds - IntraFish",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 125.79
+        },
+        {
+          "d": "11-20",
+          "c": 127.7
+        },
+        {
+          "d": "11-23",
+          "c": 129.32
+        },
+        {
+          "d": "11-24",
+          "c": 132.05
+        },
+        {
+          "d": "11-25",
+          "c": 131.68
+        },
+        {
+          "d": "11-27",
+          "c": 132.87
+        },
+        {
+          "d": "11-30",
+          "c": 129.77
+        },
+        {
+          "d": "12-01",
+          "c": 127.1
+        },
+        {
+          "d": "12-02",
+          "c": 126.39
+        },
+        {
+          "d": "12-03",
+          "c": 125.79
+        },
+        {
+          "d": "12-04",
+          "c": 126.51
+        },
+        {
+          "d": "12-07",
+          "c": 125.47
+        },
+        {
+          "d": "12-08",
+          "c": 126.06
+        },
+        {
+          "d": "12-09",
+          "c": 125.97
+        },
+        {
+          "d": "12-10",
+          "c": 124.37
+        },
+        {
+          "d": "12-11",
+          "c": 124.17
+        },
+        {
+          "d": "12-14",
+          "c": 122.6
+        },
+        {
+          "d": "12-15",
+          "c": 120.36
+        },
+        {
+          "d": "12-16",
+          "c": 119.43
+        },
+        {
+          "d": "12-17",
+          "c": 120.12
+        },
+        {
+          "d": "12-18",
+          "c": 121.78
+        }
+      ]
+    },
+    {
       "id": "213c9ea5acd84f30",
       "date": "Fri, 18 Dec 2026",
       "ts": "2026-12-18T22:50:38+00:00",
@@ -207,6 +519,110 @@
         {
           "d": "12-18",
           "c": 141.22
+        }
+      ]
+    },
+    {
+      "id": "df2eae0f5907b8d0",
+      "date": "Fri, 18 Dec 2026",
+      "ts": "2026-12-18T18:07:21+00:00",
+      "date_display": "Dec 18, 2026",
+      "source": "www.techtimes.co.uk",
+      "type": "news",
+      "quote": "Retired Trader Joe's Worker Sees Trump Media Investment Plunge 88.5% as Company Plans to Sell Bitcoin",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 2.99,
+      "change": 4.18,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSklVTy03RTJ3Uk9OT1o0dkFuYl9nbDJxY2RkbUd5M0FvaW9ydmJiR2VPOVRmU1NTQk1iZlpucFVlOXBUTElOaDdBNHA3UHJnbWVvNGdXNUgwOWhnbFNrcWJ2elpoc1dCU3lTVU96bTUzLXlXNGlocnU5cEZnMXZYRkZIYVNDRHFDbGx2eGN0c1VRN0pPUXc?oc=5",
+      "image": null,
+      "headline": "Retired Trader Joe's Worker Sees Trump Media Investment Plunge 88.5% as Company Plans to Sell Bitcoin to Repay Debt - www.techtimes.co.uk",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
         }
       ]
     },
@@ -5556,6 +5972,110 @@
       ]
     },
     {
+      "id": "0450757f36570d46",
+      "date": "Wed, 16 Dec 2026",
+      "ts": "2026-12-16T21:00:00+00:00",
+      "date_display": "Dec 16, 2026",
+      "source": "eGamers.io",
+      "type": "news",
+      "quote": "Trump Media Shares Hit All-Time Low as Truth Social Owner Moves Toward",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 2.99,
+      "change": 4.18,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG5uOS13NTdiNkVZbER1a3R5U1lfaG5mbmNXODVuS2piWVJ0V3BPUllGQnY2ZGhMYV9RVDFVbGExYk95U0NZc18yNE5xUEFFTHphNFpiVWpiVWk2ZmI4YTM0Y09adlJNRVY3aUxBbFBCT1BMcFhWTGdQeEEzb2p3RUo3Yy1kWkoxRGR3UWRhUW5IOGlkOXBDd2xzZUxpVnRFblowN1ZwSnUwb2EwZFpCYg?oc=5",
+      "image": null,
+      "headline": "Trump Media Shares Hit All-Time Low as Truth Social Owner Moves Toward Fusion Energy Merger - eGamers.io",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        }
+      ]
+    },
+    {
       "id": "b8f92fccfd68b7bd",
       "date": "Wed, 16 Dec 2026",
       "ts": "2026-12-16T20:48:11+00:00",
@@ -7816,6 +8336,110 @@
         {
           "d": "12-16",
           "c": 3.04
+        }
+      ]
+    },
+    {
+      "id": "2b8a19a7e32e6fb9",
+      "date": "Tue, 15 Dec 2026",
+      "ts": "2026-12-15T18:45:00+00:00",
+      "date_display": "Dec 15, 2026",
+      "source": "AlterNet",
+      "type": "news",
+      "quote": "Trump\u2019s Truth Social company plunges to humiliating new low - AlterNet Trump\u2019s",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 2.99,
+      "change": 4.18,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0MTZEeVVZV0VQeEdMdEFvY2gyazY0bnNNMmxPdUpXNHZJcmRKN3h3MnA5bTZOR2lqbXB5TTlYc1o4M0kzTnk0b1lqdlVSOVRyenNDTEd5TTJsV1cySUthYjR5NWlLQQ?oc=5",
+      "image": null,
+      "headline": "Trump\u2019s Truth Social company plunges to humiliating new low - AlterNet",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-19",
+          "c": 4.09
+        },
+        {
+          "d": "11-20",
+          "c": 3.73
+        },
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
         }
       ]
     },
@@ -39786,654 +40410,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zcDFJLWRnRmRJQXFrRVFhOTFxYVZYUnBKa2ZHcmtraVA2RlplRWJpOHl2SHhMdDJ5aGM1Zm1xZVJDWmt4Ymx0c2tnYklvNmo2bFJ1ddIBZ0FVX3lxTE9HeUFjQ3VuTXFnSkZadzJ0V0Y4NHR6YzY0ZkhMSGNYN0t0a1o2UzZVTXJ4OFg0anhiUVZFZXFvLVh5WFZ1TEhHaVRiU2hhYTRvYi02dnFaMWc3N2lqM1F0dGtvQWs5ZlE?oc=5",
       "image": null,
       "headline": "'Fully lost his touch': Fox Business reporter delivers brutal 'impotency' verdict on Trump - Raw Story",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 56.35
-        },
-        {
-          "d": "10-29",
-          "c": 57.25
-        },
-        {
-          "d": "10-30",
-          "c": 56.2
-        },
-        {
-          "d": "11-02",
-          "c": 55.96
-        },
-        {
-          "d": "11-03",
-          "c": 59.63
-        },
-        {
-          "d": "11-04",
-          "c": 61.62
-        },
-        {
-          "d": "11-05",
-          "c": 59.99
-        },
-        {
-          "d": "11-06",
-          "c": 59.5
-        },
-        {
-          "d": "11-09",
-          "c": 60.51
-        },
-        {
-          "d": "11-10",
-          "c": 60.25
-        },
-        {
-          "d": "11-11",
-          "c": 60.63
-        },
-        {
-          "d": "11-12",
-          "c": 58.71
-        },
-        {
-          "d": "11-13",
-          "c": 61.11
-        },
-        {
-          "d": "11-16",
-          "c": 60.75
-        },
-        {
-          "d": "11-17",
-          "c": 59.71
-        },
-        {
-          "d": "11-18",
-          "c": 58.68
-        },
-        {
-          "d": "11-19",
-          "c": 56.98
-        },
-        {
-          "d": "11-20",
-          "c": 56.14
-        },
-        {
-          "d": "11-23",
-          "c": 57.33
-        },
-        {
-          "d": "11-24",
-          "c": 58.48
-        },
-        {
-          "d": "11-25",
-          "c": 57.99
-        },
-        {
-          "d": "11-27",
-          "c": 58.87
-        }
-      ]
-    },
-    {
-      "id": "a9c9acc42f7999da",
-      "date": "Sun, 29 Nov 2026",
-      "ts": "2026-11-29T13:06:18+00:00",
-      "date_display": "Nov 29, 2026",
-      "source": "NPR Politics",
-      "type": "news",
-      "quote": "chat: Is a new era of bipartisanship dawning in Congress? Nvidia's CEO Jensen Huang faces tough questions from lawmakers",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://www.npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-      "image": null,
-      "headline": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "45e1a48d5f003319",
-      "date": "Sun, 29 Nov 2026",
-      "ts": "2026-11-29T11:00:00+00:00",
-      "date_display": "Nov 29, 2026",
-      "source": "The Guardian",
-      "type": "news",
-      "quote": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGVmbGR1QkV3TDFqN3g2Ylp0REFkWWRldXFwZkszRkVIb2Zqb0duaXk0VWJEa0xXbHZUbV9nNUxIdWFLTldWNjZFWUxfWm8zWUMtTmRBRDJtWllCRzFBZExWUlkzeS1pTmxFc3lZdlFPdnpBSDBNZTBJdEJOcW9Kc0c5Ti1XNl95eGQ4SkJZSmFLeTBBSkNQUA?oc=5",
-      "image": null,
-      "headline": "Trump\u2019s Nvidia intervention shows disdain for voters\u2019 corruption concerns - The Guardian",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "538d868c82ffb8d3",
-      "date": "Sun, 29 Nov 2026",
-      "ts": "2026-11-29T08:10:00+00:00",
-      "date_display": "Nov 29, 2026",
-      "source": "TradingView",
-      "type": "news",
-      "quote": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX3JueDRnR18xNUlvRGhOaElpTFBIM21nMGNRZzBzTVdsTUlwR0gyX0NPUDNpSDhOVVFxbHZ2WWNiNmMycklpaHd0cTRVeE1iV3ZCZXdNaUxSRXRhb09YaGFraTl4NXB3TE5LLXB2XzJtUFpkUGNJWmdQNkw3X05oeXh5T2NNYmotcHgzeWRvOXhOSWJVVkptVGhGVTJ4bEh5UlJ2N3hhakNZMllZSnM4WEZpZmpHQUFETEhhejVFcXdLcTBWU1l2ZzBOS08zaWhkQXF1RlJqSHliZHJ2dC1ZaDRMRVA1UVZPYzZaZDRXQ3djSWRHMGp5eVdvSzhkZnBYWGRwVW81aFJLejg?oc=5",
-      "image": null,
-      "headline": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market - TradingView",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "021cefba22deafcd",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T22:11:23+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "Benzinga",
-      "type": "news",
-      "quote": "Trump's Net Worth at Risk as DJT Stock, TRUMP Memecoin, and WLFI Token Hit Record Lows -",
-      "company": "Djt",
-      "ticker": "DJT",
-      "price": 3.96,
-      "change": 8.49,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZS1ZR0czWjN4ODI5NldzZnVHeDU1NWFhTzZ1TzR1cnlwOEVZYnlGa0YxQVlXemY0T0ZubWFISGpTWnpLU3lYc3o3amZzYjR5R2hLUEJicHk0Qkw2T1FnU3o0ZHpFeTJJellVMHk4ZDdTR2hVekhXelZNbEY3WWI5NkNwY0RRdEtOa3Rfb1Rud1FTOXBuU2RmODNxbmVoVGp1UV9HZlpTYjZsbzlBVm9nZU85aWNoWHhTYVFFVTJPNHBsam5weWMw?oc=5",
-      "image": null,
-      "headline": "Trump's Net Worth at Risk as DJT Stock, TRUMP Memecoin, and WLFI Token Hit Record Lows - Benzinga",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 5.97
-        },
-        {
-          "d": "10-29",
-          "c": 5.78
-        },
-        {
-          "d": "10-30",
-          "c": 5.59
-        },
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        }
-      ]
-    },
-    {
-      "id": "d99035e101496cb3",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T20:16:00+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "Fortune",
-      "type": "news",
-      "quote": "faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom - Fortune Jensen Huang",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.49,
-      "change": 0.8,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkR1dnRpNGRiclh6WTBwclVsa1BvX1VyTk42UW5odE54dEk3RzVoeDZrT2dRZXBEZUFEOGNrMG9MU2dlRy1TN2lTekdhVTBjT0JKOE1IcWE3OHJQRjlzMUlZNXg1Z2plWHpIUEcxTXVFZmU5WHNsaHFfWjZRbDZXdjJsT2pUUQ?oc=5",
-      "image": null,
-      "headline": "Jensen Huang faces Congress after Trump 'made the deal' to restore him. Nvidia gave $25 million to his ballroom - Fortune",
-      "channel": "News",
-      "series": [
-        {
-          "d": "10-28",
-          "c": 215.38
-        },
-        {
-          "d": "10-29",
-          "c": 213.66
-        },
-        {
-          "d": "10-30",
-          "c": 204.64
-        },
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        }
-      ]
-    },
-    {
-      "id": "30355869ba1b3fe3",
-      "date": "Sat, 28 Nov 2026",
-      "ts": "2026-11-28T19:23:54+00:00",
-      "date_display": "Nov 28, 2026",
-      "source": "Fox News",
-      "type": "news",
-      "quote": "is willing to work with Trump to pass Medicare for all - Fox News Democratic Socialists leader says group is willing to",
-      "company": "Fox",
-      "ticker": "FOX",
-      "price": 58.87,
-      "change": 1.52,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUWNiOUdEaDN2N3podmdMaVlnSks2S1ROUUxBNHBXZFRsMktIWl9jSXUzRXJJVVlSZlFBLXRhUlVNeTAxdDhsdmJraEthZDFpUWszM3N3LVRLeDRPVzVzM1F5TU9SSmdQVDFvQWhKdldnVVpWdW9LTXpRY1NMb2lfLVhqNEtkRi1qNXZyYTMtRXoxSGRfLXdIUjJyY1FKODdhYVlZSE5uV2RKUdIBrwFBVV95cUxNczZxTk1BUDRXQ2JHQmUxTThlYi1IWFRGR1I1S0VVUmtWc2RrNTZMQWxwRkFlNE9fcUlRaFUtQ1Z2ZlBRMjFCa2tocXg1STBUYVdnWmhXQnUzVE96bVdBUnoxR09lZmN3Y0d2eEJCWDdudHVURTVTZG40Y3UzVXVETlpaSHZQc0tqTG9UUXYtZUdTWkpWM1I4bW5qaVRfODhMRTQyLUxNYS13bXZnSFY0?oc=5",
-      "image": null,
-      "headline": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all - Fox News",
       "channel": "News",
       "series": [
         {
