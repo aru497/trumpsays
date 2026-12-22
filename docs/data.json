@@ -1,7 +1,565 @@
 {
-  "updated_at": "2026-12-22T14:41:57.061427+00:00",
+  "updated_at": "2026-12-22T20:37:26.703187+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "a1de3d94527006bd",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T19:07:30+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "TIKR.com",
+      "type": "news",
+      "quote": "\u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford - TIKR.com Carney Says a Tariff Deal Is Near Despite",
+      "company": "Ford",
+      "ticker": "F",
+      "price": 12.56,
+      "change": 0.48,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzVfVlBZSmd4X3dIUmJsNVA3Q2g1ZmluSmdLalg3YndvVFlDZ2NBVXJtc0R6S25KTzhWR0M0MUFzbWJ1d3pGU1gxclN4S3BNWFNUOEF0N25rZmp2X1hkZjRRZTlBclpEU3gycnVNY2xTYmxwbFVPVU55cUxjdGJodmFQTUR6MVk4UEJpM01yQ2tNYWJCMHpjWkRBcTBtNjIzT29sbGRZSlhiZ2FrSTdzVGxQcjR2U0hqbDJLeVZXdi1XTmJqUnNhVDBGQQ?oc=5",
+      "image": null,
+      "headline": "Carney Says a Tariff Deal Is Near Despite Trump\u2019s \u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford - TIKR.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 11.65
+        },
+        {
+          "d": "11-24",
+          "c": 11.95
+        },
+        {
+          "d": "11-25",
+          "c": 12.17
+        },
+        {
+          "d": "11-27",
+          "c": 12.33
+        },
+        {
+          "d": "11-30",
+          "c": 12.31
+        },
+        {
+          "d": "12-01",
+          "c": 12.32
+        },
+        {
+          "d": "12-02",
+          "c": 11.47
+        },
+        {
+          "d": "12-03",
+          "c": 11.32
+        },
+        {
+          "d": "12-04",
+          "c": 11.98
+        },
+        {
+          "d": "12-07",
+          "c": 12.11
+        },
+        {
+          "d": "12-08",
+          "c": 11.79
+        },
+        {
+          "d": "12-09",
+          "c": 11.52
+        },
+        {
+          "d": "12-10",
+          "c": 11.41
+        },
+        {
+          "d": "12-11",
+          "c": 11.67
+        },
+        {
+          "d": "12-14",
+          "c": 11.58
+        },
+        {
+          "d": "12-15",
+          "c": 11.37
+        },
+        {
+          "d": "12-16",
+          "c": 11.43
+        },
+        {
+          "d": "12-17",
+          "c": 11.61
+        },
+        {
+          "d": "12-18",
+          "c": 11.86
+        },
+        {
+          "d": "12-21",
+          "c": 12.5
+        },
+        {
+          "d": "12-22",
+          "c": 12.56
+        }
+      ]
+    },
+    {
+      "id": "d1918c1ca51b3dff",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T19:07:30+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "TIKR.com",
+      "type": "news",
+      "quote": "Trump\u2019s \u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford - TIKR.com Carney Says a Tariff Deal Is Near",
+      "company": "Gm",
+      "ticker": "GM",
+      "price": 89.36,
+      "change": -2.26,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVzVfVlBZSmd4X3dIUmJsNVA3Q2g1ZmluSmdLalg3YndvVFlDZ2NBVXJtc0R6S25KTzhWR0M0MUFzbWJ1d3pGU1gxclN4S3BNWFNUOEF0N25rZmp2X1hkZjRRZTlBclpEU3gycnVNY2xTYmxwbFVPVU55cUxjdGJodmFQTUR6MVk4UEJpM01yQ2tNYWJCMHpjWkRBcTBtNjIzT29sbGRZSlhiZ2FrSTdzVGxQcjR2U0hqbDJLeVZXdi1XTmJqUnNhVDBGQQ?oc=5",
+      "image": null,
+      "headline": "Carney Says a Tariff Deal Is Near Despite Trump\u2019s \u201c$90 Billion a Year\u201d Complaint. That Would Spare GM and Ford - TIKR.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 81.46
+        },
+        {
+          "d": "11-24",
+          "c": 82.14
+        },
+        {
+          "d": "11-25",
+          "c": 83.8
+        },
+        {
+          "d": "11-27",
+          "c": 85.01
+        },
+        {
+          "d": "11-30",
+          "c": 84.24
+        },
+        {
+          "d": "12-01",
+          "c": 85.43
+        },
+        {
+          "d": "12-02",
+          "c": 81.68
+        },
+        {
+          "d": "12-03",
+          "c": 81.4
+        },
+        {
+          "d": "12-04",
+          "c": 84.39
+        },
+        {
+          "d": "12-07",
+          "c": 84.35
+        },
+        {
+          "d": "12-08",
+          "c": 83.71
+        },
+        {
+          "d": "12-09",
+          "c": 83.08
+        },
+        {
+          "d": "12-10",
+          "c": 81.73
+        },
+        {
+          "d": "12-11",
+          "c": 84.13
+        },
+        {
+          "d": "12-14",
+          "c": 83.2
+        },
+        {
+          "d": "12-15",
+          "c": 80.89
+        },
+        {
+          "d": "12-16",
+          "c": 82.55
+        },
+        {
+          "d": "12-17",
+          "c": 83.37
+        },
+        {
+          "d": "12-18",
+          "c": 85.1
+        },
+        {
+          "d": "12-21",
+          "c": 91.43
+        },
+        {
+          "d": "12-22",
+          "c": 89.36
+        }
+      ]
+    },
+    {
+      "id": "5f0b0c8328cd88f4",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T18:36:26+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race A federal appeals",
+      "company": "Block",
+      "ticker": "SQ",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/09/AP26268645101717-1024x683.jpg",
+      "headline": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+      "channel": "News",
+      "series": null
+    },
+    {
+      "id": "9978d16a208b9f3b",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T17:51:30+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "Yahoo Finance",
+      "type": "news",
+      "quote": "Nvidia stock extends losses as S&P cuts chip giant's credit",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 134.97,
+      "change": -4.57,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+      "image": null,
+      "headline": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        },
+        {
+          "d": "12-21",
+          "c": 141.44
+        },
+        {
+          "d": "12-22",
+          "c": 134.97
+        }
+      ]
+    },
+    {
+      "id": "2fc5ad0d604962ac",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T16:43:06+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "Futurism",
+      "type": "news",
+      "quote": "Truth Social Stock Crashing Precipitously After Merger With Fusion",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 2.42,
+      "change": -10.37,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2dndlJzcEpPQXRhaFZxdFhhTktMZDNRZlAyNU1IY1FXNWxzWGdkeDRNV3ZEc2g5ZU1ld2g5OW1Id2w0cUVzd2tKbDh2NGNFdV95UGZoMGFBcmhyVlNJd1JMVV90bm1ySmZvTFpwOEZpNmtWX0lRNm1WbHc5amwyRkE4Z3c4Rk9pV3J2MXlKcldHQ3BJbDB4ZWlEc3RjR00?oc=5",
+      "image": null,
+      "headline": "Truth Social Stock Crashing Precipitously After Merger With Fusion Energy Company - Futurism",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 3.88
+        },
+        {
+          "d": "11-24",
+          "c": 3.66
+        },
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        }
+      ]
+    },
+    {
+      "id": "59b71cd370b81877",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T15:48:40+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "are calling the transaction illegal and vowing to block it.",
+      "company": "Block",
+      "ticker": "SQ",
+      "price": null,
+      "change": null,
+      "direction": "flat",
+      "article_link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "image": null,
+      "headline": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "channel": "News",
+      "series": null
+    },
+    {
+      "id": "5f87385a92c614d7",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T14:29:00+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "The Independent",
+      "type": "news",
+      "quote": "Costco is passing Trump\u2019s tariff refunds to customers \u2014 here\u2019s",
+      "company": "Costco",
+      "ticker": "COST",
+      "price": 1048.23,
+      "change": 1.71,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG9ETFZnOHlYWXBTZFZaUmVoNmdGUHB5UkxEcm9PSHMxOGxSS3laQWZ0YTFDRWVaRF93ZzlHNTRmUUR6UjNiVUZUc3N6bUVjLXJQVEhQTUV2ekZXa3lQUUZ5QlBsNDZFTGcyQ2k3OF9yUnJwRlVBQmU1M0FfN1JfMm43NHdORjQ?oc=5",
+      "image": null,
+      "headline": "Costco is passing Trump\u2019s tariff refunds to customers \u2014 here\u2019s how and what to know - The Independent",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 1067.91
+        },
+        {
+          "d": "11-24",
+          "c": 1091.71
+        },
+        {
+          "d": "11-25",
+          "c": 1086.81
+        },
+        {
+          "d": "11-27",
+          "c": 1097.81
+        },
+        {
+          "d": "11-30",
+          "c": 1079.73
+        },
+        {
+          "d": "12-01",
+          "c": 1077.06
+        },
+        {
+          "d": "12-02",
+          "c": 1090.29
+        },
+        {
+          "d": "12-03",
+          "c": 1095.26
+        },
+        {
+          "d": "12-04",
+          "c": 1105.04
+        },
+        {
+          "d": "12-07",
+          "c": 1096.73
+        },
+        {
+          "d": "12-08",
+          "c": 1085.86
+        },
+        {
+          "d": "12-09",
+          "c": 1081.25
+        },
+        {
+          "d": "12-10",
+          "c": 1066.32
+        },
+        {
+          "d": "12-11",
+          "c": 1048.88
+        },
+        {
+          "d": "12-14",
+          "c": 1036.56
+        },
+        {
+          "d": "12-15",
+          "c": 1011.81
+        },
+        {
+          "d": "12-16",
+          "c": 1013.51
+        },
+        {
+          "d": "12-17",
+          "c": 1019.7
+        },
+        {
+          "d": "12-18",
+          "c": 1041.02
+        },
+        {
+          "d": "12-21",
+          "c": 1030.56
+        },
+        {
+          "d": "12-22",
+          "c": 1048.23
+        }
+      ]
+    },
     {
       "id": "54aa1d2e81fae7af",
       "date": "Tue, 22 Dec 2026",
@@ -39703,706 +40261,6 @@
         {
           "d": "11-30",
           "c": 4.1
-        }
-      ]
-    },
-    {
-      "id": "f9c3b87afddbc130",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T20:07:00+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "24/7 Wall St.",
-      "type": "news",
-      "quote": "Trump Media Slumped 28% in November. Can DJT Stock Get Back to $10 in",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.1,
-      "change": 3.54,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU5OdDZzVHUzd1ZReWVJNUh2STVoQWJmT2dwdk5ib05vbUdnQmMwdWJ0X0RINHZ2ZHNwdlBUN0VOdnBTbkxrX05GWmZGQUJPbzVSLUk1ZlNLZERVQzFXZUxrRXgzLWwwUW5MS0d5OFoxc3hIV1hVME96ZFE0bEFLdnhZOXcyLTRsNFZ5UjhWTmV1TjlJMTJ4eW9UTnN3Mmc1SVJkWjFkZjFMb3AxaWJZaTVpS2hpdw?oc=5",
-      "image": null,
-      "headline": "Trump Media Slumped 28% in November. Can DJT Stock Get Back to $10 in 2027? - 24/7 Wall St.",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        }
-      ]
-    },
-    {
-      "id": "04bf164495202b96",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T19:37:52+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Collapsing Trump Media living up to name - Yahoo Finance Collapsing Trump Media",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.1,
-      "change": 3.54,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLU9CMFZ3STV5ZDhPY0hLYTUtT1NJaUNyVlVnNmFlNmIzVUw4b1hvUUpqd3ZMdzZQZEQxQnV1TE5FcVUyYXdWbk1oY2I0TEU3bXhOeFNKR3NSQkczOXBLYzdKQmFBWnhHN1M4SnpsUklGVVlvUWZ3VVc3d0ZWWmN4Nmt4bTV2MVNqZnlvWlp6ZU9xQmxobGJJb0xjVlZEM2FCWHJrVA?oc=5",
-      "image": null,
-      "headline": "Collapsing Trump Media living up to name - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        }
-      ]
-    },
-    {
-      "id": "974f09ba5bcf008f",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T18:16:00+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "Fox Business",
-      "type": "news",
-      "quote": "billionaires and SpaceX are shaping the savings program - Fox Business Trump Accounts explained: How government,",
-      "company": "Fox",
-      "ticker": "FOX",
-      "price": 59.58,
-      "change": 1.21,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWI3S0ZFMjMzaUF5c2lsZXhNdndtdjczUC1qN2FjTkRHdlpuVFdFeFlQWkhVSFNuMFloLTZvNzR2ZU1vOVB0c2tPcU9sWWUyY1NnVUZHb2EyRU52d1dIdEpaZ1E5akQ1LW9BaHdnT1pPaFZHVW5kbFdKM3VZcEVMVW1BTlBBQVVzUm1PaTlaQk9QRHk2Q28zSXk1ZFB0UldqRHNaTGJ6VlgwSk1CU09URkV3bTZlRmdiNG9z0gHAAUFVX3lxTE9FVnpyWTJwSUxJOUdXdXNWSEQwd0RKWC1FQ2F6eU1fUDQ2eTZaYm5uS0NISV9sTmlxdGdVT1VVU2ZadmVnV3Q4Z05ESUZVTkxITXprOWVGaTQ2anBHdDRQT0NPem9HT3B3N2hZaVpMeF9JZTY4a3N6eHFhZVJNSFFIWE92TURXX1lHeE9YdENoMTZXemFKRmREaF82ZWZ2M3lSN0JzN2N6TkhHakVqVWxVY1dobFRFcWFOeExqNDJHMQ?oc=5",
-      "image": null,
-      "headline": "Trump Accounts explained: How government, billionaires and SpaceX are shaping the savings program - Fox Business",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 55.96
-        },
-        {
-          "d": "11-03",
-          "c": 59.63
-        },
-        {
-          "d": "11-04",
-          "c": 61.62
-        },
-        {
-          "d": "11-05",
-          "c": 59.99
-        },
-        {
-          "d": "11-06",
-          "c": 59.5
-        },
-        {
-          "d": "11-09",
-          "c": 60.51
-        },
-        {
-          "d": "11-10",
-          "c": 60.25
-        },
-        {
-          "d": "11-11",
-          "c": 60.63
-        },
-        {
-          "d": "11-12",
-          "c": 58.71
-        },
-        {
-          "d": "11-13",
-          "c": 61.11
-        },
-        {
-          "d": "11-16",
-          "c": 60.75
-        },
-        {
-          "d": "11-17",
-          "c": 59.71
-        },
-        {
-          "d": "11-18",
-          "c": 58.68
-        },
-        {
-          "d": "11-19",
-          "c": 56.98
-        },
-        {
-          "d": "11-20",
-          "c": 56.14
-        },
-        {
-          "d": "11-23",
-          "c": 57.33
-        },
-        {
-          "d": "11-24",
-          "c": 58.48
-        },
-        {
-          "d": "11-25",
-          "c": 57.99
-        },
-        {
-          "d": "11-27",
-          "c": 58.87
-        },
-        {
-          "d": "11-30",
-          "c": 59.58
-        }
-      ]
-    },
-    {
-      "id": "8595c9c7ba28e1e8",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T17:27:00+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "The Independent",
-      "type": "news",
-      "quote": "\u2018I\u2019m so embarrassed\u2019: Canadian pastor who bought up Trump Media shares has seen his investment vanish - The Independent",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.1,
-      "change": 3.54,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1FpN3pWZVB2VUlDbzVVVjFJekJTLUJUM05RbGxSeGsxb2M2VzVnYy1ZSklkYWNaUm9SUG1Ib2FFS2dTY3FCdUppcm50UFhmQ3BReUV3UnZKbk5aOXpEVlNqV3M2dWdQN3JxQlhsT0NQazBNRjVQcWVhZjlvZ0FmYThPRElnNjk1eWFiN3VXaVZFdmtIbHNWYVpBTkc3NGRjLVhQS3JhSU1odkRtM2ppTm1Oem80dw?oc=5",
-      "image": null,
-      "headline": "\u2018I\u2019m so embarrassed\u2019: Canadian pastor who bought up Trump Media shares has seen his investment vanish - The Independent",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        }
-      ]
-    },
-    {
-      "id": "9aac599aa5dac6b4",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T16:00:22+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism - The New York Times Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 152.55,
-      "change": 1.37,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "image": null,
-      "headline": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        }
-      ]
-    },
-    {
-      "id": "4c75c475ce26c6d1",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T16:00:22+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "The New York Times",
-      "type": "news",
-      "quote": "Family\u2019s Ties to Nvidia Draw Questions and Criticism - The New York Times Trump Family\u2019s Ties to Nvidia Draw Questions and",
-      "company": "New York Times",
-      "ticker": "NYT",
-      "price": 71.65,
-      "change": 0.25,
-      "direction": "flat",
-      "article_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
-      "image": null,
-      "headline": "Trump Family\u2019s Ties to Nvidia Draw Questions and Criticism - The New York Times",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 69.96
-        },
-        {
-          "d": "11-03",
-          "c": 67.12
-        },
-        {
-          "d": "11-04",
-          "c": 66.5
-        },
-        {
-          "d": "11-05",
-          "c": 65.57
-        },
-        {
-          "d": "11-06",
-          "c": 68.36
-        },
-        {
-          "d": "11-09",
-          "c": 72.17
-        },
-        {
-          "d": "11-10",
-          "c": 72.58
-        },
-        {
-          "d": "11-11",
-          "c": 72.7
-        },
-        {
-          "d": "11-12",
-          "c": 71.46
-        },
-        {
-          "d": "11-13",
-          "c": 72.81
-        },
-        {
-          "d": "11-16",
-          "c": 73.5
-        },
-        {
-          "d": "11-17",
-          "c": 73.82
-        },
-        {
-          "d": "11-18",
-          "c": 70.8
-        },
-        {
-          "d": "11-19",
-          "c": 69.04
-        },
-        {
-          "d": "11-20",
-          "c": 68.62
-        },
-        {
-          "d": "11-23",
-          "c": 68.32
-        },
-        {
-          "d": "11-24",
-          "c": 70.44
-        },
-        {
-          "d": "11-25",
-          "c": 71.7
-        },
-        {
-          "d": "11-27",
-          "c": 71.47
-        },
-        {
-          "d": "11-30",
-          "c": 71.65
-        }
-      ]
-    },
-    {
-      "id": "809514413b35cbfb",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T15:52:00+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "24/7 Wall St.",
-      "type": "news",
-      "quote": "Trump Says Nvidia Has 2 New Chips Coming That Will Make Blackwell Obsolete -",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 152.55,
-      "change": 1.37,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRlNjOU5FZjVEM090NnZ2MENfNkhBM0l0LUIxRUR1ZXo3anFoN08xMDBMVnNvSWxoNkVaU0tLVXFkeUlEbzJnUWg4dHBxRFN4aWhZWHMtUDMyRnJQTUNVQXRpQjdEYWU0R2V5aXRFVUpNQXZQcHVRVEZOdkRnZnpEX1ItNmJ6ZkcwenFNNllTWnJBN0dQR2pxVTBValk4UzkxR2MzcjRtTzI2LWpnY2taS0xUX0lyYTlBcHc?oc=5",
-      "image": null,
-      "headline": "Trump Says Nvidia Has 2 New Chips Coming That Will Make Blackwell Obsolete - 24/7 Wall St.",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
         }
       ]
     }
