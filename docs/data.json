@@ -1,7 +1,215 @@
 {
-  "updated_at": "2026-12-22T06:53:24.557870+00:00",
+  "updated_at": "2026-12-22T14:41:57.061427+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "54aa1d2e81fae7af",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T14:00:00+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "Fortune",
+      "type": "news",
+      "quote": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get",
+      "company": "Robinhood",
+      "ticker": "HOOD",
+      "price": 74.21,
+      "change": -1.12,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanp2UWd4R3JXN3hOaVU3UVR6bGhLbjZzNkNnc05qbktjbkxCcFJaMmdvZXh3dDBNRmRkaGNEekZ4cFY5NlFrQVJPX0tDc0VBMnNjeWRVd3pGbmxPM1RTVEZMZHZ3d24zLTVTeGhWdkMyUWxmWXZjRHlEaGk2RERhWnl1WDZWbUMzWjc5X0FmMDB6TnZM?oc=5",
+      "image": null,
+      "headline": "At Mar-a-Lago event, Robinhood CEO says the new American Dream is a Trump Account you get at birth - Fortune",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 67.37
+        },
+        {
+          "d": "11-24",
+          "c": 65.65
+        },
+        {
+          "d": "11-25",
+          "c": 65.78
+        },
+        {
+          "d": "11-27",
+          "c": 67.92
+        },
+        {
+          "d": "11-30",
+          "c": 69.31
+        },
+        {
+          "d": "12-01",
+          "c": 73.83
+        },
+        {
+          "d": "12-02",
+          "c": 75.42
+        },
+        {
+          "d": "12-03",
+          "c": 73.2
+        },
+        {
+          "d": "12-04",
+          "c": 69.06
+        },
+        {
+          "d": "12-07",
+          "c": 69.09
+        },
+        {
+          "d": "12-08",
+          "c": 69.38
+        },
+        {
+          "d": "12-09",
+          "c": 74.35
+        },
+        {
+          "d": "12-10",
+          "c": 69.2
+        },
+        {
+          "d": "12-11",
+          "c": 67.13
+        },
+        {
+          "d": "12-14",
+          "c": 66.95
+        },
+        {
+          "d": "12-15",
+          "c": 63.93
+        },
+        {
+          "d": "12-16",
+          "c": 64.6
+        },
+        {
+          "d": "12-17",
+          "c": 72.43
+        },
+        {
+          "d": "12-18",
+          "c": 73.14
+        },
+        {
+          "d": "12-21",
+          "c": 75.05
+        },
+        {
+          "d": "12-22",
+          "c": 74.21
+        }
+      ]
+    },
+    {
+      "id": "392905289bc5f0aa",
+      "date": "Tue, 22 Dec 2026",
+      "ts": "2026-12-22T04:12:00+00:00",
+      "date_display": "Dec 22, 2026",
+      "source": "Yahoo Finance",
+      "type": "news",
+      "quote": "Virginia \u201cWant Your Business, Now.\u201d Can Red States Keep Nvidia\u2019s Buyers Building? - Yahoo Finance Trump Says Alabama,",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 135.1,
+      "change": -4.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVJZVXlVU0lxNjZtdGJDcVI5aWQ5aGlSclRaV2EzRzhnTGlaeWUwVEZoWEhySmdTR2dMbjItQlhfRUIwUnNORFlPdDNxMHk0MkxMRTRRb0xyOVhZOUt5SFFuZXZqVXJxSVFMNzV5TzdOYTQ3RGZzdnBRQzRQanJZdXVqa0dvNTc5THIxQ2hidW1TMTJ0SDNoeTVvTHBMdw?oc=5",
+      "image": null,
+      "headline": "Trump Says Alabama, Louisiana and West Virginia \u201cWant Your Business, Now.\u201d Can Red States Keep Nvidia\u2019s Buyers Building? - Yahoo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-23",
+          "c": 164.79
+        },
+        {
+          "d": "11-24",
+          "c": 155.13
+        },
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        },
+        {
+          "d": "12-21",
+          "c": 141.44
+        },
+        {
+          "d": "12-22",
+          "c": 135.1
+        }
+      ]
+    },
     {
       "id": "cdf825bbb96c6d4b",
       "date": "Mon, 21 Dec 2026",
@@ -40195,206 +40403,6 @@
         {
           "d": "11-30",
           "c": 152.55
-        }
-      ]
-    },
-    {
-      "id": "8927d820c1aeb661",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T15:18:38+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "The New Republic",
-      "type": "news",
-      "quote": "Entire Trump Family\u2019s Web of Ties to Nvidia Exposed - The New Republic Entire Trump Family\u2019s Web of",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 152.55,
-      "change": 1.37,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcmk1LTJTWThLREJtbVp2X0lrTlBDRU02VXZOanN0VGNlLU95SENha09pVHhodUgwLU9KYkxZb05weW5USmlOSFByUlBEelJYZmU1VU1ZMUgyaUN1SHNZc1JVbW9kYmY1X3VlUXN5eUY0OUNvbEZvcEFqeGZlcFhNLQ?oc=5",
-      "image": null,
-      "headline": "Entire Trump Family\u2019s Web of Ties to Nvidia Exposed - The New Republic",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        }
-      ]
-    },
-    {
-      "id": "a91b89ad7448a1a0",
-      "date": "Mon, 30 Nov 2026",
-      "ts": "2026-11-30T14:27:29+00:00",
-      "date_display": "Nov 30, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Michael Dell wants parents to claim their children's Trump account",
-      "company": "Dell",
-      "ticker": "DELL",
-      "price": 328.4,
-      "change": 3.61,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGpPUk1WRXpuVTZ3VFRGRklGa04wZHRGdE9Ud2pyMzFOTUljTWZwRUNRaE42cTBNeFU2aEtiRkFabnYzS3J4RGh6Q2I3bTJyYWczcU90OFdqSkVBM0M0eFZSNmZoR2o2eURLd21VNldxVzJfX1I2dF96V245Wjh6aXF2aHd0dTE2RkUwS1JUcGt5dFM1cThZUEJaZDdLbW9ITUw0YWxMUkMtMWFLUWI4MGRSWEludUhrUFBXczRESHRIYkRZd3Y5Z3BXRjFuXzE2UGE4Mmpn?oc=5",
-      "image": null,
-      "headline": "Michael Dell wants parents to claim their children's Trump account money \u2014 90% haven't - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 392.78
-        },
-        {
-          "d": "11-03",
-          "c": 408.4
-        },
-        {
-          "d": "11-04",
-          "c": 372.36
-        },
-        {
-          "d": "11-05",
-          "c": 316.91
-        },
-        {
-          "d": "11-06",
-          "c": 328.53
-        },
-        {
-          "d": "11-09",
-          "c": 346.31
-        },
-        {
-          "d": "11-10",
-          "c": 334.38
-        },
-        {
-          "d": "11-11",
-          "c": 373.68
-        },
-        {
-          "d": "11-12",
-          "c": 371.17
-        },
-        {
-          "d": "11-13",
-          "c": 344.53
-        },
-        {
-          "d": "11-16",
-          "c": 320.55
-        },
-        {
-          "d": "11-17",
-          "c": 322.79
-        },
-        {
-          "d": "11-18",
-          "c": 313.11
-        },
-        {
-          "d": "11-19",
-          "c": 312.54
-        },
-        {
-          "d": "11-20",
-          "c": 278.02
-        },
-        {
-          "d": "11-23",
-          "c": 334.91
-        },
-        {
-          "d": "11-24",
-          "c": 295.28
-        },
-        {
-          "d": "11-25",
-          "c": 297.06
-        },
-        {
-          "d": "11-27",
-          "c": 316.96
-        },
-        {
-          "d": "11-30",
-          "c": 328.4
         }
       ]
     }
