@@ -1,7 +1,107 @@
 {
-  "updated_at": "2026-12-28T10:08:02.859538+00:00",
+  "updated_at": "2026-12-28T20:57:03.393657+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "cafd04d30c54d5a8",
+      "date": "Mon, 28 Dec 2026",
+      "ts": "2026-12-28T11:48:20+00:00",
+      "date_display": "Dec 28, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips Singapore brings criminal charges against",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 142.04,
+      "change": 0.15,
+      "direction": "flat",
+      "article_link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "image": null,
+      "headline": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        },
+        {
+          "d": "12-21",
+          "c": 141.44
+        },
+        {
+          "d": "12-22",
+          "c": 134.93
+        },
+        {
+          "d": "12-23",
+          "c": 140.81
+        },
+        {
+          "d": "12-24",
+          "c": 141.83
+        },
+        {
+          "d": "12-28",
+          "c": 142.04
+        }
+      ]
+    },
     {
       "id": "01b74e8e8fe3ac67",
       "date": "Mon, 28 Dec 2026",
@@ -39752,6 +39852,106 @@
       ]
     },
     {
+      "id": "b2b778784396904e",
+      "date": "Wed, 02 Dec 2026",
+      "ts": "2026-12-02T08:00:00+00:00",
+      "date_display": "Dec 02, 2026",
+      "source": "CoinDesk",
+      "type": "news",
+      "quote": "Trump Media borrows $450 million against its bitcoin to pay off debt",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.88,
+      "change": -9.18,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
+      "image": null,
+      "headline": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC - CoinDesk",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        }
+      ]
+    },
+    {
       "id": "11dde7b860f4a53f",
       "date": "Wed, 02 Dec 2026",
       "ts": "2026-12-02T06:50:54+00:00",
@@ -39871,218 +40071,6 @@
       "article_link": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
       "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/nvidia2-1024x683.jpg",
       "headline": "Huang tells Congress he didn't believe affair partner was Chinese spy",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        },
-        {
-          "d": "12-01",
-          "c": 156.67
-        }
-      ]
-    },
-    {
-      "id": "4923ce9a1f55573e",
-      "date": "Tue, 01 Dec 2026",
-      "ts": "2026-12-01T23:55:57+00:00",
-      "date_display": "Dec 01, 2026",
-      "source": "PBS NewsHour",
-      "type": "news",
-      "quote": "Nvidia chief Huang tells Congress he didn't know Alice Huang was",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/nvidia2-1024x683.jpg",
-      "headline": "Nvidia chief Huang tells Congress he didn't know Alice Huang was a spy",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "3ee44c565b881ee8",
-      "date": "Tue, 01 Dec 2026",
-      "ts": "2026-12-01T23:29:09+00:00",
-      "date_display": "Dec 01, 2026",
-      "source": "Deseret News",
-      "type": "news",
-      "quote": "Trump says Congress should let Nvidia\u2019s Jensen Huang \u2018get back to business\u2019 - Deseret News Trump",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change": 2.7,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUxHNzhoTGFNLVYzaXhDeTVyaTd5Yl9TbGREZVcxdk9DNHpndDdMOUpLeFMycUJYQnNWYlYwZE1YeGhkODZ4c1ZyLWtlMlJkR2VSc3pHa3RGYTN1TFNOWVhRbGJsOTNpTmJyUGIwczlBRF9ka0hHLWpXVkx1bU5GZWZCQUc1Zk1oN013VDAzT0w1T1AxNFdVamhzdHhLUEVDSjF4YS1jUUhjcUw3YjVV?oc=5",
-      "image": null,
-      "headline": "Trump says Congress should let Nvidia\u2019s Jensen Huang \u2018get back to business\u2019 - Deseret News",
       "channel": "News",
       "series": [
         {
