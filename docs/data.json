@@ -1,7 +1,319 @@
 {
-  "updated_at": "2026-12-28T02:29:33.703166+00:00",
+  "updated_at": "2026-12-28T10:08:02.859538+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "01b74e8e8fe3ac67",
+      "date": "Mon, 28 Dec 2026",
+      "ts": "2026-12-28T09:45:13+00:00",
+      "date_display": "Dec 28, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "SNAP and Medicaid changes could affect millions. What can the",
+      "company": "Snap",
+      "ticker": "SNAP",
+      "price": 5.85,
+      "change": 0.52,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
+      "image": null,
+      "headline": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-25",
+          "c": 5.04
+        },
+        {
+          "d": "11-27",
+          "c": 5.19
+        },
+        {
+          "d": "11-30",
+          "c": 5.35
+        },
+        {
+          "d": "12-01",
+          "c": 5.94
+        },
+        {
+          "d": "12-02",
+          "c": 5.8
+        },
+        {
+          "d": "12-03",
+          "c": 5.61
+        },
+        {
+          "d": "12-04",
+          "c": 5.37
+        },
+        {
+          "d": "12-07",
+          "c": 5.32
+        },
+        {
+          "d": "12-08",
+          "c": 5.31
+        },
+        {
+          "d": "12-09",
+          "c": 5.33
+        },
+        {
+          "d": "12-10",
+          "c": 5.24
+        },
+        {
+          "d": "12-11",
+          "c": 5.41
+        },
+        {
+          "d": "12-14",
+          "c": 5.37
+        },
+        {
+          "d": "12-15",
+          "c": 5.27
+        },
+        {
+          "d": "12-16",
+          "c": 5.31
+        },
+        {
+          "d": "12-17",
+          "c": 5.58
+        },
+        {
+          "d": "12-18",
+          "c": 5.56
+        },
+        {
+          "d": "12-21",
+          "c": 5.81
+        },
+        {
+          "d": "12-22",
+          "c": 5.88
+        },
+        {
+          "d": "12-23",
+          "c": 5.82
+        },
+        {
+          "d": "12-24",
+          "c": 5.85
+        }
+      ]
+    },
+    {
+      "id": "c65b8e0da86fc0ca",
+      "date": "Mon, 28 Dec 2026",
+      "ts": "2026-12-28T06:55:00+00:00",
+      "date_display": "Dec 28, 2026",
+      "source": "The Independent",
+      "type": "news",
+      "quote": "Trump declares Taiwan part of China in Truth Social post - The Independent Trump declares Taiwan part of China",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 2.07,
+      "change": -2.36,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU1dHaWxjN0NZTnFKTzlDQng1aU1VeWFOaExaZnlDQ0UyVUIzdzY3UDdIZGRJLXNDQllGLWJmZURPNGRtRk1aTnZ1b3Fmamd1bUNPMlQxVkE5em1zcEJoYVRYS0xmdmZBaTR3b0dqMmRmaHRTUGd1VDFTS01TbGk5bzFZSFVHN0M4a3FsMkRHdFF1MDZRSmh3TXVJNW9RbC1RUkZYXw?oc=5",
+      "image": null,
+      "headline": "Trump declares Taiwan part of China in Truth Social post - The Independent",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-25",
+          "c": 3.65
+        },
+        {
+          "d": "11-27",
+          "c": 3.96
+        },
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        }
+      ]
+    },
+    {
+      "id": "6facc5441aa37075",
+      "date": "Mon, 28 Dec 2026",
+      "ts": "2026-12-28T06:31:56+00:00",
+      "date_display": "Dec 28, 2026",
+      "source": "NPR Politics",
+      "type": "news",
+      "quote": "charges Megaspeed over alleged illegal transfers of Nvidia AI chips Megaspeed International, which is at the center",
+      "company": "Nvidia",
+      "ticker": "NVDA",
+      "price": 141.83,
+      "change": 0.72,
+      "direction": "up",
+      "article_link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "image": null,
+      "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-25",
+          "c": 149.06
+        },
+        {
+          "d": "11-27",
+          "c": 150.25
+        },
+        {
+          "d": "11-30",
+          "c": 152.31
+        },
+        {
+          "d": "12-01",
+          "c": 156.42
+        },
+        {
+          "d": "12-02",
+          "c": 151.72
+        },
+        {
+          "d": "12-03",
+          "c": 150.57
+        },
+        {
+          "d": "12-04",
+          "c": 138.81
+        },
+        {
+          "d": "12-07",
+          "c": 130.87
+        },
+        {
+          "d": "12-08",
+          "c": 129.86
+        },
+        {
+          "d": "12-09",
+          "c": 132.82
+        },
+        {
+          "d": "12-10",
+          "c": 125.57
+        },
+        {
+          "d": "12-11",
+          "c": 127.53
+        },
+        {
+          "d": "12-14",
+          "c": 123.62
+        },
+        {
+          "d": "12-15",
+          "c": 119.22
+        },
+        {
+          "d": "12-16",
+          "c": 123.28
+        },
+        {
+          "d": "12-17",
+          "c": 137.77
+        },
+        {
+          "d": "12-18",
+          "c": 141.22
+        },
+        {
+          "d": "12-21",
+          "c": 141.44
+        },
+        {
+          "d": "12-22",
+          "c": 134.93
+        },
+        {
+          "d": "12-23",
+          "c": 140.81
+        },
+        {
+          "d": "12-24",
+          "c": 141.83
+        }
+      ]
+    },
     {
       "id": "b73c13a2c1fc9136",
       "date": "Sun, 27 Dec 2026",
@@ -39771,318 +40083,6 @@
       "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWUxHNzhoTGFNLVYzaXhDeTVyaTd5Yl9TbGREZVcxdk9DNHpndDdMOUpLeFMycUJYQnNWYlYwZE1YeGhkODZ4c1ZyLWtlMlJkR2VSc3pHa3RGYTN1TFNOWVhRbGJsOTNpTmJyUGIwczlBRF9ka0hHLWpXVkx1bU5GZWZCQUc1Zk1oN013VDAzT0w1T1AxNFdVamhzdHhLUEVDSjF4YS1jUUhjcUw3YjVV?oc=5",
       "image": null,
       "headline": "Trump says Congress should let Nvidia\u2019s Jensen Huang \u2018get back to business\u2019 - Deseret News",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        },
-        {
-          "d": "12-01",
-          "c": 156.67
-        }
-      ]
-    },
-    {
-      "id": "37b60ffc6fb2c095",
-      "date": "Tue, 01 Dec 2026",
-      "ts": "2026-12-01T21:49:49+00:00",
-      "date_display": "Dec 01, 2026",
-      "source": "CBS News",
-      "type": "news",
-      "quote": "Trump administration owns stakes in 41 private businesses. Nvidia could be the next. - CBS News The Trump administration",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change": 2.7,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWThxclI0NzNmTjd3YUZrZVZEcjd6WkpUNTZXZUhsckphT3pEMnlmSnRyRWNBeW1VU1lVd25aNkdxNVZOaE1EdmRMaXpTTk84Rk9YeFc5b2ZGS0JUbWlqNkNfaERVNjFDTVJnM2RCMDBaTExBcFlMSVZvdlYweUhSTnVwd2VYRzlhNkdKVk13?oc=5",
-      "image": null,
-      "headline": "The Trump administration owns stakes in 41 private businesses. Nvidia could be the next. - CBS News",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        },
-        {
-          "d": "12-01",
-          "c": 156.67
-        }
-      ]
-    },
-    {
-      "id": "f7a8737fc18539de",
-      "date": "Tue, 01 Dec 2026",
-      "ts": "2026-12-01T21:38:40+00:00",
-      "date_display": "Dec 01, 2026",
-      "source": "\u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
-      "type": "news",
-      "quote": "Trump Media Uses $450M Bitcoin-Backed Financing to Repay $883.5M Debt",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.72,
-      "change": 15.12,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNHZpTTV3c0hyeG1JeUtWY0NyT25HTDNwb0RzVklJRDlRUi0yT0QzNk04ckVYd1lFMVdXZ212ZXRwV3hwdGVqaElZTGpHOUdxTjh2NDFyTldNTnZxcUdZQVFrRTE3czFUSmFEb2k4YTZIdnVxUTdYN1JBdFZqaEp6LUtoMFhMX3hBRmNENFNodHpVc19hNTgzMUFXakNub0Fud2daN2RqbFhoLUZhU2JR?oc=5",
-      "image": null,
-      "headline": "Trump Media Uses $450M Bitcoin-Backed Financing to Repay $883.5M Debt - \u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 5.66
-        },
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        }
-      ]
-    },
-    {
-      "id": "e2b87ecd47dc12ab",
-      "date": "Tue, 01 Dec 2026",
-      "ts": "2026-12-01T19:20:54+00:00",
-      "date_display": "Dec 01, 2026",
-      "source": "Reuters",
-      "type": "news",
-      "quote": "Trump says Nvidia CEO's statement sounds 'truthful' - Reuters Trump says",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change": 2.7,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yTHJBUFpNRm9pYVBfdWlPejVmR0lFUEIwVEpUSTByblR0bVZpaUpVRFpyQmdJSDRWd1dCMkdBSDFDaHJEN20tS09ISVB4LUgzVVNZYjZNYnFDQ25qRGg2NUhXeUVnVGc?oc=5",
-      "image": null,
-      "headline": "Trump says Nvidia CEO's statement sounds 'truthful' - Reuters",
       "channel": "News",
       "series": [
         {
