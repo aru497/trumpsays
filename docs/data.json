@@ -1,7 +1,423 @@
 {
-  "updated_at": "2026-12-29T11:23:56.122832+00:00",
+  "updated_at": "2026-12-29T18:58:08.396916+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "744f906264c82ff1",
+      "date": "Tue, 29 Dec 2026",
+      "ts": "2026-12-29T18:53:00+00:00",
+      "date_display": "Dec 29, 2026",
+      "source": "24/7 Wall St.",
+      "type": "news",
+      "quote": "Donald Trump Owns 42% of Trump Media. Today It's Falling 4% to a Record Low as Investors",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.79,
+      "change": -4.79,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ1NPYzBUaWNpbGF6ZTNIYWRxbVNpcW0weVFCbTBGd2hvUkpnVUttcWxlNktkQ3Jzd2VFQVhBb1NqZG55RmtwQW1kejYtVTZDMXhtS050MHpMejdYMUk0dWNxbWE3S044NkpRN3dWX2VhdGM5blRCa0oyRDJtcGw2eVRPWDdmWF9uM3pKSDdLcENWYXd4RmpSbFlva0xSaUsydFk0V0JGVmdraUJHRjBGTlpWRm1RcGhiUVphNEFRTHdiczlFUXl0dldsZGREX05jMk5iWnpZRjk1dkJHN0VPWm1SczF1akZtZ0RNQlF5Q0w3alFjckE?oc=5",
+      "image": null,
+      "headline": "Donald Trump Owns 42% of Trump Media. Today It's Falling 4% to a Record Low as Investors Question Its Nuclear Fusion Merger - 24/7 Wall St.",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.79
+        }
+      ]
+    },
+    {
+      "id": "194eeeccd49c9a79",
+      "date": "Tue, 29 Dec 2026",
+      "ts": "2026-12-29T13:32:21+00:00",
+      "date_display": "Dec 29, 2026",
+      "source": "Futurism",
+      "type": "news",
+      "quote": "Truth Social Appears to Be Running out of Cash - Futurism Truth Social",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.79,
+      "change": -4.79,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBQ3VPVFp1ZGJLVEtuVmttRW1RZ3hDb1M0MDQwczlRZlN2c0g1bmJIWExIYXE0Z1VzdEdLVk9oQlZBLW0tOHFhMTdqRjFwOGl0WUp6OEtEQktOWXJObS1qUk8xdHNGeThoWG9kcmZFc3RnbWhDaW5r?oc=5",
+      "image": null,
+      "headline": "Truth Social Appears to Be Running out of Cash - Futurism",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.79
+        }
+      ]
+    },
+    {
+      "id": "9a876e631fe55b98",
+      "date": "Tue, 29 Dec 2026",
+      "ts": "2026-12-29T13:30:19+00:00",
+      "date_display": "Dec 29, 2026",
+      "source": "Invezz",
+      "type": "news",
+      "quote": "DJT stock analysis: Will Trump Media crash further or rebound as risks rise? - Invezz DJT stock",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.79,
+      "change": -4.79,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWHJlUEtKTFk5bEs5VWNYbE9VbE5TMU10dklCY2hvbnZHSFliRGVMVUFMVG5kRjA5YU9BLW9NcmMyQWsta1FNSXhMTkktaDNXT1hLVFF3ckdqWDdZWjc1REFpUk5Wa2NiQTVpM3RmamtoNFY0Z1Nrd1Fjc0RLYk5SOWN1VDB4a2tfS3ZzM040T3l6VHhCTUkySnVCYnREZ2xfaW1wVk5ydkk0by12X2lyWG5GOA?oc=5",
+      "image": null,
+      "headline": "DJT stock analysis: Will Trump Media crash further or rebound as risks rise? - Invezz",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.79
+        }
+      ]
+    },
+    {
+      "id": "6ba20f316472cb12",
+      "date": "Tue, 29 Dec 2026",
+      "ts": "2026-12-29T12:15:00+00:00",
+      "date_display": "Dec 29, 2026",
+      "source": "FinanceFeeds",
+      "type": "news",
+      "quote": "DJT Stock Closes at $1.88, Down 38% Since TAE Merger -",
+      "company": "Djt",
+      "ticker": "DJT",
+      "price": 1.79,
+      "change": -4.79,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYmJHUWs3OFNnTnZ1cHgwMkRqSEt2elFsdUtYZkdTQ3hFN2MzMjBETUctY2pIU3FIUExXRjJLMTk2VFNrTUQ2LXh6Y2ZxNk1iQUQ0NmN6aDlhVUpVM2lkTEwzbnVPQjg5amxpLUJaSHRwUm9IREQwUW96SUNnLXdlUGZFRmttMnFLQTFtQ3V4R3FmZkR4ZE9oSzhDSWVkYnlR?oc=5",
+      "image": null,
+      "headline": "DJT Stock Closes at $1.88, Down 38% Since TAE Merger - FinanceFeeds",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.79
+        }
+      ]
+    },
     {
       "id": "27d2701ea644f959",
       "date": "Mon, 28 Dec 2026",
@@ -99,6 +515,110 @@
         {
           "d": "12-28",
           "c": 729.11
+        }
+      ]
+    },
+    {
+      "id": "80badee77b9e9c3c",
+      "date": "Mon, 28 Dec 2026",
+      "ts": "2026-12-28T17:02:08+00:00",
+      "date_display": "Dec 28, 2026",
+      "source": "Barchart.com",
+      "type": "news",
+      "quote": "How to Play Trump Media Stock as DJT Continues to Crash Despite Bitcoin\u2019s Recovery",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.79,
+      "change": -4.79,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbjhlanh0MFFDVXJyalZGSXI5LUlnR3lObURoejE1aDA1d01sdG43b2F6Sy1meGE5X2tFY3hrNUlrcDZ0SDdyTDNGaGFrQVpBd0ZKRkx6cFFoQnZtX2cwN0hGWXF3Y3VoRWNCVXlsSlJxYzJrMHdfTkNYRzNkaUJRLWR1dlEtanpaOTRWT1R3Q2lNWjdRWEtrV0J5U0JwMmdDV1hfRVFMbllwd2JzTXBrY1N5aDg5OWRORnpQRGVqVFBnMFk?oc=5",
+      "image": null,
+      "headline": "How to Play Trump Media Stock as DJT Continues to Crash Despite Bitcoin\u2019s Recovery - Barchart.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.79
         }
       ]
     },
@@ -39632,522 +40152,6 @@
         {
           "d": "12-04",
           "c": 72.95
-        }
-      ]
-    },
-    {
-      "id": "5915a7465e3c499a",
-      "date": "Wed, 02 Dec 2026",
-      "ts": "2026-12-02T10:00:00+00:00",
-      "date_display": "Dec 02, 2026",
-      "source": "NPR Politics",
-      "type": "news",
-      "quote": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate Since his first term,",
-      "company": "Snap",
-      "ticker": "SNAP",
-      "price": 5.94,
-      "change": 11.03,
-      "direction": "up",
-      "article_link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
-      "image": null,
-      "headline": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 5.45
-        },
-        {
-          "d": "11-03",
-          "c": 5.59
-        },
-        {
-          "d": "11-04",
-          "c": 5.92
-        },
-        {
-          "d": "11-05",
-          "c": 5.09
-        },
-        {
-          "d": "11-06",
-          "c": 4.96
-        },
-        {
-          "d": "11-09",
-          "c": 5.05
-        },
-        {
-          "d": "11-10",
-          "c": 5.0
-        },
-        {
-          "d": "11-11",
-          "c": 5.34
-        },
-        {
-          "d": "11-12",
-          "c": 5.22
-        },
-        {
-          "d": "11-13",
-          "c": 5.26
-        },
-        {
-          "d": "11-16",
-          "c": 5.09
-        },
-        {
-          "d": "11-17",
-          "c": 5.5
-        },
-        {
-          "d": "11-18",
-          "c": 5.44
-        },
-        {
-          "d": "11-19",
-          "c": 5.12
-        },
-        {
-          "d": "11-20",
-          "c": 4.55
-        },
-        {
-          "d": "11-23",
-          "c": 4.92
-        },
-        {
-          "d": "11-24",
-          "c": 4.89
-        },
-        {
-          "d": "11-25",
-          "c": 5.04
-        },
-        {
-          "d": "11-27",
-          "c": 5.19
-        },
-        {
-          "d": "11-30",
-          "c": 5.35
-        },
-        {
-          "d": "12-01",
-          "c": 5.94
-        }
-      ]
-    },
-    {
-      "id": "754169961a87711d",
-      "date": "Wed, 02 Dec 2026",
-      "ts": "2026-12-02T09:45:08+00:00",
-      "date_display": "Dec 02, 2026",
-      "source": "MoneyWise.com",
-      "type": "news",
-      "quote": "Trump Jr.'s firm shares 5 AI bets with Nvidia - MoneyWise.com Trump Jr.'s firm shares 5 AI bets with",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 156.67,
-      "change": 2.7,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONTJsU1NnNGp4amlOclVtQ3VTb2RjOVlZczZTVjhnVGNmVXFvdE4wa0ZENHJwU294MGt0NnhScGY3R2ZTVFVmZUV0aHNQbkxNcXlmbmVwdnJhUTBWZEQ1Y3BmeGdHWHFaVkVmUEhZemg1bjlNOElsQTZKcXY4LVNpTktJRE5nSm1Mc2c?oc=5",
-      "image": null,
-      "headline": "Trump Jr.'s firm shares 5 AI bets with Nvidia - MoneyWise.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-02",
-          "c": 202.06
-        },
-        {
-          "d": "11-03",
-          "c": 206.69
-        },
-        {
-          "d": "11-04",
-          "c": 200.13
-        },
-        {
-          "d": "11-05",
-          "c": 181.6
-        },
-        {
-          "d": "11-06",
-          "c": 186.64
-        },
-        {
-          "d": "11-09",
-          "c": 178.67
-        },
-        {
-          "d": "11-10",
-          "c": 168.89
-        },
-        {
-          "d": "11-11",
-          "c": 173.73
-        },
-        {
-          "d": "11-12",
-          "c": 166.19
-        },
-        {
-          "d": "11-13",
-          "c": 162.85
-        },
-        {
-          "d": "11-16",
-          "c": 156.14
-        },
-        {
-          "d": "11-17",
-          "c": 155.46
-        },
-        {
-          "d": "11-18",
-          "c": 150.96
-        },
-        {
-          "d": "11-19",
-          "c": 145.98
-        },
-        {
-          "d": "11-20",
-          "c": 125.53
-        },
-        {
-          "d": "11-23",
-          "c": 165.05
-        },
-        {
-          "d": "11-24",
-          "c": 155.38
-        },
-        {
-          "d": "11-25",
-          "c": 149.3
-        },
-        {
-          "d": "11-27",
-          "c": 150.49
-        },
-        {
-          "d": "11-30",
-          "c": 152.55
-        },
-        {
-          "d": "12-01",
-          "c": 156.67
-        }
-      ]
-    },
-    {
-      "id": "475985dcb5272bdc",
-      "date": "Wed, 02 Dec 2026",
-      "ts": "2026-12-02T09:27:00+00:00",
-      "date_display": "Dec 02, 2026",
-      "source": "24/7 Wall St.",
-      "type": "news",
-      "quote": "Is Reportedly Serious About A U.S. Government Stake In Nvidia - 24/7 Wall St. Trump Says He \"Stopped A Market Collapse\"",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQN2d4bVpmQWczYXctd0FRMHY3T0tLOTI4VDZwaXRZbGd2cFctTkR4N0xlLURKdTdBNVRxN2UtNTQzamJaY0pYTmpjd3EyaUUtN3I4T3M2NWF1em91aG9vcTVhenFXUUdXR21PbVZDOFJEWUhvNzJCUDQtWGdUbE5uVW9fTUE5c1RDNm5zSUI0eExldEk1dWxSdk82MHlVSUlfUGJWZnNyakRjSmpzOVRTVHJuZVd2RWVUM1NtS1ZBM3lmNGd1c0VwUEJEWXl3X1NOOUdLeXExN2I0NFBXRGZuYVlQTmdiS1pXOHlMX2kxYWZjMEdWMHB1X0x1OXhLZG4yTVJsc3NRbnJTZXNBbG5sQkwySnVqQmtyUWt5MVotdS1Ydw?oc=5",
-      "image": null,
-      "headline": "Trump Says He \"Stopped A Market Collapse\" By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia - 24/7 Wall St.",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "351946975aa9d9c1",
-      "date": "Wed, 02 Dec 2026",
-      "ts": "2026-12-02T08:00:00+00:00",
-      "date_display": "Dec 02, 2026",
-      "source": "Britannica",
-      "type": "news",
-      "quote": "Trump Media & Technology Group | Truth Social, DJT, History, & TAE -",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.34,
-      "change": -7.46,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2dhSXRTdXhSaGh2djRnVUFnTUdVRlZzRzdxdXdjTElyMF9ZeWJUUG1kbWJIYUlpWkhJVTdoREJsWU9TaEdibjNIdE4wdjFwQTk4bmZaU2lNRm4tM1Z1M0trcFdhZ2kyM1ZDYWZwQmphRDg?oc=5",
-      "image": null,
-      "headline": "Trump Media & Technology Group | Truth Social, DJT, History, & TAE - Britannica",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.34
-        }
-      ]
-    },
-    {
-      "id": "5e63d06e0676e763",
-      "date": "Wed, 02 Dec 2026",
-      "ts": "2026-12-02T08:00:00+00:00",
-      "date_display": "Dec 02, 2026",
-      "source": "Nasdaq",
-      "type": "news",
-      "quote": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake. - Nasdaq",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 142.03,
-      "change": 0.57,
-      "direction": "up",
-      "article_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLWZINTVLbjZJRlJUa1I1aVJDclhsZzFOTFdKbl9hUTZNYWFJcnpvZVhLa09jOUZOUUJqWFZBb3l6Ri00U0lqRmI2WUhrX2pDUmdHSUlHaWNSemFwRDZjRDl2NVJJQ0tNaDV4MmREOWFLR2ttSzhRYkpPc2ZvZGdpY3ZuN0FIeGNmZUVTTlVmR3NhODVYaHJHMUVGLUNzdU5taVpmdUxYeDBvTjBJbDhDdE93?oc=5",
-      "image": null,
-      "headline": "President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake. - Nasdaq",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        },
-        {
-          "d": "12-04",
-          "c": 138.81
-        },
-        {
-          "d": "12-07",
-          "c": 130.87
-        },
-        {
-          "d": "12-08",
-          "c": 129.86
-        },
-        {
-          "d": "12-09",
-          "c": 132.82
-        },
-        {
-          "d": "12-10",
-          "c": 125.57
-        },
-        {
-          "d": "12-11",
-          "c": 127.53
-        },
-        {
-          "d": "12-14",
-          "c": 123.62
-        },
-        {
-          "d": "12-15",
-          "c": 119.22
-        },
-        {
-          "d": "12-16",
-          "c": 123.28
-        },
-        {
-          "d": "12-17",
-          "c": 137.77
-        },
-        {
-          "d": "12-18",
-          "c": 141.22
-        },
-        {
-          "d": "12-21",
-          "c": 142.03
         }
       ]
     }
