@@ -1,7 +1,1195 @@
 {
-  "updated_at": "2026-12-30T14:46:51.965768+00:00",
+  "updated_at": "2026-12-30T20:57:44.777288+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "a7df9813656ef72b",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T20:01:16+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "The San Joaquin Valley Sun",
+      "type": "news",
+      "quote": "Paid early access to Trump\u2019s Truth Social posts likely violates Constitution, judge says - The San",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOVgyNFBLYmNnTFNZSVNqS2tpUkNQYkwzMjhCb2lhZG5fc2ZqQ0k3eC1QR0k4MGhIVkR2T3hGMFc2aWwtOHJpZDZSdzBDMGF4eExWVVdheU1ydC1ValN0RVY2d0x3d2RHbkN1NnZ2d2VwTVQyMjgwRWxlQUFrSHpUQTdMVlJEUHRONWRUaTJLOGNaajVlWFB1YUFRcnZBbVNVRjlLa0xSd2s4eW4zQ3Nz?oc=5",
+      "image": null,
+      "headline": "Paid early access to Trump\u2019s Truth Social posts likely violates Constitution, judge says - The San Joaquin Valley Sun",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "b5044b07da454af0",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T18:53:37+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Finimize",
+      "type": "news",
+      "quote": "Consumer Stocks Slip As Trump Media Shares Fall - Finimize Consumer Stocks Slip As Trump Media",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkJyRHRaRi1QYkxHaVQ2LWVCUmkwSWZKdktQZDFsMjVMVlpLTGtkLVV4NjBWdzFJYUlvVWdWZHZqT1VqOVl2emhBYW8tRDJjWnVFR2FUQlF4QVRNclNHekxpUUlYZm0xb0MyeS12S2hLSEVfNWw5MVRMOTIxVGtOb3VR?oc=5",
+      "image": null,
+      "headline": "Consumer Stocks Slip As Trump Media Shares Fall - Finimize",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "fa5287b46ea6aca0",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T18:46:33+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Howl.Link",
+      "type": "news",
+      "quote": "Trump Media (DJT) Sold 20M Shares at About $22 Each - FourWeekMBA -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9CdmhPVFU1N0hNYzhpU1JPQ2JJMjBJb1lqUDcwdDBaMjhvR3UwMGtQMzlMTTRfM0RySzM0?oc=5",
+      "image": null,
+      "headline": "Trump Media (DJT) Sold 20M Shares at About $22 Each - FourWeekMBA - Howl.Link",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "57c66b786c691ce6",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T17:09:14+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "LiveNOW from FOX",
+      "type": "news",
+      "quote": "likely violates Constitution, judge says - LiveNOW from FOX Trump\u2019s early access to Truth Social posts for Wall Street",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 66.2,
+      "change": -0.09,
+      "direction": "flat",
+      "article_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4RVYtWUFVUHVWZTFMYnZEVUFweEVYb29Ccy1mYk1nNEVZcUlyX194NG9OeUhnMTg4UlNCQjA4bWtUS09wREpadGs4RWRRUFRvVW9yVDRKdW5DNjFzY3ZxdzhaOWdzaHpmc2hJYm4xY3pXUdIBd0FVX3lxTE1xdEwzeUdnWVBkSGVleFJBVjhrdm5nVUp5T1ZIdktvOHJkMDM2NVdXNmxOTHlYby1QWXVlSFh1RlkzMnlmcXZrSXpMYW9CUkY0VG9RVW5DbEVKaTN5SE1RbzJmR29ELXdEalUzczB5MHJ4blR6Mm1n?oc=5",
+      "image": null,
+      "headline": "Trump\u2019s early access to Truth Social posts for Wall Street likely violates Constitution, judge says - LiveNOW from FOX",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 59.58
+        },
+        {
+          "d": "12-01",
+          "c": 61.02
+        },
+        {
+          "d": "12-02",
+          "c": 60.91
+        },
+        {
+          "d": "12-03",
+          "c": 60.14
+        },
+        {
+          "d": "12-04",
+          "c": 61.31
+        },
+        {
+          "d": "12-07",
+          "c": 62.41
+        },
+        {
+          "d": "12-08",
+          "c": 63.73
+        },
+        {
+          "d": "12-09",
+          "c": 63.72
+        },
+        {
+          "d": "12-10",
+          "c": 63.46
+        },
+        {
+          "d": "12-11",
+          "c": 63.19
+        },
+        {
+          "d": "12-14",
+          "c": 62.34
+        },
+        {
+          "d": "12-15",
+          "c": 61.93
+        },
+        {
+          "d": "12-16",
+          "c": 61.59
+        },
+        {
+          "d": "12-17",
+          "c": 60.95
+        },
+        {
+          "d": "12-18",
+          "c": 61.15
+        },
+        {
+          "d": "12-21",
+          "c": 64.13
+        },
+        {
+          "d": "12-22",
+          "c": 65.37
+        },
+        {
+          "d": "12-23",
+          "c": 65.04
+        },
+        {
+          "d": "12-24",
+          "c": 66.17
+        },
+        {
+          "d": "12-28",
+          "c": 65.86
+        },
+        {
+          "d": "12-29",
+          "c": 66.26
+        },
+        {
+          "d": "12-30",
+          "c": 66.2
+        }
+      ]
+    },
+    {
+      "id": "5097d1bb7f01fd14",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T17:09:14+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "LiveNOW from FOX",
+      "type": "news",
+      "quote": "Trump\u2019s early access to Truth Social posts for Wall Street likely violates Constitution, judge",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4RVYtWUFVUHVWZTFMYnZEVUFweEVYb29Ccy1mYk1nNEVZcUlyX194NG9OeUhnMTg4UlNCQjA4bWtUS09wREpadGs4RWRRUFRvVW9yVDRKdW5DNjFzY3ZxdzhaOWdzaHpmc2hJYm4xY3pXUdIBd0FVX3lxTE1xdEwzeUdnWVBkSGVleFJBVjhrdm5nVUp5T1ZIdktvOHJkMDM2NVdXNmxOTHlYby1QWXVlSFh1RlkzMnlmcXZrSXpMYW9CUkY0VG9RVW5DbEVKaTN5SE1RbzJmR29ELXdEalUzczB5MHJ4blR6Mm1n?oc=5",
+      "image": null,
+      "headline": "Trump\u2019s early access to Truth Social posts for Wall Street likely violates Constitution, judge says - LiveNOW from FOX",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "2140e4b0a4f678a7",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T17:00:57+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "The New Republic",
+      "type": "news",
+      "quote": "Judge Shuts Down Trump\u2019s Truth Social Insider Trading Scheme - The New Republic Judge Shuts Down",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ1p3cENoMUdpaWMzOEVXaVRPWkxGZDlFRW1wZjNKOUo2S3BaU1Rfc0lHb2hnTkJyVjU1THZaeWNFbkVnRDRhZUxUY1lqcTdWQlFmajlpYzNJOU00VmIyQTU3UHhVeS1ueFZjams3LTE0RFpoalkyYkw4QWpSc2FMcGUwZGx2SC16VU1nM0Vn?oc=5",
+      "image": null,
+      "headline": "Judge Shuts Down Trump\u2019s Truth Social Insider Trading Scheme - The New Republic",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "c59dc750cd7bfff8",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T16:05:27+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Yahoo Finance",
+      "type": "news",
+      "quote": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year.",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb3hFSjZMY0hoVnNzcGRIQXpVSGtGbDJBeXJHY1U0QW5sb1AyOUlfMXdJVmF4QTJwaXctaTdMaDRfYUlQUm5sY2dBSzBqdzRVY243OVJaUzdNQ3ROQlBLdkNSeFcyblFZWkdhaWZzRjdyVWZTS1lULTlzeG55QmNpNjJPXzJ2UTVfdmJwVzUxYWdFams5QUpj?oc=5",
+      "image": null,
+      "headline": "Trump Media Stock Is Sliding 8% Today and Has Lost 87% This Year. Could DJT Become a Sub-$1 Stock in 2027? - Yahoo Finance",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "b8b600a5ffc2436e",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T15:42:11+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Minnesota Lawyer",
+      "type": "news",
+      "quote": "Judge rules Trump\u2019s Truth Social fees likely unconstitutional - Minnesota Lawyer Judge",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdWpzRFJwb3BJSklzbWh6bTZCZ0dJR0gwalBIb2lqT2tSYWlpb3M5U3dvR2Q2bURONHJUSU5VRVV6SmZYcWc0a1VNX0taOGVBSGRHTkxMU3lKU3M0alUtT2ljOVJWa1RTNUdMamVzOW1Zd1VnaHJudmtjRFJDRjhocWRXSHdQTldnS0hBUDh0OUdMdlBWeFRVaXJCUQ?oc=5",
+      "image": null,
+      "headline": "Judge rules Trump\u2019s Truth Social fees likely unconstitutional - Minnesota Lawyer",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "4074c3db96afbb21",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T15:32:28+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Barchart.com",
+      "type": "news",
+      "quote": "Trump Media Shares Stoop to New Lows. Ditch DJT Stock Now. -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjlKNk9CTEJfWkYzcHozQlVWbk0wSWdMVEZLWHZyb293NkZnVldva3QtQl9tUDJWQUh0Wm1FV2lUUUk5S3dRQXpVbkgxdmExN1Y3N242SWdkMkR4WnYzQVNreDRDbHJ6SE5JUGdnUV8tb3NFS1NZRHJVZDdEQWphUWhBejk5RmpfNm5UalAtal9XWVM4MlNybEZKbnc3Sy0xMlE?oc=5",
+      "image": null,
+      "headline": "Trump Media Shares Stoop to New Lows. Ditch DJT Stock Now. - Barchart.com",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "10fe44da54fd81bc",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T14:56:58+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Time Magazine",
+      "type": "news",
+      "quote": "Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge - Time Magazine Trump \u2018Likely\u2019 Violated",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQkVteDJEdW5NVVBrWFVidTY0Z0Rka1pWZnllNk9CYjFCS3gyMy10YlZoOTFIUTZHdUJCRURtd2N6eUZHTXlOY0FyZFFIOW53aFUyU0ppb2xnOHRad0ZNazBQYTFhcGxpbVNsRmdBbWIxUUlkVFAtNG1maEU0cFI1TGRiY0F4UWpva25lWHVLck9rN2dBVWNkbjA4bXZsb2tQZTQ2YVZSLTRCNTJmWDhkS29HeDBTenAxcGxn?oc=5",
+      "image": null,
+      "headline": "Trump \u2018Likely\u2019 Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge - Time Magazine",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
+    {
+      "id": "b9ed69afc9220e44",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T13:45:47+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Dailyfly News",
+      "type": "news",
+      "quote": "Federal Judge determines paid early access to Pres. Trump's Truth Social posts is likely unconstitutional - Dailyfly News Federal",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.62,
+      "change": -11.48,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdnAwbXY0ZnBWT3RodkxsRVFBR2ZtTnpGME5hMVFKb25jU0lWZjV1UGJZVGl3Mk1qZjAxY2NzcXhxOGtWVmZ0YnBHMGVBbllmYXhrTlU1U0RiVnFFNTl2UmpnNm0xbUxzSThwSnBZN3dkdGJ1UndwNmhLdjJJTXJYTnc5N2xwTER3LTNtNzhYNFF4RjhlTVYwT1RzMS1mYU44dV9zN0I3VTF5VjhJVWRzbE1yN1hpbnRtdG03QW05M250VExQbm14N0lOUTFXeVJub0w2OTVfRQ?oc=5",
+      "image": null,
+      "headline": "Federal Judge determines paid early access to Pres. Trump's Truth Social posts is likely unconstitutional - Dailyfly News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "11-30",
+          "c": 4.1
+        },
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        }
+      ]
+    },
     {
       "id": "19bc32fc7f1db6f4",
       "date": "Wed, 30 Dec 2026",
@@ -38972,1170 +40160,6 @@
         {
           "d": "12-03",
           "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "3f7c1b9882ecc85f",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T17:11:25+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "The New Republic",
-      "type": "news",
-      "quote": "Trump Crashes Out Over Nvidia CEO Jensen Huang\u2019s Disastrous Hearing - The New Republic",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb2VaNmI1U19SNGFrckExQmJTVEFvZDZ2X055bGhUcFhiTm1zRlIzck1mdmlTM2dkV2ItQ1M4TEs4d2lvc1Q0UlJ1bjJENnkxVVdYajJsT04yZWF6R3Y5eWl2VW14R3BTbWdhZ3VrOFVEWm5FejMwend0enRfcGRpRWprWGl2Ym80WS01bFFkNjR3YWZkTWc?oc=5",
-      "image": null,
-      "headline": "Trump Crashes Out Over Nvidia CEO Jensen Huang\u2019s Disastrous Hearing - The New Republic",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "03031bac7178c4a3",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T16:36:21+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Investing.com",
-      "type": "news",
-      "quote": "Senator Warren calls Trump ownership of Nvidia stock \u2019huge corruption scandal\u2019 By Reuters - Investing.com",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUhodHNVVTdnRHBZcm9IQ0VhTy1pQXRWaThHV093Y2R6NWFmQ2U1QnJtdF9FREZfMzlPY3Ytc284Z3drQnlnTURUZ3djdUM1SzBXT2g4RWZQRGlaUDQxX1lfMjdWT2xzYkJ0WFlTLUh0WjVjQlRTN0lBMjA0dGlBY2d2cWhfazBoNExVcDJUekJPSXFjb2NldVdmZTV0emRQeWtnakhrN2VtRWlTQjZPa2t2c3B5UUt2QThZTWZERXpxZy10NFQxNVpoQWNjZw?oc=5",
-      "image": null,
-      "headline": "Senator Warren calls Trump ownership of Nvidia stock \u2019huge corruption scandal\u2019 By Reuters - Investing.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "14778a2bb2b5ff5f",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T16:08:48+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "SRN News",
-      "type": "news",
-      "quote": "Senator Warren calls Trump ownership of Nvidia stock \u2018huge corruption scandal\u2019 - SRN News Senator Warren",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUW1mODlXLUhEQnlEdWZMZEpCM0ZaUnRtRjd5NUV6ZGFPY1VYZFQzaFRCeG1oZzAzNkJwbXdXcm5nemszdGhncU1jMm9zcWdTYWpjWTA3aE5pYmFacTRDbXBrVGt0a2s2ZHg5aXlROU1lSkJtMHJXamcyUGhBY0JDdkNPYVBLYi1fYWc2cTlkYmVnVUFqU0RTV3pTUkNwUQ?oc=5",
-      "image": null,
-      "headline": "Senator Warren calls Trump ownership of Nvidia stock \u2018huge corruption scandal\u2019 - SRN News",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "cbbfee3aac624b56",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T15:53:20+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "www.marketscreener.com",
-      "type": "news",
-      "quote": "Nvidia CEO Huang Says Trump Never Brought Up His Own Financial",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS0JqWEFoUjhEam9OeXVtOVdueWprVnFJc3RKb2thb0p0dnJuX2pqTVFDY1AwbElpTmE4LW5XSFVrbl90SnNZRGJtM3FWdUpPUWVRWVdDWHNLOEMyQnNmaGsweXlkbjFhSHFDUFRqWkdNbkFWSHFReWFVSXlqNUdCSGpOazZCZ2ZmZWZCT3VjOVJkU0tYWmN4NFNveWpGNnJNZ0RIX2tOeUtLdENHMmV6UUpoTWt1TS1rekNfMVBqcjYzSWRyM29jSS1tUU5oX0Vh?oc=5",
-      "image": null,
-      "headline": "Nvidia CEO Huang Says Trump Never Brought Up His Own Financial Interest in Company - www.marketscreener.com",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "fb62549401ffc9c9",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T14:46:00+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Investor's Business Daily",
-      "type": "news",
-      "quote": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown -",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.34,
-      "change": -7.46,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZoQkRUYndMVWp0VVFXV2tGMFR1bUpIeUhMeDZ1X0xWb1JKUWpaLVpkS2R1T0tNdzlXaFh5TDlCVUlCby1uUkNQUVgzV3R6aTYyYTdjei10em1RaVhxbGhUV2xOSGl3c2pwR0h5N1VMQ3VxQWxiQlFTbU1adG0wREt6dVowY3JRVWZsTmRRYU1QWkxNellvbmpDRmE?oc=5",
-      "image": null,
-      "headline": "Trump Media's Nuclear Fusion Deal Suffers Bitcoin Meltdown - Investor's Business Daily",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.34
-        }
-      ]
-    },
-    {
-      "id": "18edc9a34dbbee7d",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T14:18:48+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "$450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11% - Yahoo Finance Trump Media Sinks 7% as",
-      "company": "Coinbase",
-      "ticker": "COIN",
-      "price": 97.38,
-      "change": -9.92,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnhTUjZ4Qk8zSkY0R0pjNWpRV084X1ZrSFB2ZVo2VVBRLV93RzBBTzl6ZUNOLTVoaXdoSlFfbTF3aXBDV3RvaVNEazVpV1BkM29LN1FIVk55aDhLVDdPSmxXb19mWklGdUZ1SXRYTG1nbTFzZm5kSmRRLXI1dXNLR0l3djRDWlJHYlpzTW90b2pWcEpON3Q0?oc=5",
-      "image": null,
-      "headline": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11% - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 151.5
-        },
-        {
-          "d": "11-05",
-          "c": 136.82
-        },
-        {
-          "d": "11-06",
-          "c": 134.76
-        },
-        {
-          "d": "11-09",
-          "c": 136.1
-        },
-        {
-          "d": "11-10",
-          "c": 132.13
-        },
-        {
-          "d": "11-11",
-          "c": 136.27
-        },
-        {
-          "d": "11-12",
-          "c": 130.67
-        },
-        {
-          "d": "11-13",
-          "c": 127.65
-        },
-        {
-          "d": "11-16",
-          "c": 119.84
-        },
-        {
-          "d": "11-17",
-          "c": 115.02
-        },
-        {
-          "d": "11-18",
-          "c": 110.51
-        },
-        {
-          "d": "11-19",
-          "c": 108.87
-        },
-        {
-          "d": "11-20",
-          "c": 101.97
-        },
-        {
-          "d": "11-23",
-          "c": 108.78
-        },
-        {
-          "d": "11-24",
-          "c": 102.35
-        },
-        {
-          "d": "11-25",
-          "c": 103.72
-        },
-        {
-          "d": "11-27",
-          "c": 107.04
-        },
-        {
-          "d": "11-30",
-          "c": 103.91
-        },
-        {
-          "d": "12-01",
-          "c": 109.59
-        },
-        {
-          "d": "12-02",
-          "c": 108.1
-        },
-        {
-          "d": "12-03",
-          "c": 97.38
-        }
-      ]
-    },
-    {
-      "id": "ca3f5ce71a2d13de",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T14:18:48+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.34,
-      "change": -7.46,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnhTUjZ4Qk8zSkY0R0pjNWpRV084X1ZrSFB2ZVo2VVBRLV93RzBBTzl6ZUNOLTVoaXdoSlFfbTF3aXBDV3RvaVNEazVpV1BkM29LN1FIVk55aDhLVDdPSmxXb19mWklGdUZ1SXRYTG1nbTFzZm5kSmRRLXI1dXNLR0l3djRDWlJHYlpzTW90b2pWcEpON3Q0?oc=5",
-      "image": null,
-      "headline": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11% - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.34
-        }
-      ]
-    },
-    {
-      "id": "44c739f2f2f14bd2",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T14:18:48+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Yahoo Finance",
-      "type": "news",
-      "quote": "Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11% - Yahoo Finance Trump",
-      "company": "Strategy",
-      "ticker": "MSTR",
-      "price": 70.96,
-      "change": -15.49,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnhTUjZ4Qk8zSkY0R0pjNWpRV084X1ZrSFB2ZVo2VVBRLV93RzBBTzl6ZUNOLTVoaXdoSlFfbTF3aXBDV3RvaVNEazVpV1BkM29LN1FIVk55aDhLVDdPSmxXb19mWklGdUZ1SXRYTG1nbTFzZm5kSmRRLXI1dXNLR0l3djRDWlJHYlpzTW90b2pWcEpON3Q0?oc=5",
-      "image": null,
-      "headline": "Trump Media Sinks 7% as Bitcoin Slides Days After Its $450 Million Bitcoin-Backed Loan; Strategy Plunges 16%, Coinbase Tumbles 11% - Yahoo Finance",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 142.54
-        },
-        {
-          "d": "11-05",
-          "c": 129.3
-        },
-        {
-          "d": "11-06",
-          "c": 128.93
-        },
-        {
-          "d": "11-09",
-          "c": 125.59
-        },
-        {
-          "d": "11-10",
-          "c": 121.07
-        },
-        {
-          "d": "11-11",
-          "c": 122.35
-        },
-        {
-          "d": "11-12",
-          "c": 114.41
-        },
-        {
-          "d": "11-13",
-          "c": 111.62
-        },
-        {
-          "d": "11-16",
-          "c": 103.03
-        },
-        {
-          "d": "11-17",
-          "c": 96.5
-        },
-        {
-          "d": "11-18",
-          "c": 90.32
-        },
-        {
-          "d": "11-19",
-          "c": 86.13
-        },
-        {
-          "d": "11-20",
-          "c": 77.8
-        },
-        {
-          "d": "11-23",
-          "c": 84.4
-        },
-        {
-          "d": "11-24",
-          "c": 77.55
-        },
-        {
-          "d": "11-25",
-          "c": 79.96
-        },
-        {
-          "d": "11-27",
-          "c": 81.62
-        },
-        {
-          "d": "11-30",
-          "c": 79.55
-        },
-        {
-          "d": "12-01",
-          "c": 85.39
-        },
-        {
-          "d": "12-02",
-          "c": 83.97
-        },
-        {
-          "d": "12-03",
-          "c": 70.96
-        }
-      ]
-    },
-    {
-      "id": "7381813f5bb62436",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T14:10:22+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "CNBC",
-      "type": "news",
-      "quote": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC Major crypto",
-      "company": "Trump Media",
-      "ticker": "DJT",
-      "price": 4.36,
-      "change": -7.04,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
-      "image": null,
-      "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 5.95
-        },
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.36
-        }
-      ]
-    },
-    {
-      "id": "545dddb7df2ebf21",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T13:14:07+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "New York Post",
-      "type": "news",
-      "quote": "Nvidia lawyer says alleged Chinese spy Alice Huang asked for job",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.68,
-      "change": -0.69,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOVdmd2VHWkdib1NtQnpLV3VIaUJpM2pJcENEdDZzb3BPOXJDX2szOUNXbVd3UUJJTllnOEdiUTdmNzg0SjJoVlpTY0hiOWpGTFFPUWw5QWVYWExYa0lvSkpOX0ZhaWk4Ull5d0xiNWQ3OVdaSEE2M1pNTzVLekdIT3FnbDlMMU5mU2JqZGpHVER6bTczNnh4blM0M2xaN2lQSzZsX1JzWks1OXF3QjRQdjZGUk02cEtONkNJejA5aDBnNzlaczR2dk9SZG81aTdsS29PVzljTQ?oc=5",
-      "image": null,
-      "headline": "Nvidia lawyer says alleged Chinese spy Alice Huang asked for job while Jensen Huang joined Trump in Beijing - New York Post",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 206.36
-        },
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.68
-        }
-      ]
-    },
-    {
-      "id": "fe3b4b3c182bb346",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T13:12:43+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Forbes",
-      "type": "news",
-      "quote": "Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com - Forbes Trump Media Reveals Terms Of",
-      "company": "Coinbase",
-      "ticker": "COIN",
-      "price": 100.31,
-      "change": -7.21,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbml4NTFvZzY5aF9TODJISWp0RkswdnBpSFFpbkFzR1IxWVdoRnhuVDREYTAtR2VmUXNHSnZsSFlYV0hMcGF6c29kdUJWNXJQeHozQVdWb3ZKM0w2SFFhdEw0VjY1RWNBbThXSVVCTkRndExHcGRJRHh2UHFVWTlQY3ZXYUZqRXpwVDVkUVNqRWFZMmRWTkRoTjFmSUVHY1ZZMFNlOHlNbDlNbkc3Tk9EY1hrcGtDcDNxVnc?oc=5",
-      "image": null,
-      "headline": "Trump Media Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com - Forbes",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-03",
-          "c": 145.45
-        },
-        {
-          "d": "11-04",
-          "c": 151.5
-        },
-        {
-          "d": "11-05",
-          "c": 136.82
-        },
-        {
-          "d": "11-06",
-          "c": 134.76
-        },
-        {
-          "d": "11-09",
-          "c": 136.1
-        },
-        {
-          "d": "11-10",
-          "c": 132.13
-        },
-        {
-          "d": "11-11",
-          "c": 136.27
-        },
-        {
-          "d": "11-12",
-          "c": 130.67
-        },
-        {
-          "d": "11-13",
-          "c": 127.65
-        },
-        {
-          "d": "11-16",
-          "c": 119.84
-        },
-        {
-          "d": "11-17",
-          "c": 115.02
-        },
-        {
-          "d": "11-18",
-          "c": 110.51
-        },
-        {
-          "d": "11-19",
-          "c": 108.87
-        },
-        {
-          "d": "11-20",
-          "c": 101.97
-        },
-        {
-          "d": "11-23",
-          "c": 108.78
-        },
-        {
-          "d": "11-24",
-          "c": 102.35
-        },
-        {
-          "d": "11-25",
-          "c": 103.72
-        },
-        {
-          "d": "11-27",
-          "c": 107.04
-        },
-        {
-          "d": "11-30",
-          "c": 103.91
-        },
-        {
-          "d": "12-01",
-          "c": 109.59
-        },
-        {
-          "d": "12-02",
-          "c": 108.1
-        },
-        {
-          "d": "12-03",
-          "c": 100.31
         }
       ]
     }
