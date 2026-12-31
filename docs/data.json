@@ -1,7 +1,223 @@
 {
-  "updated_at": "2026-12-31T08:16:18.119612+00:00",
+  "updated_at": "2026-12-31T16:35:01.123498+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "ef227ae246414a89",
+      "date": "Thu, 31 Dec 2026",
+      "ts": "2026-12-31T16:14:21+00:00",
+      "date_display": "Dec 31, 2026",
+      "source": "The New Republic",
+      "type": "news",
+      "quote": "Trump Media Stock Plummets to New Low as Company Runs Out of Cash -",
+      "company": "Trump Media",
+      "ticker": "DJT",
+      "price": 1.66,
+      "change": 2.47,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53SUx4aXFqanZldjhMTi1EVHZLYkZzMkZ3N0Z1OE9xZ0ZaaF8ycUhTb05BWnBIYmp2dTJEdkR6dF9xbGFONUtpaExuWkVBMG55VE5LcERBMDVmekdMd3FSbWR5VzVFazdQUHU0X3hoQQ?oc=5",
+      "image": null,
+      "headline": "Trump Media Stock Plummets to New Low as Company Runs Out of Cash - The New Republic",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        },
+        {
+          "d": "12-31",
+          "c": 1.66
+        }
+      ]
+    },
+    {
+      "id": "76c169343c328149",
+      "date": "Thu, 31 Dec 2026",
+      "ts": "2026-12-31T13:22:13+00:00",
+      "date_display": "Dec 31, 2026",
+      "source": "Macau Business",
+      "type": "news",
+      "quote": "Trump mulling new attacks on Iran: Axios and NYT - Macau Business Trump mulling new attacks on Iran: Axios",
+      "company": "Nyt",
+      "ticker": "NYT",
+      "price": 78.02,
+      "change": -0.9,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WM2hDMWJOcjZVWUZnUGRBNVBWbGRidWJDbDJuaEJaR3hROUY2M3VzZnYwc2dUdGF6ZUNTQURxLWxWWHlkYThoRXFxVF9TbmljbFhQRDZLY1B2QWdmVEZoVE90UzdLNDN5VlNicW1yZ2lKQjdUMlctYnBPY0NSTHc?oc=5",
+      "image": null,
+      "headline": "Trump mulling new attacks on Iran: Axios and NYT - Macau Business",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
+        },
+        {
+          "d": "12-14",
+          "c": 73.98
+        },
+        {
+          "d": "12-15",
+          "c": 72.32
+        },
+        {
+          "d": "12-16",
+          "c": 74.41
+        },
+        {
+          "d": "12-17",
+          "c": 74.38
+        },
+        {
+          "d": "12-18",
+          "c": 74.28
+        },
+        {
+          "d": "12-21",
+          "c": 77.05
+        },
+        {
+          "d": "12-22",
+          "c": 77.76
+        },
+        {
+          "d": "12-23",
+          "c": 78.4
+        },
+        {
+          "d": "12-24",
+          "c": 79.12
+        },
+        {
+          "d": "12-28",
+          "c": 79.7
+        },
+        {
+          "d": "12-29",
+          "c": 78.98
+        },
+        {
+          "d": "12-30",
+          "c": 78.73
+        },
+        {
+          "d": "12-31",
+          "c": 78.02
+        }
+      ]
+    },
     {
       "id": "793617119cae338d",
       "date": "Thu, 31 Dec 2026",
@@ -2247,6 +2463,114 @@
         {
           "d": "12-30",
           "c": 1.7
+        }
+      ]
+    },
+    {
+      "id": "5d551f20aab6821e",
+      "date": "Wed, 30 Dec 2026",
+      "ts": "2026-12-30T10:00:00+00:00",
+      "date_display": "Dec 30, 2026",
+      "source": "Hot Springs Sentinel Record",
+      "type": "news",
+      "quote": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street - Hot Springs Sentinel",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.66,
+      "change": 2.47,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUkFrNTlSQ01NZlNWQ3habnBnb2JhOF9HVWViZU1ibFMyRlh2UnNqSVlrRUowNkN5UWFKazlTVWpHSFZqOVJWZ29zcjVhTExLSzZjLUpQcjRuVHJIOExmRmY5MmtmWXVLblQwSlU0NEMybzZ1Y05aS2lKdmV4bkJHV2ZXbw?oc=5",
+      "image": null,
+      "headline": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street - Hot Springs Sentinel Record",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        },
+        {
+          "d": "12-31",
+          "c": 1.66
         }
       ]
     },
@@ -39852,318 +40176,6 @@
         {
           "d": "12-03",
           "c": 60.14
-        }
-      ]
-    },
-    {
-      "id": "644da9a0ce3d81c5",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T19:56:00+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "The Telegraph",
-      "type": "news",
-      "quote": "Trump attacks Burnham over Netflix tax - The Telegraph Trump attacks Burnham over Netflix",
-      "company": "Netflix",
-      "ticker": "NFLX",
-      "price": 59.78,
-      "change": -0.7,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd2hqclE5NW5kblcyTFJQbG83NW5DalE4bkhONUhMTlRRRDZlcGdIV3JnVTNJUndua2xZLWxjX1lmZlNySURTWi1TWF8xMVhyZWpiQmplSV9tMHZwNWFOanZKNXFTYTlPTTEtU2gyS2pJeFJCcXlVRFFRc0Nldkl3NU9OT1VhRkdmX2hVUVRhM1N2MlpJbVctM21aZHY?oc=5",
-      "image": null,
-      "headline": "Trump attacks Burnham over Netflix tax - The Telegraph",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 66.39
-        },
-        {
-          "d": "11-05",
-          "c": 65.56
-        },
-        {
-          "d": "11-06",
-          "c": 63.41
-        },
-        {
-          "d": "11-09",
-          "c": 63.95
-        },
-        {
-          "d": "11-10",
-          "c": 63.26
-        },
-        {
-          "d": "11-11",
-          "c": 64.54
-        },
-        {
-          "d": "11-12",
-          "c": 62.69
-        },
-        {
-          "d": "11-13",
-          "c": 62.15
-        },
-        {
-          "d": "11-16",
-          "c": 60.75
-        },
-        {
-          "d": "11-17",
-          "c": 59.68
-        },
-        {
-          "d": "11-18",
-          "c": 59.82
-        },
-        {
-          "d": "11-19",
-          "c": 58.46
-        },
-        {
-          "d": "11-20",
-          "c": 56.73
-        },
-        {
-          "d": "11-23",
-          "c": 58.1
-        },
-        {
-          "d": "11-24",
-          "c": 58.87
-        },
-        {
-          "d": "11-25",
-          "c": 59.41
-        },
-        {
-          "d": "11-27",
-          "c": 60.93
-        },
-        {
-          "d": "11-30",
-          "c": 61.58
-        },
-        {
-          "d": "12-01",
-          "c": 61.02
-        },
-        {
-          "d": "12-02",
-          "c": 60.2
-        },
-        {
-          "d": "12-03",
-          "c": 59.78
-        }
-      ]
-    },
-    {
-      "id": "aa17a3249ea6c468",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T19:32:09+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Gadget Review",
-      "type": "news",
-      "quote": "NVIDIA CEO Jensen Huang Denies Lying About China Chip Diversion",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbnRyNHRFRWstSUxkbC1hUFAyWDVvaDlleU1ZdHNPUW9IYjk1c2RlTzhnVUd2czE4azIxZmo1Q2xielA2di1XVDltblgyVVB0WVhPMjhNRzZaUGF0RmhDbWxoa2ZFWmNQbktWNTFKd3B6R2l5M0NkaVZad19zREdUSTM3OWU4LWtUcUFCQno1SWRkSEtjLTJSQm5QVlFXSDhkT0xjUlVmWVdYYXY3dTkwby1tU3JMU2ltdkl4MzlReFdQZVNGNldjeTl1UmxWMDE0a2E1M2VpdFhhN3ZtcmhSVV9LMzd5VzRoazlyNXFFaG04eG1VckoxS1J3?oc=5",
-      "image": null,
-      "headline": "NVIDIA CEO Jensen Huang Denies Lying About China Chip Diversion Before Senate Banking Committee as Trump Attacks Senators on Truth Social - Gadget Review",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "f7b087157a4b8ebe",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T19:32:09+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "Gadget Review",
-      "type": "news",
-      "quote": "Senate Banking Committee as Trump Attacks Senators on Truth Social - Gadget Review NVIDIA CEO Jensen Huang Denies Lying About",
-      "company": "Truth Social",
-      "ticker": "DJT",
-      "price": 4.34,
-      "change": -7.46,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbnRyNHRFRWstSUxkbC1hUFAyWDVvaDlleU1ZdHNPUW9IYjk1c2RlTzhnVUd2czE4azIxZmo1Q2xielA2di1XVDltblgyVVB0WVhPMjhNRzZaUGF0RmhDbWxoa2ZFWmNQbktWNTFKd3B6R2l5M0NkaVZad19zREdUSTM3OWU4LWtUcUFCQno1SWRkSEtjLTJSQm5QVlFXSDhkT0xjUlVmWVdYYXY3dTkwby1tU3JMU2ltdkl4MzlReFdQZVNGNldjeTl1UmxWMDE0a2E1M2VpdFhhN3ZtcmhSVV9LMzd5VzRoazlyNXFFaG04eG1VckoxS1J3?oc=5",
-      "image": null,
-      "headline": "NVIDIA CEO Jensen Huang Denies Lying About China Chip Diversion Before Senate Banking Committee as Trump Attacks Senators on Truth Social - Gadget Review",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 4.49
-        },
-        {
-          "d": "11-05",
-          "c": 4.02
-        },
-        {
-          "d": "11-06",
-          "c": 3.99
-        },
-        {
-          "d": "11-09",
-          "c": 4.06
-        },
-        {
-          "d": "11-10",
-          "c": 4.28
-        },
-        {
-          "d": "11-11",
-          "c": 5.19
-        },
-        {
-          "d": "11-12",
-          "c": 4.97
-        },
-        {
-          "d": "11-13",
-          "c": 4.64
-        },
-        {
-          "d": "11-16",
-          "c": 4.08
-        },
-        {
-          "d": "11-17",
-          "c": 4.05
-        },
-        {
-          "d": "11-18",
-          "c": 4.05
-        },
-        {
-          "d": "11-19",
-          "c": 4.09
-        },
-        {
-          "d": "11-20",
-          "c": 3.73
-        },
-        {
-          "d": "11-23",
-          "c": 3.88
-        },
-        {
-          "d": "11-24",
-          "c": 3.66
-        },
-        {
-          "d": "11-25",
-          "c": 3.65
-        },
-        {
-          "d": "11-27",
-          "c": 3.96
-        },
-        {
-          "d": "11-30",
-          "c": 4.1
-        },
-        {
-          "d": "12-01",
-          "c": 4.72
-        },
-        {
-          "d": "12-02",
-          "c": 4.69
-        },
-        {
-          "d": "12-03",
-          "c": 4.34
         }
       ]
     }
