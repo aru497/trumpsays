@@ -1,7 +1,439 @@
 {
-  "updated_at": "2027-01-01T10:35:00.691122+00:00",
+  "updated_at": "2027-01-01T18:38:36.164494+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "eb31c7627a06f683",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T17:00:00+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "MS NOW",
+      "type": "news",
+      "quote": "Opinion | Trump\u2019s Truth Social posts aren\u2019t perks for paying subscribers. They belong to",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.72,
+      "change": 6.17,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CWjdaX096Y21pYnRlcjNHN2VaVkgtQkNjS2x6MWUzbGx3bUNqS3lJTHpmME5YdVVNZFFBanY3VUJUS2ZDMEZUN0d0RXNCSDRJRW92MUF4a2N6Y2x1UFJkOHNtTUdVV3RuU1NjZjlQRmRNOWM?oc=5",
+      "image": null,
+      "headline": "Opinion | Trump\u2019s Truth Social posts aren\u2019t perks for paying subscribers. They belong to the public. - MS NOW",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        },
+        {
+          "d": "12-31",
+          "c": 1.72
+        }
+      ]
+    },
+    {
+      "id": "af7cfd7084c927b9",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T16:31:27+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "Intel agencies brief Congress on Cuba drone program but didn't",
+      "company": "Intel",
+      "ticker": "INTC",
+      "price": 55.52,
+      "change": -1.86,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/politics/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T150827Z_1363019869_RC22HPAXL94D_RTRMADP_3_USA-TRUMP-1024x683.jpg",
+      "headline": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 62.54
+        },
+        {
+          "d": "12-02",
+          "c": 60.5
+        },
+        {
+          "d": "12-03",
+          "c": 63.06
+        },
+        {
+          "d": "12-04",
+          "c": 58.51
+        },
+        {
+          "d": "12-07",
+          "c": 55.64
+        },
+        {
+          "d": "12-08",
+          "c": 55.35
+        },
+        {
+          "d": "12-09",
+          "c": 57.55
+        },
+        {
+          "d": "12-10",
+          "c": 53.28
+        },
+        {
+          "d": "12-11",
+          "c": 54.65
+        },
+        {
+          "d": "12-14",
+          "c": 51.86
+        },
+        {
+          "d": "12-15",
+          "c": 51.32
+        },
+        {
+          "d": "12-16",
+          "c": 53.65
+        },
+        {
+          "d": "12-17",
+          "c": 58.59
+        },
+        {
+          "d": "12-18",
+          "c": 58.8
+        },
+        {
+          "d": "12-21",
+          "c": 59.2
+        },
+        {
+          "d": "12-22",
+          "c": 56.87
+        },
+        {
+          "d": "12-23",
+          "c": 58.0
+        },
+        {
+          "d": "12-24",
+          "c": 57.07
+        },
+        {
+          "d": "12-28",
+          "c": 58.44
+        },
+        {
+          "d": "12-29",
+          "c": 57.5
+        },
+        {
+          "d": "12-30",
+          "c": 56.57
+        },
+        {
+          "d": "12-31",
+          "c": 55.52
+        }
+      ]
+    },
+    {
+      "id": "16b8d956f981a999",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T15:06:07+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "Fox News",
+      "type": "news",
+      "quote": "Castros will leave Cuba following US military strikes - Fox News Trump says he expects the Castros will leave Cuba",
+      "company": "Fox",
+      "ticker": "FOX",
+      "price": 65.56,
+      "change": -1.07,
+      "direction": "down",
+      "article_link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fOEJJdWxXX3Q4WXhIZm1GQjBXR2pCcVNMZDVYWU4ycTgteUFFaGY2WTFWLXZGTkptWGlrZzRkTms0TEFhTDlrZTZabUFUUndzR1pvSHZn?oc=5",
+      "image": null,
+      "headline": "Trump says he expects the Castros will leave Cuba following US military strikes - Fox News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 61.02
+        },
+        {
+          "d": "12-02",
+          "c": 60.91
+        },
+        {
+          "d": "12-03",
+          "c": 60.14
+        },
+        {
+          "d": "12-04",
+          "c": 61.31
+        },
+        {
+          "d": "12-07",
+          "c": 62.41
+        },
+        {
+          "d": "12-08",
+          "c": 63.73
+        },
+        {
+          "d": "12-09",
+          "c": 63.72
+        },
+        {
+          "d": "12-10",
+          "c": 63.46
+        },
+        {
+          "d": "12-11",
+          "c": 63.19
+        },
+        {
+          "d": "12-14",
+          "c": 62.34
+        },
+        {
+          "d": "12-15",
+          "c": 61.93
+        },
+        {
+          "d": "12-16",
+          "c": 61.59
+        },
+        {
+          "d": "12-17",
+          "c": 60.95
+        },
+        {
+          "d": "12-18",
+          "c": 61.15
+        },
+        {
+          "d": "12-21",
+          "c": 64.13
+        },
+        {
+          "d": "12-22",
+          "c": 65.37
+        },
+        {
+          "d": "12-23",
+          "c": 65.04
+        },
+        {
+          "d": "12-24",
+          "c": 66.17
+        },
+        {
+          "d": "12-28",
+          "c": 65.86
+        },
+        {
+          "d": "12-29",
+          "c": 66.26
+        },
+        {
+          "d": "12-30",
+          "c": 66.27
+        },
+        {
+          "d": "12-31",
+          "c": 65.56
+        }
+      ]
+    },
+    {
+      "id": "f954eb13f35db018",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T09:00:38+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "New York Daily News",
+      "type": "news",
+      "quote": "Trump\u2019s Truth Social grift is also unconstitutional - New York Daily News",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.72,
+      "change": 6.17,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXlHZ0x2R0FRSzZ3OS04T1Izc0xUNmVRcEJEYUN6cWVQWHI5eU5md0hVSExSN0RFTmQ3eFZlZzc0NnkyOHFEdXNTNUp4T0VzVXd1SF96Z0ZaTXAyWHN2ZndBOS1nQ0RjaFJMSlV1SFFpYTRXZTk3VGNRYm82am5aSmo1Q0lZTmFVRGg0YW0tWEkycVAy?oc=5",
+      "image": null,
+      "headline": "Trump\u2019s Truth Social grift is also unconstitutional - New York Daily News",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        },
+        {
+          "d": "12-31",
+          "c": 1.72
+        }
+      ]
+    },
     {
       "id": "e9733946e33d72bd",
       "date": "Thu, 31 Dec 2026",
@@ -39695,418 +40127,6 @@
         {
           "d": "12-03",
           "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "59447f672a07fa07",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T23:28:51+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "PBS",
-      "type": "news",
-      "quote": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony - PBS 3 takeaways from",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY2lqc0prS05VRDNEdGk0djBrU3puSnFVM2RkX1FHeWVpYlFvODRoZHNCbDlJNno1dDRaM3Jjak1BMU5YYzJNZjBjZEhBTFM4MXpBU3lEeVJGSmpIS3d5TUlGdEE1VjRIcTVVZ25iZWJHQUNTelhHNFBEek1UazFvTkpkZWgxdkxQRkRkeE9YWEppWWlsTjktd1c4YWPSAaIBQVVfeXFMTWpfd05tYU8yX0ZrX0VVVUl5TGV5V05kc0o0ZHRFejVxNGlsNjQ2bUVsZFNpc3lxS0FHVUx3dGM0YmxKVnBFYkZhZXpCTDNXNmkxdWJtREgzOXZZcXd2Z2NFUk1rUlpHMXdBVHFPdjJvUENUOFJhSm5xc0xRRHQ0V1NxVElkVGxxOG9sdXJGYTUzWkctSElHeXBabnF4Yi0yTFNn?oc=5",
-      "image": null,
-      "headline": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony - PBS",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "674c22425fc2b3f6",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T23:28:51+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "PBS NewsHour",
-      "type": "news",
-      "quote": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony Senators from both",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-03T171257Z_29821469_RC2G0PAEX16T_RTRMADP_3_NVIDIA-CEO-CONGRESS-1024x683.jpg",
-      "headline": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "826b97eeb9b5e671",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T22:46:02+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "TechCrunch",
-      "type": "news",
-      "quote": "Trump backs congressional investigation into Nvidia CEO Jensen Huang - TechCrunch Trump backs congressional",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXFZZ3BwUVRJQ0FycDYxM3JERmliaWFkUHJiTmhreTMwUmFHV1JDWDBCOVBtbGk5ZHpqUHpnZEpxeUJMS0Z2NVdxdDBfamZNdjBVamlGeEF1aFRHLUs0M1lsU3ljOFdxdWtsU0l0NWZCVloyT09mTTQ1Y2pLZVFIXzBiV0VNWC1yNldUZE9PWVBTZmE1LUJtSC1lSktJaTVpbXhXWkdn?oc=5",
-      "image": null,
-      "headline": "Trump backs congressional investigation into Nvidia CEO Jensen Huang - TechCrunch",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "45026505a746899c",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T22:13:00+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "New York Post",
-      "type": "news",
-      "quote": "Coinbase, Blockchain lend Trump Media $450M to help firm repay",
-      "company": "Coinbase",
-      "ticker": "COIN",
-      "price": 97.38,
-      "change": -9.92,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ3lsQ2JYTWJ3S3piRHVDdnFVTlZQZUZNbnhfX2ZmVS13RGFub1YyTGEtNnVQVkhWTDJDN3l5Rnk3TFpkSFZlMndaTFkxbGVzcUc0cncyamNCbkJnejJQbEY2YklwY01rSmFvMXlpdFZkRTVvZjZiVnduWWVBbGFJZ3FIbXNZZzF2MTY2dzJjVkhfTkVXb2V4cXNWTFZpZzZNTTlZTDZoQkppbklaUDUzOF9Wa2J5UQ?oc=5",
-      "image": null,
-      "headline": "Coinbase, Blockchain lend Trump Media $450M to help firm repay nearly $900M in debt - New York Post",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-05",
-          "c": 136.82
-        },
-        {
-          "d": "11-06",
-          "c": 134.76
-        },
-        {
-          "d": "11-09",
-          "c": 136.1
-        },
-        {
-          "d": "11-10",
-          "c": 132.13
-        },
-        {
-          "d": "11-11",
-          "c": 136.27
-        },
-        {
-          "d": "11-12",
-          "c": 130.67
-        },
-        {
-          "d": "11-13",
-          "c": 127.65
-        },
-        {
-          "d": "11-16",
-          "c": 119.84
-        },
-        {
-          "d": "11-17",
-          "c": 115.02
-        },
-        {
-          "d": "11-18",
-          "c": 110.51
-        },
-        {
-          "d": "11-19",
-          "c": 108.87
-        },
-        {
-          "d": "11-20",
-          "c": 101.97
-        },
-        {
-          "d": "11-23",
-          "c": 108.78
-        },
-        {
-          "d": "11-24",
-          "c": 102.35
-        },
-        {
-          "d": "11-25",
-          "c": 103.72
-        },
-        {
-          "d": "11-27",
-          "c": 107.04
-        },
-        {
-          "d": "11-30",
-          "c": 103.91
-        },
-        {
-          "d": "12-01",
-          "c": 109.59
-        },
-        {
-          "d": "12-02",
-          "c": 108.1
-        },
-        {
-          "d": "12-03",
-          "c": 97.38
         }
       ]
     }
