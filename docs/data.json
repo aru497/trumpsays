@@ -1,7 +1,331 @@
 {
-  "updated_at": "2027-01-01T18:38:36.164494+00:00",
+  "updated_at": "2027-01-02T00:21:55.818912+00:00",
   "count": 400,
   "mentions": [
+    {
+      "id": "7422bde467e7dffa",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T23:52:00+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "cwibc.co.id",
+      "type": "news",
+      "quote": "Judge Rules Trump Truth Social Access Plan Likely Unconstitutional - cwibc.co.id Judge",
+      "company": "Truth Social",
+      "ticker": "DJT",
+      "price": 1.72,
+      "change": 6.17,
+      "direction": "up",
+      "article_link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE55SjJKNFg0eEI2Yk9YSkZYVzBrUXBWOUNEektOYk8tQkZQRm14blgxSUIwRHRMMEFqNVBOZDd1YS11Vk9LSEYtWV93RlBtNDRoVW5CTFprLVVoNkRvWC1NNVRud05vdw?oc=5",
+      "image": null,
+      "headline": "Judge Rules Trump Truth Social Access Plan Likely Unconstitutional - cwibc.co.id",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 4.72
+        },
+        {
+          "d": "12-02",
+          "c": 4.69
+        },
+        {
+          "d": "12-03",
+          "c": 4.34
+        },
+        {
+          "d": "12-04",
+          "c": 3.94
+        },
+        {
+          "d": "12-07",
+          "c": 3.45
+        },
+        {
+          "d": "12-08",
+          "c": 3.34
+        },
+        {
+          "d": "12-09",
+          "c": 3.27
+        },
+        {
+          "d": "12-10",
+          "c": 3.17
+        },
+        {
+          "d": "12-11",
+          "c": 3.18
+        },
+        {
+          "d": "12-14",
+          "c": 3.05
+        },
+        {
+          "d": "12-15",
+          "c": 2.93
+        },
+        {
+          "d": "12-16",
+          "c": 3.04
+        },
+        {
+          "d": "12-17",
+          "c": 2.87
+        },
+        {
+          "d": "12-18",
+          "c": 2.99
+        },
+        {
+          "d": "12-21",
+          "c": 2.7
+        },
+        {
+          "d": "12-22",
+          "c": 2.42
+        },
+        {
+          "d": "12-23",
+          "c": 2.12
+        },
+        {
+          "d": "12-24",
+          "c": 2.07
+        },
+        {
+          "d": "12-28",
+          "c": 1.88
+        },
+        {
+          "d": "12-29",
+          "c": 1.83
+        },
+        {
+          "d": "12-30",
+          "c": 1.62
+        },
+        {
+          "d": "12-31",
+          "c": 1.72
+        }
+      ]
+    },
+    {
+      "id": "6ec10e64c9d05e24",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T23:45:05+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "William Brangham spoke with LSU basketball player Jada Williams.",
+      "company": "Williams",
+      "ticker": "WMB",
+      "price": 72.65,
+      "change": -1.88,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/sports2-1024x734.jpg",
+      "headline": "'It's a bailout,' college basketball player criticizes Protect College Sports Act",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 69.92
+        },
+        {
+          "d": "12-02",
+          "c": 71.76
+        },
+        {
+          "d": "12-03",
+          "c": 73.29
+        },
+        {
+          "d": "12-04",
+          "c": 72.56
+        },
+        {
+          "d": "12-07",
+          "c": 72.05
+        },
+        {
+          "d": "12-08",
+          "c": 72.99
+        },
+        {
+          "d": "12-09",
+          "c": 72.8
+        },
+        {
+          "d": "12-10",
+          "c": 70.65
+        },
+        {
+          "d": "12-11",
+          "c": 68.64
+        },
+        {
+          "d": "12-14",
+          "c": 69.6
+        },
+        {
+          "d": "12-15",
+          "c": 68.15
+        },
+        {
+          "d": "12-16",
+          "c": 68.8
+        },
+        {
+          "d": "12-17",
+          "c": 70.37
+        },
+        {
+          "d": "12-18",
+          "c": 72.11
+        },
+        {
+          "d": "12-21",
+          "c": 73.68
+        },
+        {
+          "d": "12-22",
+          "c": 73.57
+        },
+        {
+          "d": "12-23",
+          "c": 73.83
+        },
+        {
+          "d": "12-24",
+          "c": 74.81
+        },
+        {
+          "d": "12-28",
+          "c": 74.21
+        },
+        {
+          "d": "12-29",
+          "c": 74.47
+        },
+        {
+          "d": "12-30",
+          "c": 74.04
+        },
+        {
+          "d": "12-31",
+          "c": 72.65
+        }
+      ]
+    },
+    {
+      "id": "34b237a592503725",
+      "date": "Fri, 01 Jan 2027",
+      "ts": "2027-01-01T23:30:12+00:00",
+      "date_display": "Jan 01, 2027",
+      "source": "PBS NewsHour",
+      "type": "news",
+      "quote": "John Yang discussed more with Emily Badger of The New York Times.",
+      "company": "New York Times",
+      "ticker": "NYT",
+      "price": 78.26,
+      "change": -0.6,
+      "direction": "down",
+      "article_link": "https://www.pbs.org/newshour/show/federal-panel-rushes-to-approve-projects-in-trumps-washington-makeover",
+      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2027/01/capital-1024x683.jpg",
+      "headline": "Federal panel rushes to approve projects in Trump's Washington makeover",
+      "channel": "News",
+      "series": [
+        {
+          "d": "12-01",
+          "c": 70.02
+        },
+        {
+          "d": "12-02",
+          "c": 70.86
+        },
+        {
+          "d": "12-03",
+          "c": 71.86
+        },
+        {
+          "d": "12-04",
+          "c": 72.95
+        },
+        {
+          "d": "12-07",
+          "c": 72.74
+        },
+        {
+          "d": "12-08",
+          "c": 72.96
+        },
+        {
+          "d": "12-09",
+          "c": 74.34
+        },
+        {
+          "d": "12-10",
+          "c": 73.07
+        },
+        {
+          "d": "12-11",
+          "c": 73.87
+        },
+        {
+          "d": "12-14",
+          "c": 73.98
+        },
+        {
+          "d": "12-15",
+          "c": 72.32
+        },
+        {
+          "d": "12-16",
+          "c": 74.41
+        },
+        {
+          "d": "12-17",
+          "c": 74.38
+        },
+        {
+          "d": "12-18",
+          "c": 74.28
+        },
+        {
+          "d": "12-21",
+          "c": 77.05
+        },
+        {
+          "d": "12-22",
+          "c": 77.76
+        },
+        {
+          "d": "12-23",
+          "c": 78.4
+        },
+        {
+          "d": "12-24",
+          "c": 79.12
+        },
+        {
+          "d": "12-28",
+          "c": 79.7
+        },
+        {
+          "d": "12-29",
+          "c": 78.98
+        },
+        {
+          "d": "12-30",
+          "c": 78.73
+        },
+        {
+          "d": "12-31",
+          "c": 78.26
+        }
+      ]
+    },
     {
       "id": "eb31c7627a06f683",
       "date": "Fri, 01 Jan 2027",
@@ -39815,318 +40139,6 @@
         {
           "d": "12-03",
           "c": 4.34
-        }
-      ]
-    },
-    {
-      "id": "3b4ffe112d2dd3d0",
-      "date": "Fri, 04 Dec 2026",
-      "ts": "2026-12-04T00:40:00+00:00",
-      "date_display": "Dec 04, 2026",
-      "source": "New York Post",
-      "type": "news",
-      "quote": "he\u2019s fine with Republicans investigating Jensen Huang, Nvidia: \u2018I want the total truth to come out\u2019 - New York Post",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPU3dURWJlY3YxSXMtSEk0SHhSYkxWWlktNHV2QXpqbUI3UmloQ0JXdDQ1OWdzOFVqY3g2MzUzeElJVVFQejNreTU2NXAzTkd5UTgxNldnaEtWSGgtYmEtRUp2eEZQZnpPdUVEZHdxWkk3UUFHWTlzU0l4MlVjS0xESHNiRjM2NnlCU2pDWUNmTk1Rd0xybWV0RjFoX2JWWHRnT1ZRelFzc2tMTnl0MUlGc1NXSjZJSWtoUHNyWjRxQmtrTkI1eGZ0RHd5SVZrVkMzTTMteWFqVDRWaVZu?oc=5",
-      "image": null,
-      "headline": "Trump says he\u2019s fine with Republicans investigating Jensen Huang, Nvidia: \u2018I want the total truth to come out\u2019 - New York Post",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "c7be8968ee9014da",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T23:55:55+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "PBS NewsHour",
-      "type": "news",
-      "quote": "Nvidia CEO grilled over chip smuggling, alleged spy ties and",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/hotseat-1024x683.jpg",
-      "headline": "Nvidia CEO grilled over chip smuggling, alleged spy ties and national security",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
-        }
-      ]
-    },
-    {
-      "id": "49b28b67cfc345dd",
-      "date": "Thu, 03 Dec 2026",
-      "ts": "2026-12-03T23:50:33+00:00",
-      "date_display": "Dec 03, 2026",
-      "source": "PBS NewsHour",
-      "type": "news",
-      "quote": "more,' says GOP Sen. Banks One of the senators pressing Nvidia CEO Jensen Huang on Thursday was Indiana Republican Jim",
-      "company": "Nvidia",
-      "ticker": "NVDA",
-      "price": 150.57,
-      "change": -0.76,
-      "direction": "down",
-      "article_link": "https://www.pbs.org/newshour/show/huang-knew-chips-went-to-china-and-wants-to-sell-more-says-gop-sen-banks",
-      "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/jimbanks-1024x683.jpg",
-      "headline": "Huang knew chips went to China and 'wants to sell more,' says GOP Sen. Banks",
-      "channel": "News",
-      "series": [
-        {
-          "d": "11-04",
-          "c": 199.81
-        },
-        {
-          "d": "11-05",
-          "c": 181.31
-        },
-        {
-          "d": "11-06",
-          "c": 186.34
-        },
-        {
-          "d": "11-09",
-          "c": 178.38
-        },
-        {
-          "d": "11-10",
-          "c": 168.62
-        },
-        {
-          "d": "11-11",
-          "c": 173.45
-        },
-        {
-          "d": "11-12",
-          "c": 165.92
-        },
-        {
-          "d": "11-13",
-          "c": 162.59
-        },
-        {
-          "d": "11-16",
-          "c": 155.89
-        },
-        {
-          "d": "11-17",
-          "c": 155.21
-        },
-        {
-          "d": "11-18",
-          "c": 150.72
-        },
-        {
-          "d": "11-19",
-          "c": 145.75
-        },
-        {
-          "d": "11-20",
-          "c": 125.33
-        },
-        {
-          "d": "11-23",
-          "c": 164.79
-        },
-        {
-          "d": "11-24",
-          "c": 155.13
-        },
-        {
-          "d": "11-25",
-          "c": 149.06
-        },
-        {
-          "d": "11-27",
-          "c": 150.25
-        },
-        {
-          "d": "11-30",
-          "c": 152.31
-        },
-        {
-          "d": "12-01",
-          "c": 156.42
-        },
-        {
-          "d": "12-02",
-          "c": 151.72
-        },
-        {
-          "d": "12-03",
-          "c": 150.57
         }
       ]
     }
